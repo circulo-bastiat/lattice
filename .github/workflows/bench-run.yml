@@ -53,7 +53,7 @@ jobs:
           node tools/benchmicro.mjs --reps 10 --spread 10 >/dev/null 2>&1 || true
           node tools/benchmicro.mjs --reps 10 --json micro.json >/dev/null 2>&1
           node -e "const a=require('./bench.json'),m=require('./micro.json');a.runs.push(...m.runs);require('fs').writeFileSync('bench.json',JSON.stringify(a))"
-          git fetch -q origin bench-data:bench-data 2>/dev/null && git show bench-data:store.json > store.json || echo '{"spread":{},"entries":[]}' > store.json
+          git -c credential.helper= fetch -q origin bench-data:bench-data 2>/dev/null && git show bench-data:store.json > store.json || echo '{"spread":{},"entries":[]}' > store.json
           node tools/benchbudget.mjs record bench.json store.json "$SHA" ""
           set +e; node tools/benchbudget.mjs gate store.json > gate.txt; RC=$?; set -e
           if [ "$RC" = 3 ]; then
