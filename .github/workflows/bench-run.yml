@@ -1,0 +1,67 @@
+# Published into the lattice mirror (#12852). The bench job of .github/workflows/bench.yml, which cannot run on the private repo (no hosted runner:
+# 0 steps since 20 Nov). Runs every 6 h from the default branch, or by dispatch; `shas` ("A B") instead measures two shas back to back on THIS runner
+# (benchmicro only) to tell a slower runner from slower code. Silent (#8913): logs are public; nothing private is printed.
+name: bench-run
+run-name: bench-run
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      shas: { description: 'two shas to compare on one runner', required: false, default: '' }
+concurrency:
+  group: bench-run
+permissions:
+  contents: read
+jobs:
+  bench:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      NODE_OPTIONS: --dns-result-order=ipv4first
+      MCLITE_PRESET: low
+      CHROME: /usr/bin/google-chrome
+      GH_TOKEN: ${{ secrets.MCLITE_PAT }}
+    steps:
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: checkout
+        env: { PAT: '${{ secrets.MCLITE_PAT }}', SRC: '${{ secrets.MCLITE_SRC }}' }
+        run: |
+          . /dev/null; silent() { local n="$1"; shift; "$@" >> "$RUNNER_TEMP/out.log" 2>&1; local rc=$?; echo "[silent] $n exit=$rc"; return $rc; }
+          silent clone git -c credential.helper= clone -q "https://x-access-token:${PAT}@github.com/${SRC}.git" work
+      - name: data
+        env: { STORE_URL: '${{ secrets.STORE_URL }}' }
+        run: |
+          . work/tools/infra/mirror/silent.sh
+          cd work && silent data node tools/cloud/bootstrap.mjs --store "$STORE_URL" --no-suite --no-build && silent prep node tools/go.mjs prep --dir . && silent build node build.mjs
+      - name: compare two shas on one runner
+        if: ${{ inputs.shas != '' }}
+        run: |
+          . work/tools/infra/mirror/silent.sh
+          cd work
+          for S in ${{ inputs.shas }}; do
+            git checkout -q "$S" && node build.mjs >/dev/null 2>&1 && node tools/benchmicro.mjs --reps 5 --json "$RUNNER_TEMP/m-$S.json" >/dev/null 2>&1 || echo "bench of $S failed"
+            echo "$S: $(node -e "const r=require('$RUNNER_TEMP/m-$S.json').runs[0];console.log(JSON.stringify(r))")"
+          done
+      - name: record, gate, alert (scheduled runs)
+        if: ${{ inputs.shas == '' }}
+        run: |
+          cd work
+          SHA=$(git rev-parse HEAD)
+          node tools/bench.mjs --preset low --json bench.json >/dev/null 2>&1
+          node tools/benchmicro.mjs --reps 10 --spread 10 >/dev/null 2>&1 || true
+          node tools/benchmicro.mjs --reps 10 --json micro.json >/dev/null 2>&1
+          node -e "const a=require('./bench.json'),m=require('./micro.json');a.runs.push(...m.runs);require('fs').writeFileSync('bench.json',JSON.stringify(a))"
+          git fetch -q origin bench-data:bench-data 2>/dev/null && git show bench-data:store.json > store.json || echo '{"spread":{},"entries":[]}' > store.json
+          node tools/benchbudget.mjs record bench.json store.json "$SHA" ""
+          set +e; node tools/benchbudget.mjs gate store.json > gate.txt; RC=$?; set -e
+          if [ "$RC" = 3 ]; then
+            gh issue list --repo "${{ secrets.MCLITE_SRC }}" --label perf-regression --state open --json title --jq '[.[].title]' > open.json || echo '[]' > open.json
+            node tools/benchbudget.mjs plan store.json open.json | node -e "for (const a of JSON.parse(require('fs').readFileSync(0,'utf8'))) console.log(a.action+'\t'+a.title+'\t'+a.body)" | while IFS=$'\t' read -r A T B; do
+              if [ "$A" = comment ]; then N=$(gh issue list --repo "${{ secrets.MCLITE_SRC }}" --label perf-regression --state open --search "\"$T\" in:title" --json number --jq '.[0].number'); gh issue comment "$N" --repo "${{ secrets.MCLITE_SRC }}" --body "$B" >/dev/null
+              else gh issue create --repo "${{ secrets.MCLITE_SRC }}" --title "$T" --label perf-regression --body "$B" >/dev/null; fi
+            done
+          fi
+          mkdir -p /tmp/bd && cp store.json /tmp/bd/ && git checkout -q --orphan bench-data-new && git rm -rfq . && cp /tmp/bd/store.json . && git add store.json
+          git -c user.name=bench -c user.email=bench@x commit -qm "bench $SHA" && git -c credential.helper= push -q -f "https://x-access-token:${{ secrets.MCLITE_PAT }}@github.com/${{ secrets.MCLITE_SRC }}.git" bench-data-new:bench-data
