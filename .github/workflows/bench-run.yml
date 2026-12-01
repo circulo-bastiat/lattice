@@ -56,12 +56,20 @@ jobs:
           git -c credential.helper= fetch -q origin bench-data:bench-data 2>/dev/null && git show bench-data:store.json > store.json || echo '{"spread":{},"entries":[]}' > store.json
           node tools/benchbudget.mjs record bench.json store.json "$SHA" ""
           set +e; node tools/benchbudget.mjs gate store.json > gate.txt; RC=$?; set -e
-          if [ "$RC" = 3 ]; then
-            gh issue list --repo "${{ secrets.MCLITE_SRC }}" --label perf-regression --state open --json title --jq '[.[].title]' > open.json || echo '[]' > open.json
-            node tools/benchbudget.mjs plan store.json open.json | node -e "for (const a of JSON.parse(require('fs').readFileSync(0,'utf8'))) console.log(a.action+'\t'+a.title+'\t'+a.body)" | while IFS=$'\t' read -r A T B; do
-              if [ "$A" = comment ]; then N=$(gh issue list --repo "${{ secrets.MCLITE_SRC }}" --label perf-regression --state open --search "\"$T\" in:title" --json number --jq '.[0].number'); gh issue comment "$N" --repo "${{ secrets.MCLITE_SRC }}" --body "$B" >/dev/null
-              else gh issue create --repo "${{ secrets.MCLITE_SRC }}" --title "$T" --label perf-regression --body "$B" >/dev/null; fi
-            done
-          fi
           mkdir -p /tmp/bd && cp store.json /tmp/bd/ && git checkout -q --orphan bench-data-new && git rm -rfq . && cp /tmp/bd/store.json . && git add store.json
           git -c user.name=bench -c user.email=bench@x commit -qm "bench $SHA" && git -c credential.helper= push -q -f "https://x-access-token:${{ secrets.MCLITE_PAT }}@github.com/${{ secrets.MCLITE_SRC }}.git" bench-data-new:bench-data
+          # the measurement is on bench-data now; only then file issues (#13060). A failed alert cannot lose it, and still ends the job red.
+          cp /tmp/bd/store.json /tmp/store.json; git checkout -q -f --detach "$SHA"; cp /tmp/store.json store.json
+          ALERTFAIL=0
+          if [ "$RC" = 3 ]; then
+            set +e; set -o pipefail
+            gh issue list --repo "${{ secrets.MCLITE_SRC }}" --label perf-regression --state open --json title --jq '[.[].title]' > open.json || echo '[]' > open.json
+            node tools/benchbudget.mjs plan store.json open.json | node -e "for (const a of JSON.parse(require('fs').readFileSync(0,'utf8'))) console.log(a.action+'\t'+a.title+'\t'+a.body)" | while IFS=$'\t' read -r A T B; do
+              if [ "$A" = comment ]; then N=$(gh issue list --repo "${{ secrets.MCLITE_SRC }}" --label perf-regression --state open --search "\"$T\" in:title" --json number --jq '.[0].number'); gh issue comment "$N" --repo "${{ secrets.MCLITE_SRC }}" --body "$B" >/dev/null || exit 1
+              else gh issue create --repo "${{ secrets.MCLITE_SRC }}" --title "$T" --label perf-regression --body "$B" >/dev/null || exit 1; fi
+            done
+            [ $? = 0 ] || ALERTFAIL=1
+            set +o pipefail; set -e
+          fi
+          [ "$ALERTFAIL" = 0 ] || { echo "alert step failed (measurement already pushed)"; exit 1; }
+          [ "$RC" = 0 ] || [ "$RC" = 3 ] || exit "$RC"
