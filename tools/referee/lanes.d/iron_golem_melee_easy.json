@@ -1,0 +1,1 @@
+{ "id": "iron_golem_melee_easy", "mob": "iron_golem", "hurt": true, "diff": "easy", "note": "#12327: iron_golem melee on the unarmoured survival player at easy; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }
