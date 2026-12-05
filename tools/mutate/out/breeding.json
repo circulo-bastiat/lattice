@@ -1,0 +1,33 @@
+{
+ "module": "breeding",
+ "seed": 2,
+ "n": 6,
+ "files": [
+  {
+   "file": "src/07m_breed.js",
+   "stages": [
+    "lockstep-breedspecies",
+    "lockstep-villagerbreed",
+    "lockstep-breed",
+    "mobproofhitbox",
+    "breedrefcheck",
+    "lockstep-horsefeed"
+   ],
+   "baselineDropped": 0,
+   "mutants": [
+    {
+     "line": 133,
+     "mutation": "negate return",
+     "before": "if (!f || !item) return false;",
+     "after": "if (!f || !item) return !false;",
+     "status": "SURVIVED"
+    }
+   ],
+   "skippedUnviable": 0,
+   "sites": 298,
+   "killed": 0,
+   "survived": 1,
+   "score": 0
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+[ { "id": "lockstep-cactusroster", "kind": "check", "file": "tools/lockstep-cactusroster.mjs", "args": [], "why": "#12329: cactus contact damage per roster mob (3 hits in 25 ticks, armour-scaled) vs the vanilla CactusBlock rule; writes mobproof/out/damage-cactus-roster.json; breaks caught." } ]

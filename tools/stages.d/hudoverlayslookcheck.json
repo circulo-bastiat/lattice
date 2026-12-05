@@ -1,0 +1,8 @@
+[
+ {
+  "id": "hudoverlayslookcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13279 — Tab list, scoreboard sidebar, spectator hotbar and click prompt use the bitmap font; spectator icons blit spectator_widgets.png at vanilla UVs/offsets; breaks its own data."
+ }
+]

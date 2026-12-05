@@ -1,0 +1,33 @@
+{
+ "module": "piston",
+ "seed": 2,
+ "n": 6,
+ "files": [
+  {
+   "file": "src/07g_piston.js",
+   "stages": [
+    "borderbuildcheck",
+    "pistonrendercheck",
+    "pistondrawcheck",
+    "piston11604check",
+    "redrefcheck",
+    "lockstep-pistonpush"
+   ],
+   "baselineDropped": 0,
+   "mutants": [
+    {
+     "line": 95,
+     "mutation": "negate if",
+     "before": "if (state === 0 || !P.ready) return P.NORMAL;",
+     "after": "if (!state === 0 || !P.ready) return P.NORMAL;",
+     "status": "SURVIVED"
+    }
+   ],
+   "skippedUnviable": 0,
+   "sites": 625,
+   "killed": 0,
+   "survived": 1,
+   "score": 0
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{ "id": "cat_melee_easy", "mob": "cat", "hurt": true, "diff": "easy", "note": "#12921: cat melee on the unarmoured survival player at easy; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }

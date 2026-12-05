@@ -1,0 +1,1 @@
+[{"id":"docrefcheck","kind":"check","file":"tools/docrefcheck.mjs","args":[],"why":"#12878: every path, decision file, .cmd name and go.mjs command named in RUN.md/FOR-DAN.md/CLAUDE.md/README.md exists; 4 breaks caught."}]
