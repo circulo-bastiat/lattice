@@ -1,0 +1,1 @@
+[ { "id": "soakbudgetcheck", "kind": "check", "file": "tools/soakbudget.mjs", "args": [], "why": "#12883 AUDIT-F7: the growth/budget rules for the 20-minute soak (heap, listeners, chunk cache, meshes, frame time, load, file size) prove they can fail." } ]

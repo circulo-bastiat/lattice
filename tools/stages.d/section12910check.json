@@ -1,0 +1,8 @@
+[
+ {
+  "id": "section12910check",
+  "kind": "check",
+  "args": [],
+  "why": "#12910 -- 03_section.js palette/bit-pack codec differential-tested vs a plain model (growth 1->16 bits, compact, copy, light); vanilla PalettedContainer value semantics; breaks its own data."
+ }
+]

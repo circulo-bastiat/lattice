@@ -1,0 +1,3 @@
+[
+  { "id": "survborderguardcheck", "kind": "check", "file": "tools/survborderguardcheck.mjs", "args": [] }
+]
