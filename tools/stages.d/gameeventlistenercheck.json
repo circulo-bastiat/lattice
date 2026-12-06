@@ -1,0 +1,3 @@
+[
+  { "id": "gameeventlistenercheck", "kind": "check", "file": "tools/gameeventlistenercheck.mjs", "args": [], "why": "#11773: world/event ports reached from GameEvent.emit; 4 breaks caught." }
+]

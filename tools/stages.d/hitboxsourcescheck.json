@@ -1,0 +1,3 @@
+[
+  { "id": "hitboxsourcescheck", "kind": "check", "file": "tools/hitboxsourcescheck.mjs", "args": [], "why": "HITBOX-A (#12324): every eye height / baby scale / pose box in golden/entity-hitbox-extras has a .decomp source file:line in golden/entity-hitbox-sources; mutated tables are caught" }
+]

@@ -1,0 +1,8 @@
+[
+ {
+  "id": "furnacetotalcheck12932",
+  "kind": "check",
+  "args": [],
+  "why": "#12932 -- AbstractFurnaceBlockEntity.tick: cookTimeTotal is read from the recipe before the craft consumes slot 0 (blast furnace keeps 100). Breaks its own recipe time to prove it can fail."
+ }
+]

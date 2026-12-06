@@ -1,0 +1,1 @@
+[{"id":"genmaprulings","kind":"check","file":"tools/genmaprulings.mjs","args":[],"why":"#11774: world/gen density/blending/sampler classes ruled not-ported in a decision file, with src anchors present; breaks caught."}]
