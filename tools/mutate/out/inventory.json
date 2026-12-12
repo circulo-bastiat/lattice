@@ -1,0 +1,68 @@
+{
+ "module": "inventory",
+ "seed": 2,
+ "n": 6,
+ "files": [
+  {
+   "file": "src/14f_inventory.js",
+   "stages": [
+    "headscalecheck",
+    "cartography",
+    "fishbitecheck",
+    "fishing",
+    "slotclasscheck",
+    "menu14g11620check"
+   ],
+   "baselineDropped": 0,
+   "mutants": [
+    {
+     "line": 53,
+     "mutation": "negate if",
+     "before": "if (t === null || typeof t !== 'object') return t;",
+     "after": "if (!t === null || typeof t !== 'object') return t;",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 70,
+     "mutation": "flip ===",
+     "before": "if (a === b) return true;",
+     "after": "if (a !== b) return true;",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 70,
+     "mutation": "negate if",
+     "before": "if (a === b) return true;",
+     "after": "if (!a === b) return true;",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 72,
+     "mutation": "flip ===",
+     "before": "if (b === null || b === undefined) return false;",
+     "after": "if (b !== null || b === undefined) return false;",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 73,
+     "mutation": "flip !==",
+     "before": "if (typeof a !== 'object' || typeof b !== 'object') return a === b;",
+     "after": "if (typeof a === 'object' || typeof b !== 'object') return a === b;",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 84,
+     "mutation": "negate if",
+     "before": "if (ka[k] !== kb[k]) return false;",
+     "after": "if (!ka[k] !== kb[k]) return false;",
+     "status": "SURVIVED"
+    }
+   ],
+   "skippedUnviable": 0,
+   "sites": 290,
+   "killed": 0,
+   "survived": 6,
+   "score": 0
+  }
+ ]
+}

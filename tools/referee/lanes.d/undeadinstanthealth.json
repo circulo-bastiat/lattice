@@ -1,0 +1,1 @@
+{ "id": "undeadinstanthealth", "mob": "zombie", "damage": true, "nbt": "NoAI:1b", "hurt": true, "effect": "instant_health 1 0", "note": "#13563: NoAI zombie given instant_health I at the summon; undead are damaged by it (inverted, 6 magic) -- Health/HurtTime per tick" }

@@ -1,0 +1,1 @@
+[ { "id": "lockstep-effectroster", "kind": "check", "file": "tools/lockstep-effectroster.mjs", "args": [], "why": "#12329: instant_damage (undead reversal) and poison immunity per roster mob via the effect path; writes mobproof/out/damage-effect-roster.json; breaks caught." } ]

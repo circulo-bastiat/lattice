@@ -1,0 +1,1 @@
+[{"id": "cmdaudit13459check", "kind": "check", "file": "tools/cmdaudit13459check.mjs", "args": [], "why": "#13459 -- /gamemode literal-per-mode tree and /give count integer(1) with per-item toomanyitems cap, through the real dispatcher; breaks flip each expectation."}]

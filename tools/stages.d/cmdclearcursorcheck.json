@@ -1,0 +1,1 @@
+[{"id": "cmdclearcursorcheck", "kind": "check", "file": "tools/cmdclearcursorcheck.mjs", "args": [], "why": "#13575 -- /clear removes/counts the crafting-input grid and the cursor stack after the inventory (PlayerInventory.remove); breaks offset every expectation."}]

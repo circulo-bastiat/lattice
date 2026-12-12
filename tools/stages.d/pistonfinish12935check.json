@@ -1,0 +1,1 @@
+[{"id":"pistonfinish12935check","kind":"check","file":"tools/pistonfinish12935check.mjs","args":[],"why":"#12935: PistonBlockEntity.finish() early-finish: source entity leaves air, lastProgress>=1 no-op; 3 breaks caught."}]

@@ -1,0 +1,1 @@
+{ "id": "huskmeleenormaldamage", "mob": "husk", "hurt": true, "ptrace": true, "diff": "normal", "note": "#13906: real-server husk melee on the unarmoured survival player at normal; per tick player Health, HurtTime and Pos (knockback) -- compared with the engine in tools/lockstep-mobmeleeplayer.mjs" }

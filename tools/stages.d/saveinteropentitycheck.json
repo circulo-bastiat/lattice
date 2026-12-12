@@ -1,0 +1,1 @@
+[{"id":"saveinteropentitycheck","kind":"check","file":"tools/saveinteropentitycheck.mjs","args":[],"why":"#13574 slice 5: NS.ChunkSerializer.entity writes a tamed wolf / villager (Offers, VillagerData) as Entity.saveSelfNbt with vanilla key order and tag types; breaks its own source."}]

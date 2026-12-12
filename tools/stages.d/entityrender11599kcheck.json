@@ -1,0 +1,1 @@
+[{"id": "entityrender11599kcheck", "kind": "check", "file": "tools/entityrender11599kcheck.mjs", "args": [], "why": "#11599 part 11: feature renderer classes (vanilla feature textures -> engine mob layers, class citations); each cut must fail; breaks caught."}]

@@ -1,0 +1,1 @@
+{"id":"snowballgoatdamage","mob":"goat","nbt":"NoAI:1b","hp":true,"shoot":{"type":"snowball","x":3.5,"motion":[2.5,0,0]},"note":"#13558: a NoAI goat takes a snowball summoned 8 blocks behind it; per-tick Pos and Health"}

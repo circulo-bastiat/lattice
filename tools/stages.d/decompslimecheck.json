@@ -1,0 +1,1 @@
+[{"id":"decompslimecheck","kind":"check","file":"tools/decompslimecheck.mjs","args":[],"why":"#12950: slime size/split/jump/spawn constants match SlimeEntity.java line by line; breaks caught."}]

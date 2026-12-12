@@ -1,0 +1,1 @@
+[{"id":"menubgcheck","kind":"check","file":"tools/menubgcheck.mjs","args":[],"why":"#13276: menu screens use the dirt options background + EntryListWidget bands, panorama only on the title; 7 breaks caught."}]

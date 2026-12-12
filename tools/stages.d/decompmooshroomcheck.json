@@ -1,0 +1,1 @@
+[{"id":"decompmooshroomcheck","kind":"check","file":"tools/decompmooshroomcheck.mjs","args":[],"why":"#12950: mooshroom constants, interact/shear branches match MooshroomEntity.java line by line; breaks caught."}]

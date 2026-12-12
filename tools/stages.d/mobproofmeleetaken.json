@@ -1,0 +1,1 @@
+[ { "id": "mobproofmeleetaken", "kind": "check", "file": "tools/mobproof/damage-melee-taken.mjs", "args": [], "why": "#13556: the melee-taken PRODUCER itself runs in the suite so tools/mobproof/out/damage-melee-taken.json exists (91 roster rows; its own data-breaking check is mobproofmeleetakencheck, which it runs first)." } ]

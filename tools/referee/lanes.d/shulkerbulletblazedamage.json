@@ -1,0 +1,1 @@
+{"id":"shulkerbulletblazedamage","mob":"blaze","nbt":"NoAI:1b,UUID:[I;9445,0,0,1]","hp":true,"fx":true,"shoot":{"type":"shulker_bullet","x":3.5,"raw":"Target:[I;9445,0,0,1],Steps:0,TXD:0.15d,TYD:0.0d,TZD:0.0d"},"note":"#13558: a shulker bullet (fixed +x heading, Steps 0) homes on a NoAI blaze; per-tick Pos and Health = real-server trace"}
