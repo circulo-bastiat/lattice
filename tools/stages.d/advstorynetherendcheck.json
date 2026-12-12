@@ -1,0 +1,9 @@
+[
+ {
+  "id": "advstorynetherendcheck",
+  "kind": "check",
+  "file": "tools/advstorynetherendcheck.mjs",
+  "args": [],
+  "why": "#13578: every one of the 49 story/nether/end advancements (real jar data) is granted by its trigger's real event context through PlayerAdvancementTracker.trigger and refused for a near-miss; requirement AND/OR groups, toast + chat announcement; matchers cut to false/true and announce/merger/dimension broken must be caught. nether/use_lodestone + charge_respawn_anchor are driven through Use.rightClick in advtrig-item_used_on_blockcheck."
+ }
+]

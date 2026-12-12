@@ -1,0 +1,1 @@
+{ "id": "skeleton_melee_hard", "mob": "skeleton", "hurt": true, "diff": "hard", "note": "#12921: skeleton melee on the unarmoured survival player at hard; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }

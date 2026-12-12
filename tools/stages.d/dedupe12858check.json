@@ -1,0 +1,8 @@
+[
+ {
+  "id": "dedupe12858check",
+  "kind": "check",
+  "args": [],
+  "why": "#12858 AUDIT-B-2 -- the duplicate anchor/maxOf helpers across 04i/04j/04k/04m are one copy each (a pasted second copy is flagged; broken shared copies fail their probes). Node-only."
+ }
+]

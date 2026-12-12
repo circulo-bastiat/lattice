@@ -1,0 +1,8 @@
+[
+ {
+  "id": "lithiummeasurecheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13344 LITHIUM-1 -- the tick-cost instrumentation must leave the world fingerprint identical; breaks its own data."
+ }
+]

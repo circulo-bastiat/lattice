@@ -1,0 +1,1 @@
+[{"id":"selectionmisscheck","kind":"check","file":"tools/selectionmisscheck.mjs","args":[],"why":"#12875 AUDIT-C3: the selection-miss classifier (tools/selectionmiss.mjs) mirrors tia.mjs: pilots/browser/quarantined are never picked, lockstep-*check infra is; 4 breaks caught."}]

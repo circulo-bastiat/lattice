@@ -1,0 +1,3 @@
+[
+ { "id": "gamemodepickcheck", "kind": "check", "args": [], "why": "#13573 -- pick block follows PlayerInventory.addPickBlock/swapSlotWithHotbar: survival only selects owned items, creative creates one; writes the real inventory." }
+]

@@ -1,0 +1,1 @@
+[ { "id": "mobproofdamage-meleecheck", "kind": "check", "file": "tools/mobproofdamage-meleecheck.mjs", "args": [], "why": "#13556: MELEE-TAKEN damage.json producer (tools/mobproofdamage-melee.mjs): per-tick health/hurtTime/invulnerableTime/knockback/death trace of the sword blow and the swallowed second blow for every roster mob; breaks its own traces." } ]

@@ -1,0 +1,1 @@
+{ "id": "undeadpoison", "mob": "zombie", "damage": true, "nbt": "NoAI:1b", "hurt": true, "effect": "poison 10 2", "note": "#13563: NoAI zombie given poison III: undead refuse poison (canHaveStatusEffect), health must stay flat" }

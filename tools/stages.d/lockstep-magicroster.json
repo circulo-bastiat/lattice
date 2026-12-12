@@ -1,0 +1,1 @@
+[ { "id": "lockstep-magicroster", "kind": "check", "file": "tools/lockstep-magicroster.mjs", "args": [], "why": "#12329: magic damage per roster mob (6.0 x2, hurt window, witch x0.15) vs the vanilla rule; writes mobproof/out/damage-magic-roster.json; breaks caught." } ]
