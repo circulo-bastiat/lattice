@@ -1,0 +1,1 @@
+[{"id":"collide13458check","kind":"check","file":"tools/collide13458check.mjs","args":[],"why":"#13458: Entity.adjustMovementForCollisions Z-before-X when |dx|<|dz|; adjustMovementForSneaking pre-collision 0.05 shave; 3 breaks caught."}]

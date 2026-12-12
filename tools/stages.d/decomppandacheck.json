@@ -1,0 +1,1 @@
+[{"id":"decomppandacheck","kind":"check","file":"tools/decomppandacheck.mjs","args":[],"why":"#12950: panda attributes, gene mutation, ask-for-bamboo, sneeze and lie-on-back literals match PandaEntity.java; breaks caught."}]

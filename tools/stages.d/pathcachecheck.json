@@ -1,0 +1,1 @@
+[{"id":"pathcachecheck","kind":"check","args":[],"why":"LITHIUM-3 #13346: per-search path node-type cache gives identical paths node for node."}]

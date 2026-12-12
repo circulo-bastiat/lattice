@@ -1,0 +1,8 @@
+[
+ {
+  "id": "utilclasses13429check",
+  "kind": "check",
+  "args": [],
+  "why": "#13429 -- 02q_utilclasses.js FileNameUtil.normalizeToPosix (FilenameUtils.normalize) and getNextUniqueName empty count vs .decomp; breaks its own data."
+ }
+]

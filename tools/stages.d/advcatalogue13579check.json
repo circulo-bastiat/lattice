@@ -1,0 +1,8 @@
+[
+ {
+  "id": "advcatalogue13579check",
+  "kind": "check",
+  "args": [],
+  "why": "#13579: husbandry/complete_catalogue granted through Tame.feed over all 11 cat coats; EntityPredicate.catType in 02l_advancements.js (CatEntity.TEXTURES order); breaks its own matcher/call site."
+ }
+]

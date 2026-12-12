@@ -1,0 +1,1 @@
+[{"id":"decompraid13443check","kind":"check","file":"tools/decompraid13443check.mjs","args":[],"why":"#13443: raid pillager quick_charge thresholds (NORMAL/EASY waves) and spawner constants match the decomp; breaks caught."}]

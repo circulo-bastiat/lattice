@@ -1,0 +1,1 @@
+{ "id": "lavazombie", "mob": "zombie", "damage": true, "nbt": "NoAI:1b", "hurt": true, "mobhp": true, "lava": true, "note": "#13405: NoAI zombie (roster slice 24-46, natural armor 2.0) in the lavadamage pool: LAVA 4.0 goes through armor (absorb 3.936); rows pos, Health, HurtTime per tick" }

@@ -1,0 +1,1 @@
+[ { "id": "mobproofdamagedealtcheck", "kind": "check", "file": "tools/mobproofdamagedealtcheck.mjs", "args": [], "why": "#13557: damage dealt to the player by every roster mob at peaceful/easy/normal/hard (scaling, hurt window, knockback, hunger/wither/poison effects) through the real strike path vs .decomp rules; writes mobproof/out/damage-dealt.json, breaks caught." } ]

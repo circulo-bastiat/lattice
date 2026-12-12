@@ -1,0 +1,1 @@
+[{"id":"pistonland13432check","kind":"check","file":"tools/pistonland13432check.mjs","args":[],"why":"#13432: piston landing post-processes the state and strips waterlogged; early finish keeps it; 3 breaks caught."}]

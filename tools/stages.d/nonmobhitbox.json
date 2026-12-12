@@ -1,0 +1,1 @@
+[ { "id": "nonmobhitbox", "kind": "check", "file": "tools/nonmobhitbox.mjs", "args": [], "why": "#13081: non-mob entity (boat, minecarts, projectiles, frames, stand, orb, falling block, cloud, item, tnt, crystal, fangs) width/height vs jar and the real server's 12-probe AABB (golden nonmob-hitbox.json from referee/runhitboxnonmob.mjs); breaks its own data." } ]

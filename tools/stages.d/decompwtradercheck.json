@@ -1,0 +1,1 @@
+[{"id":"decompwtradercheck","kind":"check","file":"tools/decompwtradercheck.mjs","args":[],"why":"#12950: wandering trader + manager constants match WanderingTraderEntity/Manager.java line by line; breaks caught."}]
