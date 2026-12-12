@@ -1,0 +1,9 @@
+[
+ {
+  "id": "structgolden-underground",
+  "kind": "check",
+  "file": "tools/structgolden-underground.mjs",
+  "args": [],
+  "why": "#13603: stronghold ring positions, ruined-portal candidate chunks and the mineshaft start gate equal the JDK's java.util.Random run of vanilla's own draws (ChunkGenerator.generateStrongholdPositions, setRegionSeed, MineshaftFeature.canGenerate) over 3 seeds; mutates a region and a ring coordinate and must see it."
+ }
+]

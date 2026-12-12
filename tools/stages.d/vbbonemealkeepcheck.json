@@ -1,0 +1,8 @@
+[
+ {
+  "id": "vbbonemealkeepcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13621 - BoneMealTask.keepRunning re-searches the target only after a successful useOnFertilizable; a failed use keeps pos."
+ }
+]

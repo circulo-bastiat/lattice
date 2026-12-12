@@ -1,0 +1,1 @@
+[{"id":"decompendermitecheck","kind":"check","file":"tools/decompendermitecheck.mjs","args":[],"why":"#12950: endermite constants and goal roster match EndermiteEntity.java line by line; breaks caught."}]

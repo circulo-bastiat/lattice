@@ -1,0 +1,1 @@
+{ "id": "skeletonwither", "mob": "skeleton", "damage": true, "nbt": "NoAI:1b", "hurt": true, "effect": "wither 3 2", "note": "#13563: control: a plain skeleton takes wither III damage" }
