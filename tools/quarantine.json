@@ -1,0 +1,10 @@
+{
+ "dupcheck": "red on the 27 Sept GPU full suite; issue #141 (re-justified; fix or un-quarantine when master is green)",
+ "tpcheck": "GPU full-suite red (D-822)",
+ "tickcheck": "GPU full-suite red (D-822)",
+ "soakcheck": "GPU full-suite red (D-822)",
+ "worldcheck": "real bug: redstone scheduled shutoff + piston sync-extend (D-836)",
+ "soundcheck": "the lander/mirror host has no ffmpeg so 50 clips stay unencoded; the fix (#9337) is itself queued behind this red; remove when #9337 lands (#10343)",
+ "glintdrawcheck": "whole-frame frame-to-frame diff is noise-dominated on the mirror (plain 589..4097 px, enchanted 394..4747 across runs, #11287); needs a crop to the zombie box, then un-quarantine",
+ "finalgate": "default run is green (sign-offs PENDING); the real gate is finalgatecheck --strict, red until every #10620 row is signed off (#10707)"
+}

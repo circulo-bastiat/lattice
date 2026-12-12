@@ -1,0 +1,69 @@
+{
+ "module": "nbt",
+ "seed": 2,
+ "n": 6,
+ "files": [
+  {
+   "file": "src/02n_nbt.js",
+   "stages": [
+    "selectorfiltercheck",
+    "levelupcheck",
+    "placefeaturecheck",
+    "selectornbtcheck",
+    "ticks11776check",
+    "region11775check"
+   ],
+   "baselineDropped": 0,
+   "mutants": [
+    {
+     "line": 25,
+     "mutation": "constant +1",
+     "before": "N.int = function (v) { return new Tag(3, v | 0); };",
+     "after": "N.int = function (v) { return new Tag(4, v | 0); };",
+     "status": "KILLED",
+     "by": "region11775check"
+    },
+    {
+     "line": 50,
+     "mutation": "constant +1",
+     "before": "N.longValue = function (t) { return typeof t.value === 'bigint' ? t.value : BigInt(t.type >= 5 ? (isNaN(t.value) ? 0 : Math.trunc(t.value)) ",
+     "after": "N.longValue = function (t) { return typeof t.value === 'bigint' ? t.value : BigInt(t.type >= 6 ? (isNaN(t.value) ? 0 : Math.trunc(t.value)) ",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 64,
+     "mutation": "negate return",
+     "before": "if (a.type !== b.type) return false;",
+     "after": "if (a.type !== b.type) return !false;",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 65,
+     "mutation": "flip ===",
+     "before": "if (a.type === 10) { if (a.value.size !== b.value.size) return false; var ok = true; a.value.forEach(function (v, k) { var o = b.value.get(k",
+     "after": "if (a.type !== 10) { if (a.value.size !== b.value.size) return false; var ok = true; a.value.forEach(function (v, k) { var o = b.value.get(k",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 98,
+     "mutation": "<= -> <",
+     "before": "if (f32) { for (var p = 1; p <= 9; p++) { var c = v.toPrecision(p); if (Math.fround(parseFloat(c)) === v) { s = String(parseFloat(c)); break",
+     "after": "if (f32) { for (var p = 1; p < 9; p++) { var c = v.toPrecision(p); if (Math.fround(parseFloat(c)) === v) { s = String(parseFloat(c)); break;",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 121,
+     "mutation": "negate if",
+     "before": "if (q === '') q = '\"';",
+     "after": "if (!q === '') q = '\"';",
+     "status": "SURVIVED"
+    }
+   ],
+   "skippedUnviable": 0,
+   "sites": 692,
+   "killed": 1,
+   "survived": 5,
+   "score": 0.16666666666666666
+  }
+ ]
+}

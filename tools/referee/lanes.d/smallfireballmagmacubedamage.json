@@ -1,0 +1,1 @@
+{"id":"smallfireballmagmacubedamage","mob":"magma_cube","nbt":"NoAI:1b","hp":true,"shoot":{"type":"small_fireball","x":3.5,"raw":"Motion:[0.1d,0d,0d],power:[0.1d,0d,0d]"},"note":"#13558: a NoAI magma_cube takes a small_fireball summoned 8 blocks behind it; per-tick Pos and Health = real-server per-mob projectile damage trace"}

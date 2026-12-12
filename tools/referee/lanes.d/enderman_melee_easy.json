@@ -1,0 +1,1 @@
+{ "id": "enderman_melee_easy", "mob": "enderman", "hurt": true, "diff": "easy", "note": "#12921: enderman melee on the unarmoured survival player at easy; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }

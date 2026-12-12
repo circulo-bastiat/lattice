@@ -1,0 +1,1 @@
+[ { "id": "pmeleetickcheck", "kind": "check", "file": "tools/pmeleetickcheck.mjs", "args": [], "why": "#13556: per-TICK player sword blow on a mob, engine vs the real 1.18.2 server (golden tools/referee/lockstep/golden/player-melee-tick.json from runpmeleetick.mjs): health lost, hurtTime, knockback speed each tick; breaks its own data." } ]

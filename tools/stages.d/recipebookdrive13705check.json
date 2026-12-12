@@ -1,0 +1,1 @@
+[{"id":"recipebookdrive13705check","kind":"check","file":"tools/recipebookdrive13705check.mjs","args":[],"browser":true,"why":"#13705: the recipe book driven in the built html with real mouse events: toggle, craftable filter, search, result click, +1 click, shift-click max (inventory 2x2, table 3x3), ghost slots, furnace fill; 3 breaks caught."}]

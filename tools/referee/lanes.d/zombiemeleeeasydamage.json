@@ -1,0 +1,1 @@
+{ "id": "zombiemeleeeasydamage", "mob": "zombie", "hurt": true, "ptrace": true, "diff": "easy", "note": "#13906: real-server zombie melee on the unarmoured survival player at easy; per tick player Health, HurtTime and Pos (knockback) -- compared with the engine in tools/lockstep-mobmeleeplayer.mjs" }

@@ -1,0 +1,8 @@
+[
+ {
+  "id": "patrolpeacefulcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#12942: PatrolSpawner returns before the timer on peaceful and refuses mushroom_fields (PatrolSpawner.java:21-58). Breaks its own data."
+ }
+]

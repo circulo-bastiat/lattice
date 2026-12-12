@@ -1,0 +1,8 @@
+[
+ {
+  "id": "signinkcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13452 AbstractSignBlock.onUse: ink_sac clears glowing text (only when glowing), a successful dye/sac use counts Stats.USED."
+ }
+]

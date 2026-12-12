@@ -1,0 +1,1 @@
+{ "id": "witherskelnowither", "mob": "wither_skeleton", "damage": true, "nbt": "NoAI:1b", "hurt": true, "effect": "wither 3 2", "note": "#13563: NoAI wither_skeleton given wither III: refused (WitherSkeletonEntity.canHaveStatusEffect), health flat" }

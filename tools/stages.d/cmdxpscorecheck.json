@@ -1,0 +1,1 @@
+[{"id": "cmdxpscorecheck", "kind": "check", "file": "tools/cmdxpscorecheck.mjs", "args": [], "why": "#13575 -- /xp add points (PlayerEntity.addExperience) accrues the death-screen Score (addScore); levels and set do not; breaks drop/alter that."}]

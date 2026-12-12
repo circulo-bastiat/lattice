@@ -1,0 +1,1 @@
+[{"id": "createworldchaincheck", "kind": "check", "file": "tools/createworldchaincheck.mjs", "args": [], "why": "#13613: Create New World screen -> Save -> genParams -> real genColumn (structures off, superflat preset, bonus chest); each cut must fail; breaks caught."}]

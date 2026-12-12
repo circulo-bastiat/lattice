@@ -1,0 +1,1 @@
+[{"id": "entityrender11599icheck", "kind": "check", "file": "tools/entityrender11599icheck.mjs", "args": [], "why": "#11599 part 9: rod/bow tiles, glow frame light, rotLerp, isShaking; each cut must fail; breaks caught."}]
