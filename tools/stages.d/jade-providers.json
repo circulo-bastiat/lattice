@@ -1,0 +1,1 @@
+[{"id": "jade-providers", "kind": "check", "file": "tools/jadecheck.mjs", "args": [], "why": "#13351 JADE-1: provider lines (name, harvest, crops, furnace, brewing, containers, jukebox, beehive, item frame, entity health/baby/effects/horse) equal the engine's own fields; 12 corrupted providers caught."}]

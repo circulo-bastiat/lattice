@@ -1,0 +1,1 @@
+[{"id": "entityrender11599jcheck", "kind": "check", "file": "tools/entityrender11599jcheck.mjs", "args": [], "why": "#11599 part 10: entity model classes vs vanilla getTexturedModelData (cuboid multiset) and renderer classes vs EntityRenderers registry; each cut must fail; breaks caught."}]

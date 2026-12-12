@@ -1,0 +1,1 @@
+{"id":"arrowvindicatordamage","mob":"vindicator","nbt":"NoAI:1b","hp":true,"shoot":{"type":"arrow","x":3.5,"motion":[2.5,0,0],"nbt":"crit:1b"},"note":"#13558: a NoAI vindicator takes a arrow summoned 8 blocks behind it; per-tick Pos and Health"}

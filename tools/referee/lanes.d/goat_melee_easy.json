@@ -1,0 +1,1 @@
+{ "id": "goat_melee_easy", "mob": "goat", "hurt": true, "diff": "easy", "note": "#12921: goat melee on the unarmoured survival player at easy; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }

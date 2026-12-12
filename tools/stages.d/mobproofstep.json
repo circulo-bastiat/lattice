@@ -1,0 +1,1 @@
+[ { "id": "mobproofstep", "kind": "check", "file": "tools/mobproofstep.mjs", "args": [], "why": "#13390: mobproof STEP/JUMP producer (slice 1-23): stepHeight, step course, jump velocity and fall damage per mob, engine vs .decomp chain; writes tools/mobproof/out/step.json." } ]

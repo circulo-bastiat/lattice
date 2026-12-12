@@ -1,0 +1,1 @@
+[ { "id": "lockstep-fireroster", "kind": "check", "file": "tools/lockstep-fireroster.mjs", "args": [], "why": "#12329: fire block damage per roster mob (IN_FIRE 1.0 every 10 ticks in the pen, fire-immune untouched) vs the server-anchored rule; writes mobproof/out/damage-fire-roster.json; breaks caught." } ]

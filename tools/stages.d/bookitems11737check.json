@@ -1,0 +1,1 @@
+[{"id":"bookitems11737check","kind":"check","file":"tools/bookitems11737check.mjs","args":[],"why":"#11737: KnowledgeBookItem.use + CommandBlockItem placement gate, wired into Use.rightClick / P.placeBlock; source breaks caught."}]

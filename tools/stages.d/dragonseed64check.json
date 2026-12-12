@@ -1,0 +1,9 @@
+[
+ {
+  "id": "dragonseed64check",
+  "kind": "check",
+  "file": "tools/dragonseed64check.mjs",
+  "args": [],
+  "why": "#13595: first End entry builds EnderDragonFight from the full 64-bit world seed (gateway shuffle + crystal ring key), checked against an independent java.util.Random."
+ }
+]

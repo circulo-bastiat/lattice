@@ -1,0 +1,1 @@
+[{"id":"dependscheck","kind":"check","file":"tools/dependscheck.mjs","args":[],"why":"#12872: go.mjs depends refuses a self-dependency and a duplicate Depends-on line (seen on #10620, #11467); 4 breaks caught."}]

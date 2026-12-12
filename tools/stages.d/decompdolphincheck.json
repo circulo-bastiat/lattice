@@ -1,0 +1,1 @@
+[{"id":"decompdolphincheck","kind":"check","file":"tools/decompdolphincheck.mjs","args":[],"why":"#12950: dolphin goal roster, constants, treasure/dry-out/air branches match DolphinEntity.java; breaks caught."}]

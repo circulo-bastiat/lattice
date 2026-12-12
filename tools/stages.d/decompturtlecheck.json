@@ -1,0 +1,1 @@
+[{"id":"decompturtlecheck","kind":"check","file":"tools/decompturtlecheck.mjs","args":[],"why":"#12864: turtle goals, attributes, egg/dig/travel/spawn constants match TurtleEntity.java; breaks caught."}]

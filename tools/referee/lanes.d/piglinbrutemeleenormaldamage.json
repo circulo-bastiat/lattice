@@ -1,0 +1,1 @@
+{"id":"piglinbrutemeleenormaldamage","mob":"piglin_brute","hurt":true,"ptrace":true,"diff":"normal","note":"#13906: real-server piglin_brute melee on the unarmoured survival player at normal; per tick player Health, HurtTime and Pos (knockback) -- compared with the engine in tools/lockstep-mobmeleeplayer.mjs"}

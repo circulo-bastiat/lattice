@@ -1,0 +1,1 @@
+[{"id":"teamtargetcheck","kind":"check","file":"tools/teamtargetcheck.mjs","args":[],"why":"#12960: TargetPredicate includeTeammates=false - canTargetLiving/NearestAttackable/Revenge/dropUntargetable/phantom refuse a scoreboard teammate; 3 breaks caught."}]

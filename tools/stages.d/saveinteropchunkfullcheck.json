@@ -1,0 +1,1 @@
+[{"id":"saveinteropchunkfullcheck","kind":"check","file":"tools/saveinteropchunkfullcheck.mjs","args":[],"why":"#13574 slice 3: NS.ChunkSerializer.chunk writes the top-level full-chunk compound of ChunkSerializer.serialize (key order, DataVersion 2975, yPos, PostProcessing, 9-bit Heightmaps, Tick.toNbt); breaks its own source."}]
