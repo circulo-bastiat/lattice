@@ -1,0 +1,1 @@
+{"id":"fireballguardiandamage","mob":"guardian","nbt":"NoAI:1b","hp":true,"shoot":{"type":"fireball","x":3.5,"raw":"Motion:[0.1d,0d,0d],power:[0.1d,0d,0d],ExplosionPower:1b"},"note":"#13558: a NoAI guardian takes a fireball summoned 8 blocks behind it; per-tick Pos and Health = real-server per-mob projectile damage trace"}

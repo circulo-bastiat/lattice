@@ -1,0 +1,1 @@
+[{"id":"blockmapcolor13616check","kind":"check","file":"tools/blockmapcolor13616check.mjs","args":[],"why":"#13616: block->MapColor id table parsed from the decompiled Blocks/Material/MapColor; breaks caught."}]

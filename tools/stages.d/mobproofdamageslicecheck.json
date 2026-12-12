@@ -1,0 +1,1 @@
+[ { "id": "mobproofdamageslicecheck", "kind": "check", "file": "tools/mobproofdamageslicecheck.mjs", "args": [], "why": "#13404: the damage-taken slice producer (melee gate, armor, fire, lava, drowning, void, magic, fall, leash knot) catches corrupted engine and vanilla data." } ]

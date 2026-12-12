@@ -1,0 +1,1 @@
+[{"id":"scan12908check","kind":"check","file":"tools/scan12908check.mjs","args":[],"why":"#12908 AUDIT-B-2b -- environment_scan placement modifier equals vanilla getPositions (start cell tested against the target, height limit). Node-only; 3 breaks caught."}]

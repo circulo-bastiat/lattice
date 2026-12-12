@@ -1,0 +1,1 @@
+{"id":"arrowsheepdamage","mob":"sheep","nbt":"NoAI:1b","hp":true,"shoot":{"type":"arrow","x":3.5,"motion":[2.5,0,0],"nbt":"crit:1b"},"note":"#13558: a NoAI sheep takes a arrow (speed 2.5) summoned 8 blocks behind it; per-tick Pos and Health = real-server per-mob projectile damage trace"}

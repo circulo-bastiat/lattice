@@ -1,0 +1,1 @@
+[{"id":"saveinteropcheck","kind":"check","file":"tools/saveinteropcheck.mjs","args":[],"why":"#13574 slice 1: NS.LevelDat (16bl_leveldat.js) writes the level.dat keys/types of LevelProperties.updateProperties + WorldBorder (parsed from .decomp), gzip roundtrip; breaks its own source."}]

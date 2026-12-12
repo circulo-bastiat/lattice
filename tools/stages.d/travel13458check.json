@@ -1,0 +1,1 @@
+[{"id":"travel13458check","kind":"check","file":"tools/travel13458check.mjs","args":[],"why":"#13458: LivingEntity.travel: climbable vy 0.2 on jump/collision, shallow-lava method_26317 gravity/16; 2 breaks caught."}]

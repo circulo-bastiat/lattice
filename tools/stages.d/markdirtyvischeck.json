@@ -1,0 +1,8 @@
+[
+ {
+  "id": "markdirtyvischeck",
+  "kind": "check",
+  "args": [],
+  "why": "#12871 AUDIT-A1 / KW-48 (#52): World.markDirty stamps vis[sy]=0x7FFF, sets the meshDirty bit and bumps meshGen; driven on the real source, with 4 mutated copies that must be caught."
+ }
+]

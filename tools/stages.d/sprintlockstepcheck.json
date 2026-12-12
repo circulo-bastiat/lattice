@@ -1,0 +1,1 @@
+[ { "id": "sprintlockstepcheck", "kind": "check", "file": "tools/sprintlockstepcheck.mjs", "args": [], "why": "#13567: scripted player sprint scenarios (key, 7-tick double-tap, sneak/item clear, sprint-jump boost, food<=6, wall, item blocks start, sprint-swim) vs a ClientPlayerEntity tick model; breaks its own model rules; real-server packet bot owed." } ]

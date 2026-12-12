@@ -1,0 +1,8 @@
+[
+ {
+  "id": "featurescenecheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13399 -- wolf/cat collar, enderman/spider eyes, slime/drowned overlay and elytra each draw through the real ER.visible scene with quads, are absent when off (untamed/invisible/no elytra), and a mob without the feature never draws them; breaks caught."
+ }
+]

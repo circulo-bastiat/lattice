@@ -1,0 +1,1 @@
+[{"id": "cmdtargetsparitycheck", "kind": "check", "file": "tools/cmdtargetsparitycheck.mjs", "args": [], "why": "#13575 -- an empty selector is argument.entity.notfound.player (gamemode, clear) / .entity (effect, enchant) as vanilla getPlayers/getEntities, not a silent success or a command-specific failure."}]
