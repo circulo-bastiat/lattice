@@ -1,0 +1,1 @@
+[{"id":"saveinteropserverworldcheck","kind":"check","file":"tools/saveinteropserverworldcheck.mjs","args":[],"why":"#13574 slice 7: the real 1.18.2 server opens an engine-written world (level.dat + region) with identical blocks/chest/furnace/sign, and the engine reads a server-saved chest back; breaks its own expectations."}]

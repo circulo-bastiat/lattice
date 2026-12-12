@@ -1,0 +1,3 @@
+[
+  { "id": "precipicesnowcheck", "kind": "check", "file": "tools/precipicesnowcheck.mjs", "args": [], "why": "ServerWorld.tickChunk iceandsnow: Biome.canSetIce/canSetSnow, snow layer + ice placement in the 1/16 column pass (#13584)." }
+]

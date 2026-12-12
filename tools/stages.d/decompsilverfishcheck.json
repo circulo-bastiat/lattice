@@ -1,0 +1,1 @@
+[{"id":"decompsilverfishcheck","kind":"check","file":"tools/decompsilverfishcheck.mjs","args":[],"why":"#12950: silverfish constants and goal roster match SilverfishEntity.java line by line; breaks caught."}]

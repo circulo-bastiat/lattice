@@ -1,0 +1,1 @@
+{ "id": "fox_melee_easy", "mob": "fox", "hurt": true, "diff": "easy", "note": "#12921: fox melee on the unarmoured survival player at easy; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }

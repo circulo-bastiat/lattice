@@ -1,0 +1,1 @@
+[{"id":"decomptntcheck","kind":"check","file":"tools/decomptntcheck.mjs","args":[],"why":"#12864: primed TNT fuse default/countdown, power 4.0, body-Y 0.0625, BREAK (no decay), water push and smoke match TntEntity.java; breaks caught."}]

@@ -1,0 +1,1 @@
+[{"id":"recipefillrefcheck","kind":"check","file":"tools/referee/recipefillrefcheck.mjs","args":[],"why":"#13705: RB.fill vs the real 1.18.2 server's place-recipe (CraftRequestC2SPacket/InputSlotFiller): 21 scenes, inventory slot-by-slot after every Craft Recipe Request; golden/recipefill.json; breaks caught."}]

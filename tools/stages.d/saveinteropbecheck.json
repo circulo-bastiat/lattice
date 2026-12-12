@@ -1,0 +1,1 @@
+[{"id":"saveinteropbecheck","kind":"check","file":"tools/saveinteropbecheck.mjs","args":[],"why":"#13574 slice 4: NS.ChunkSerializer.blockEntity writes chest/furnace/sign block-entity NBT as BlockEntity.createNbtWithIdentifyingData + Inventories.writeNbt + AbstractFurnaceBlockEntity/SignBlockEntity.writeNbt; breaks its own source."}]

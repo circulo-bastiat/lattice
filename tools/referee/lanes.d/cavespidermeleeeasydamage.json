@@ -1,0 +1,1 @@
+{ "id": "cavespidermeleeeasydamage", "mob": "cave_spider", "hurt": true, "ptrace": true, "diff": "easy", "note": "#13906: real-server cave_spider (poison effect not yet compared) melee on the unarmoured survival player at easy; per tick player Health, HurtTime and Pos (knockback) -- compared with the engine in tools/lockstep-mobmeleeplayer.mjs" }

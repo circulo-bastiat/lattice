@@ -1,0 +1,9 @@
+[
+ {
+  "id": "structgolden-ocean",
+  "kind": "check",
+  "file": "tools/structgolden-ocean.mjs",
+  "args": [],
+  "why": "#13602: ocean ruins, shipwrecks, ocean monuments and buried treasure put their candidate start chunk where vanilla's RandomSpreadStructurePlacement does, checked against the JDK's own java.util.Random over 676 regions; breaks a region index and must see it."
+ }
+]

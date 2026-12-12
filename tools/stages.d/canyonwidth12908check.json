@@ -1,0 +1,8 @@
+[
+ {
+  "id": "canyonwidth12908check",
+  "kind": "check",
+  "args": [],
+  "why": "#12908 AUDIT-B-2b -- canyon carver width table shrinks a disc by 1/sqrt(w) like RavineCarver.isPositionExcluded (was multiplied and smoothed). Node-only."
+ }
+]
