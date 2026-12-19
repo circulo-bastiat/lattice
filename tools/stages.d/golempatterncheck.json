@@ -1,0 +1,8 @@
+[
+ {
+  "id": "golempatterncheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13218: BlockPattern.searchAround's 24 orientations for the snow/iron golem (sideways and upside-down builds) via SG.onBlockAdded; src/07zq_snowgolem.js SG.blockPatternSearch."
+ }
+]

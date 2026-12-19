@@ -1,0 +1,1 @@
+[ { "id": "lockstep-fallroster", "kind": "check", "file": "tools/lockstep-fallroster.mjs", "args": [], "why": "#12329: fall damage per roster mob (10-block drop; immune chain, horse 2, fox 5, goat 0, others 7) vs the vanilla handleFallDamage/computeFallDamage rule; writes mobproof/out/damage-fall-roster.json; breaks caught." } ]

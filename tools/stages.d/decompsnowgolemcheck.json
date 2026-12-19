@@ -1,0 +1,1 @@
+[{"id":"decompsnowgolemcheck","kind":"check","file":"tools/decompsnowgolemcheck.mjs","args":[],"why":"#12950: snow golem constants match SnowGolemEntity.java line by line; breaks caught."}]

@@ -1,0 +1,1 @@
+[{"id":"tntwatercheck","kind":"check","file":"tools/tntwatercheck.mjs","args":[],"why":"#13172: primed TNT in flowing water is pushed by the current once per tick, after the move and only while the fuse is live (TntEntity.tick updateWaterState); same TNT in air is not; 3 breaks caught."}]

@@ -1,0 +1,9 @@
+[
+ {
+  "id": "shiftcraftcheck",
+  "kind": "check",
+  "file": "tools/shiftcraftcheck.mjs",
+  "args": [],
+  "why": "#14364: shift-clicking a crafting result (the player's 2x2 and the crafting table's 3x3) crafts every batch the grid allows, like vanilla's quickMoveStack loop; Menu.refreshCraftResult recomputes the result inside the loop. Drives the real Menu.doClick; anti-vacuity runs the bug (no recompute) and must see ONE batch."
+ }
+]

@@ -1,0 +1,1 @@
+{"id":"llamaspitstraydamage","mob":"stray","nbt":"NoAI:1b","hp":true,"shoot":{"type":"llama_spit","x":3.5,"raw":"Motion:[1.5d,0d,0d]"},"note":"#13734: a NoAI stray takes a llama_spit summoned 8 blocks behind it; per-tick Pos and Health = real-server per-mob projectile damage trace"}

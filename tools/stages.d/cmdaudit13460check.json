@@ -1,0 +1,1 @@
+[{"id": "cmdaudit13460check", "kind": "check", "file": "tools/cmdaudit13460check.mjs", "args": [], "why": "#13460 -- /seed returns (int)seed per SeedCommand.java, through the real dispatcher; breaks feed the old constant 1 and wrong truncations."}]

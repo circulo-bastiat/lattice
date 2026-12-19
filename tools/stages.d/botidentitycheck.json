@@ -1,0 +1,3 @@
+[
+  { "id": "botidentitycheck", "kind": "check", "file": "tools/botidentitycheck.mjs", "args": [] }
+]

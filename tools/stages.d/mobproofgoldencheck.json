@@ -1,0 +1,3 @@
+[
+  { "id": "mobproofgoldencheck", "kind": "check", "file": "tools/mobproofgoldencheck.mjs", "args": [] }
+]

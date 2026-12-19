@@ -1,0 +1,8 @@
+[
+ {
+  "id": "lightningparitycheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13633 AUDIT-B9-R15: the divergences the line-by-line .decomp comparison of src/07zzc_lightning.js found and fixed - struck-entity box is bounding-box overlap and includes the player, AbstractDecorationEntity exempt, LIGHTNING_BOLT damage source, spawnFire isAir + 30+nextInt(10) fire delay + soul fire, game event last, thunder-block RNG order and horse corner position, getLightningPos players/bounding boxes. Node-only (the lightningcheck harness)."
+ }
+]

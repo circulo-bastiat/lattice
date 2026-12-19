@@ -1,0 +1,820 @@
+{
+"_doc": "#13400 per-type matrix. Row = .decomp class under net/minecraft/command/argument. cases: [line, expect, gapNote?]; expect = 'OK' | 'k:<lang key>|<arg>|..' (exact vanilla message = en_us template filled; the key must occur in the class's .decomp source) | 'lit:<text>' (Brigadier built-in or exec-time text). sug: null (the .decomp class has no listSuggestions/getSuggestions) | [line, 'start:a,b' | 'start:*' (non-empty), gapNote?]. A gapNote means the engine DEVIATES from vanilla today: the check asserts it still deviates and fails when the gap closes, so the note must then be removed. Exec-time outcomes after a successful parse (e.g. 'An unexpected error occurred' from this test harness's mock world) are pinned as lit: only where the argument parsed.",
+"_setup": [
+"scoreboard objectives add o dummy",
+"team add t"
+],
+"_ruled": {
+"ArgumentSerializer": "network tree sync, single-player (11497)",
+"ConstantArgumentSerializer": "11497",
+"DoubleArgumentSerializer": "11497",
+"FloatArgumentSerializer": "11497",
+"IntegerArgumentSerializer": "11497",
+"LongArgumentSerializer": "11497",
+"StringArgumentSerializer": "11497",
+"TestClassArgumentType": "GameTest (11497)",
+"TestFunctionArgumentType": "GameTest (11497)"
+},
+"AngleArgumentType": {
+"cases": [
+[
+"spawnpoint @s 1 2 3 90",
+"OK"
+],
+[
+"spawnpoint @s 1 2 3 x",
+"lit:Expected float",
+"engine says Expected double; AngleArgumentType.parse calls readFloat"
+]
+],
+"sug": null
+},
+"ArgumentTypes": {
+"cases": [
+[
+"give @s diamond",
+"OK"
+],
+[
+"give",
+"lit:Unknown or incomplete command, see below for error"
+]
+],
+"sug": null
+},
+"BlockArgumentParser": {
+"cases": [
+[
+"setblock 1 2 3 oak_stairs[facing=east,half=bottom]",
+"OK"
+],
+[
+"setblock 1 70 3 nosuch",
+"k:argument.block.id.invalid|minecraft:nosuch"
+],
+[
+"setblock 1 70 3 oak_stairs[nosuch=1]",
+"k:argument.block.property.unknown|minecraft:oak_stairs|nosuch"
+],
+[
+"setblock 1 70 3 oak_stairs[facing=up]",
+"k:argument.block.property.invalid|minecraft:oak_stairs|up|facing"
+],
+[
+"setblock 1 70 3 oak_stairs[facing=east,facing=west]",
+"k:argument.block.property.duplicate|facing|minecraft:oak_stairs"
+],
+[
+"setblock 1 70 3 oak_stairs[facing]",
+"k:argument.block.property.novalue|facing|minecraft:oak_stairs"
+],
+[
+"setblock 1 70 3 oak_stairs[facing=east",
+"k:argument.block.property.unclosed"
+],
+[
+"setblock 1 70 3 #minecraft:logs",
+"k:argument.block.tag.disallowed"
+]
+],
+"sug": [
+"setblock 1 2 3 oak_stairs[",
+"*",
+"engine suggests nothing inside [ (vanilla: property names)"
+]
+},
+"BlockPosArgumentType": {
+"cases": [
+[
+"setblock 1 2 3 stone",
+"OK"
+],
+[
+"setblock 1 2 x stone",
+"lit:Expected integer"
+],
+[
+"setblock 1 500 3 stone",
+"k:argument.pos.outofworld"
+]
+],
+"sug": [
+"setblock ",
+"10:~,~ ~,~ ~ ~",
+"engine omits '~ ~' (suggestPositions adds x, x y, x y z)"
+]
+},
+"BlockPredicateArgumentType": {
+"cases": [
+[
+"execute if block 1 2 3 #minecraft:logs run say hi",
+"OK"
+],
+[
+"execute if block 1 2 3 #minecraft:nosuch run say hi",
+"k:arguments.block.tag.unknown|minecraft:nosuch",
+"engine prints the tag without its namespace (nosuch)"
+]
+],
+"sug": [
+"execute if block 1 2 3 #minecraft:lo",
+"*",
+"engine suggests no block tags"
+]
+},
+"BlockStateArgument": {
+"cases": [
+[
+"setblock 1 2 3 oak_stairs[facing=east,half=bottom]",
+"OK"
+],
+[
+"setblock 1 2 3 oak_stairs[facing=up]",
+"k:argument.block.property.invalid|minecraft:oak_stairs|up|facing"
+]
+],
+"sug": null
+},
+"BlockStateArgumentType": {
+"cases": [
+[
+"setblock 1 2 3 stone",
+"OK"
+],
+[
+"setblock 1 2 3 notablock",
+"k:argument.block.id.invalid|minecraft:notablock"
+]
+],
+"sug": [
+"setblock 1 2 3 oak_sta",
+"*"
+]
+},
+"BrigadierArgumentTypes": {
+"cases": [
+[
+"give @s diamond 3",
+"OK"
+],
+[
+"give @s diamond x",
+"lit:Expected integer"
+]
+],
+"sug": null
+},
+"ColorArgumentType": {
+"cases": [
+[
+"team modify t color red",
+"OK"
+],
+[
+"team modify t color nosuchcolor",
+"k:argument.color.invalid|nosuchcolor"
+]
+],
+"sug": [
+"team modify t color gr",
+"21:gray,green"
+]
+},
+"ColumnPosArgumentType": {
+"cases": [
+[
+"forceload query 1 2",
+"lit:An unexpected error occurred trying to execute that command"
+],
+[
+"forceload query 1",
+"k:argument.pos2d.incomplete"
+],
+[
+"forceload query 1 x",
+"lit:Expected integer"
+]
+],
+"sug": [
+"forceload query ",
+"17:~,~ ~"
+]
+},
+"CommandFunctionArgumentType": {
+"cases": [
+[
+"function minecraft:x",
+"k:arguments.function.unknown|minecraft:x"
+],
+[
+"function #minecraft:x",
+"k:arguments.function.tag.unknown|minecraft:x"
+],
+[
+"function",
+"lit:Unknown or incomplete command, see below for error"
+]
+],
+"sug": null
+},
+"CoordinateArgument": {
+"cases": [
+[
+"tp 1.5 2 3",
+"OK"
+],
+[
+"setblock 1 x 3 stone",
+"lit:Expected integer"
+],
+[
+"setblock ~ ~ ^ stone",
+"k:argument.pos.mixed"
+]
+],
+"sug": null
+},
+"DefaultPosArgument": {
+"cases": [
+[
+"setblock ~1 ~ ~-2 stone",
+"OK"
+],
+[
+"setblock ~a ~ ~ stone",
+"lit:Expected double"
+],
+[
+"setblock 1 2 stone",
+"lit:Expected integer"
+]
+],
+"sug": null
+},
+"DimensionArgumentType": {
+"cases": [
+[
+"execute in minecraft:overworld run say hi",
+"OK"
+],
+[
+"execute in nosuch run say hi",
+"k:argument.dimension.invalid|minecraft:nosuch",
+"engine prints the id without namespace (nosuch)"
+]
+],
+"sug": [
+"execute in ",
+"12:minecraft:overworld,minecraft:the_end,minecraft:the_nether",
+"engine suggests the execute sub-commands instead of dimensions"
+]
+},
+"EnchantmentArgumentType": {
+"cases": [
+[
+"enchant @s sharpness",
+"lit:Player is not holding any item"
+],
+[
+"enchant @s nosuchench",
+"lit:Unknown enchantment: minecraft:nosuchench"
+]
+],
+"sug": [
+"enchant @s sharp",
+"12:minecraft:sharpness",
+"engine suggests the bare path; suggestIdentifiers yields Identifier.toString()"
+]
+},
+"EntityAnchorArgumentType": {
+"cases": [
+[
+"execute anchored eyes run say hi",
+"OK"
+],
+[
+"execute anchored x run say hi",
+"k:argument.anchor.invalid|x"
+]
+],
+"sug": [
+"execute anchored ",
+"18:eyes,feet"
+]
+},
+"EntityArgumentType": {
+"cases": [
+[
+"kill @s",
+"OK"
+],
+[
+"kill @e[type=cow",
+"lit:Expected end of options"
+],
+[
+"kill @e[type=cow]",
+"k:argument.entity.notfound.entity"
+],
+[
+"gamemode creative nosuchperson",
+"k:argument.entity.notfound.player"
+],
+[
+"gamemode creative @e",
+"k:argument.player.entities"
+]
+],
+"sug": [
+"kill @",
+"6:@a,@e,@p,@r,@s"
+]
+},
+"EntitySummonArgumentType": {
+"cases": [
+[
+"summon minecraft:cow",
+"lit:Unable to summon entity"
+],
+[
+"summon nosuch",
+"lit:Unknown entity: minecraft:nosuch"
+]
+],
+"sug": null
+},
+"GameProfileArgumentType": {
+"cases": [
+[
+"op nosuchperson",
+"k:argument.player.unknown",
+"/op /deop /ban /pardon /whitelist are not registered, so no command consumes a GameProfile argument"
+]
+],
+"sug": [
+"op ",
+"4:Player",
+"engine suggests the command list; no command consumes a GameProfile"
+]
+},
+"IdentifierArgumentType": {
+"cases": [
+[
+"give @s minecraft:stick",
+"OK"
+],
+[
+"give @s mine:craft:x",
+"k:argument.item.id.invalid|mine:craft:x"
+]
+],
+"sug": null
+},
+"ItemPredicateArgumentType": {
+"cases": [
+[
+"clear @s minecraft:stick",
+"OK"
+],
+[
+"clear @s #minecraft:nosuchtag",
+"lit:Unknown item tag 'TagKey[minecraft:item / minecraft:nosuchtag]'"
+]
+],
+"sug": [
+"clear @s #minecraft:pl",
+"*",
+"engine suggests nothing for tags"
+]
+},
+"ItemSlotArgumentType": {
+"cases": [
+[
+"item replace entity @s weapon.mainhand with stick",
+"OK"
+],
+[
+"item replace entity @s nosuch with stick",
+"k:slot.unknown|nosuch"
+]
+],
+"sug": [
+"item replace entity @s weapon.m",
+"24:weapon.mainhand"
+]
+},
+"ItemStackArgument": {
+"cases": [
+[
+"give @s diamond 3",
+"OK"
+],
+[
+"give @s notanitem",
+"k:argument.item.id.invalid|minecraft:notanitem"
+]
+],
+"sug": null
+},
+"ItemStackArgumentType": {
+"cases": [
+[
+"give @s minecraft:stick",
+"OK"
+],
+[
+"give @s #minecraft:planks",
+"k:argument.item.tag.disallowed"
+],
+[
+"give @s stick 0",
+"lit:Integer must not be less than 1, found 0"
+]
+],
+"sug": [
+"give @s min",
+"9:minecraft:minecart",
+"engine suggests the bare path"
+]
+},
+"ItemStringReader": {
+"cases": [
+[
+"give @s stick{display:{Name:'\"x\"'}}",
+"OK"
+],
+[
+"give @s stick{",
+"lit:Expected '}'"
+],
+[
+"give @s #minecraft:planks",
+"k:argument.item.tag.disallowed"
+]
+],
+"sug": [
+"give @s minecraft:sti",
+"*",
+"engine ignores the minecraft: prefix when completing item ids"
+]
+},
+"LookingPosArgument": {
+"cases": [
+[
+"tp @s ^ ^ ^1",
+"OK"
+],
+[
+"setblock ^ ^ ~ stone",
+"k:argument.pos.mixed"
+]
+],
+"sug": null
+},
+"MessageArgumentType": {
+"cases": [
+[
+"say hello @s",
+"OK"
+],
+[
+"msg",
+"lit:Unknown or incomplete command, see below for error"
+]
+],
+"sug": null
+},
+"NbtCompoundArgumentType": {
+"cases": [
+[
+"give @s stick{a:1}",
+"OK"
+],
+[
+"give @s stick{a:",
+"lit:Expected value"
+]
+],
+"sug": null
+},
+"NbtElementArgumentType": {
+"cases": [
+[
+"data modify storage x:y a set value 5",
+"OK"
+],
+[
+"data modify entity @s Health set value {",
+"lit:Expected '}'"
+]
+],
+"sug": null
+},
+"NbtPathArgumentType": {
+"cases": [
+[
+"data get entity @s Health",
+"OK"
+],
+[
+"data get entity @s a..b",
+"lit:Invalid NBT path element"
+]
+],
+"sug": null
+},
+"NumberRangeArgumentType": {
+"cases": [
+[
+"execute if entity @s[distance=1..5] run say hi",
+"OK"
+],
+[
+"execute if entity @s[distance=5..1] run say hi",
+"lit:Min cannot be bigger than max"
+]
+],
+"sug": null
+},
+"OperationArgumentType": {
+"cases": [
+[
+"scoreboard players operation @s o += @s o",
+"OK"
+],
+[
+"scoreboard players operation @s o x @s o",
+"lit:Invalid operation"
+]
+],
+"sug": [
+"scoreboard players operation @s o ",
+"35:%=,*=,+=,-=,/=,<,=,>,><"
+]
+},
+"ParticleEffectArgumentType": {
+"cases": [
+[
+"particle minecraft:flame",
+"OK"
+],
+[
+"particle nosuch",
+"lit:Unknown particle: nosuch"
+]
+],
+"sug": [
+"particle minecraft:fl",
+"*",
+"engine suggests no particle ids"
+]
+},
+"PosArgument": {
+"cases": [
+[
+"setblock ~ ~ ~ stone",
+"OK"
+],
+[
+"setblock ~ ~ ^ stone",
+"k:argument.pos.mixed"
+]
+],
+"sug": null
+},
+"RegistryKeyArgumentType": {
+"cases": [
+[
+"placefeature nosuch",
+"k:commands.placefeature.invalid|minecraft:nosuch"
+]
+],
+"sug": [
+"placefeature minecraft:",
+"*",
+"engine suggests no registry ids"
+]
+},
+"RegistryPredicateArgumentType": {
+"cases": [
+[
+"locatebiome nosuch",
+"k:commands.locatebiome.invalid|minecraft:nosuch"
+],
+[
+"locate nosuch",
+"k:commands.locate.invalid|minecraft:nosuch"
+]
+],
+"sug": [
+"locatebiome minecraft:pl",
+"*",
+"engine suggests no registry ids"
+]
+},
+"RotationArgumentType": {
+"cases": [
+[
+"tp @s ~ ~ ~ 10 ~",
+"OK"
+],
+[
+"execute rotated 10 run say hi",
+"lit:Expected double"
+]
+],
+"sug": null
+},
+"ScoreHolderArgumentType": {
+"cases": [
+[
+"scoreboard players set @s o 1",
+"OK"
+],
+[
+"scoreboard players set @e[type=cow] o 1",
+"OK"
+]
+],
+"sug": [
+"scoreboard players set ",
+"*"
+]
+},
+"ScoreboardCriterionArgumentType": {
+"cases": [
+[
+"scoreboard objectives add p dummy",
+"OK"
+],
+[
+"scoreboard objectives add o nosuchcrit",
+"k:argument.criteria.invalid|nosuchcrit"
+]
+],
+"sug": [
+"scoreboard objectives add p dum",
+"*"
+]
+},
+"ScoreboardObjectiveArgumentType": {
+"cases": [
+[
+"scoreboard players set @s o 1",
+"OK"
+],
+[
+"scoreboard objectives remove nosuch",
+"lit:Unknown scoreboard objective 'nosuch'"
+]
+],
+"sug": [
+"scoreboard objectives remove ",
+"*"
+]
+},
+"ScoreboardSlotArgumentType": {
+"cases": [
+[
+"scoreboard objectives setdisplay sidebar o",
+"OK"
+],
+[
+"scoreboard objectives setdisplay nosuchslot o",
+"k:argument.scoreboardDisplaySlot.invalid|nosuchslot"
+]
+],
+"sug": [
+"scoreboard objectives setdisplay si",
+"*"
+]
+},
+"StatusEffectArgumentType": {
+"cases": [
+[
+"effect give @s speed",
+"OK"
+],
+[
+"effect give @s nosucheffect",
+"lit:Unknown effect: minecraft:nosucheffect"
+]
+],
+"sug": [
+"effect give @s spe",
+"16:minecraft:speed",
+"engine suggests the bare path"
+]
+},
+"SwizzleArgumentType": {
+"cases": [
+[
+"execute align xz run say hi",
+"OK"
+],
+[
+"execute align xx run say hi",
+"lit:Invalid swizzle, expected combination of 'x', 'y' and 'z'"
+]
+],
+"sug": null
+},
+"TeamArgumentType": {
+"cases": [
+[
+"team add u",
+"OK"
+],
+[
+"team remove nosuchteam",
+"k:team.notFound|nosuchteam"
+]
+],
+"sug": [
+"team remove ",
+"*"
+]
+},
+"TextArgumentType": {
+"cases": [
+[
+"tellraw @s {\"text\":\"hi\"}",
+"OK"
+],
+[
+"tellraw @s {\"text\":",
+"lit:Invalid chat component: End of input at line 1 column 9 path $.text"
+]
+],
+"sug": null
+},
+"TimeArgumentType": {
+"cases": [
+[
+"time add 5t",
+"OK"
+],
+[
+"time add 5x",
+"k:argument.time.invalid_unit"
+],
+[
+"time add -5t",
+"k:argument.time.invalid_tick_count"
+]
+],
+"sug": [
+"time add 1",
+"10:1d,1s,1t",
+"engine suggests nothing (vanilla: unit suffixes d, s, t)"
+]
+},
+"UuidArgumentType": {
+"cases": [
+[
+"kill 00000000-0000-0000-0000-000000000001",
+"k:argument.entity.notfound.entity"
+]
+],
+"sug": null
+},
+"Vec2ArgumentType": {
+"cases": [
+[
+"worldborder center 0 0",
+"lit:An unexpected error occurred trying to execute that command"
+],
+[
+"worldborder center 1",
+"k:argument.pos2d.incomplete"
+]
+],
+"sug": [
+"worldborder center ",
+"20:~,~ ~",
+"engine omits '~' (suggestColumnPositions adds x, x z)"
+]
+},
+"Vec3ArgumentType": {
+"cases": [
+[
+"tp 1.5 2 3",
+"OK"
+],
+[
+"execute positioned 1 2",
+"k:argument.pos3d.incomplete",
+"engine says Expected ' ' instead of the incomplete-coordinates message"
+],
+[
+"execute positioned ^ ~ ~ run say hi",
+"k:argument.pos.mixed"
+]
+],
+"sug": [
+"execute positioned ",
+"20:as,~,~ ~,~ ~ ~",
+"engine omits '~ ~'"
+]
+}
+}

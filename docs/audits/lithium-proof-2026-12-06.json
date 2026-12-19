@@ -1,0 +1,256 @@
+{
+ "baseSha": "48218f7df",
+ "headSha": "23cd2fb20",
+ "ticks": 150,
+ "reps": 3,
+ "before": {
+  "flat200": {
+   "fps": [
+    "d3ce1f06/200e/24i"
+   ],
+   "fp": "d3ce1f06/200e/24i",
+   "entities": 200,
+   "mean": 12.10414538666666,
+   "p95": 20.242469999999912,
+   "sub": {
+    "pathfinding": 1.129200493333335,
+    "goal/sensor ticking": 1.8092493999999064,
+    "POI search": 0,
+    "entity-vs-block collision": 2.8102804066652394,
+    "VoxelShape lookup (shapeAt)": 0.46871231333472146,
+    "entity-vs-entity lookup": 4.997725579999824,
+    "block entities (hopper/furnace)": 0.02449287333333738,
+    "redstone updates": 0.06933070666667694,
+    "explosions": 0.04302456666666179,
+    "other entity ticking": 0.10798774666680515,
+    "random ticks": 0.014281326666671248,
+    "spawning": 0,
+    "fluid ticks": 0.5786854266666676,
+    "scheduled tick queue": 0.0014080200000012155
+   },
+   "subP95": {
+    "pathfinding": 6.352896999999871,
+    "goal/sensor ticking": 3.0166899999989027,
+    "POI search": 0,
+    "entity-vs-block collision": 3.3967619999812086,
+    "VoxelShape lookup (shapeAt)": 0.9127189999883285,
+    "entity-vs-entity lookup": 5.854453999998896,
+    "block entities (hopper/furnace)": 0.07652399999983572,
+    "redstone updates": 0.5463999999999487,
+    "explosions": 0,
+    "other entity ticking": 0.15761399999792047,
+    "random ticks": 0.030594999999948413,
+    "spawning": 0,
+    "fluid ticks": 3.6879990000004454,
+    "scheduled tick queue": 0
+   }
+  },
+  "terrain": {
+   "fps": [
+    "f33e42/120e/0i"
+   ],
+   "fp": "f33e42/120e/0i",
+   "entities": 120,
+   "mean": 8.253486233333325,
+   "p95": 31.17173899999989,
+   "sub": {
+    "pathfinding": 2.2385692400010098,
+    "goal/sensor ticking": 1.4684891066659247,
+    "POI search": 0,
+    "entity-vs-block collision": 1.2914421533330112,
+    "VoxelShape lookup (shapeAt)": 0.3950049133344343,
+    "entity-vs-entity lookup": 2.262881526666535,
+    "block entities (hopper/furnace)": 0.0015584600000238425,
+    "redstone updates": 0.1457111866666719,
+    "explosions": 0,
+    "other entity ticking": 0.0979131066666317,
+    "random ticks": 0.031397753333332425,
+    "spawning": 0,
+    "fluid ticks": 0.1413950200000075,
+    "scheduled tick queue": 0.01612413333334492
+   },
+   "subP95": {
+    "pathfinding": 24.258259999999154,
+    "goal/sensor ticking": 2.2626510000013695,
+    "POI search": 0,
+    "entity-vs-block collision": 1.7095069999681982,
+    "VoxelShape lookup (shapeAt)": 1.7000400000199534,
+    "entity-vs-entity lookup": 3.0645760000008977,
+    "block entities (hopper/furnace)": 0.0020629999999073334,
+    "redstone updates": 0.6593479999994543,
+    "explosions": 0,
+    "other entity ticking": 0.12928099999908227,
+    "random ticks": 0.06727999999998246,
+    "spawning": 0,
+    "fluid ticks": 0.7288700000001427,
+    "scheduled tick queue": 0.009072999999489184
+   }
+  },
+  "many": {
+   "fps": [
+    "46d5737e/600e/0i"
+   ],
+   "fp": "46d5737e/600e/0i",
+   "entities": 600,
+   "mean": 88.40245471999997,
+   "p95": 104.28920800000014,
+   "sub": {
+    "pathfinding": 6.286351906667333,
+    "goal/sensor ticking": 6.4710273533355025,
+    "POI search": 0,
+    "entity-vs-block collision": 31.678397613330358,
+    "VoxelShape lookup (shapeAt)": 2.277594300008303,
+    "entity-vs-entity lookup": 40.78273764666627,
+    "block entities (hopper/furnace)": 0.004592313333318998,
+    "redstone updates": 0,
+    "explosions": 0,
+    "other entity ticking": 0.4459151600003258,
+    "random ticks": 0.026013353333279005,
+    "spawning": 0,
+    "fluid ticks": 0,
+    "scheduled tick queue": 0
+   },
+   "subP95": {
+    "pathfinding": 20.52470300027744,
+    "goal/sensor ticking": 7.477312000001348,
+    "POI search": 0,
+    "entity-vs-block collision": 33.84764200000791,
+    "VoxelShape lookup (shapeAt)": 3.3523609999610926,
+    "entity-vs-entity lookup": 42.351258999988204,
+    "block entities (hopper/furnace)": 0.007070999999996275,
+    "redstone updates": 0,
+    "explosions": 0,
+    "other entity ticking": 0.5054360000112865,
+    "random ticks": 0.04119100000002618,
+    "spawning": 0,
+    "fluid ticks": 0,
+    "scheduled tick queue": 0
+   }
+  }
+ },
+ "after": {
+  "flat200": {
+   "fps": [
+    "d3ce1f06/200e/24i"
+   ],
+   "fp": "d3ce1f06/200e/24i",
+   "entities": 200,
+   "mean": 6.988842526666662,
+   "p95": 14.28575699999999,
+   "sub": {
+    "pathfinding": 0.9804365066665575,
+    "goal/sensor ticking": 1.7386717066663042,
+    "POI search": 0,
+    "entity-vs-block collision": 1.4723280399980854,
+    "VoxelShape lookup (shapeAt)": 0.4715464399998579,
+    "entity-vs-entity lookup": 1.3020720666667436,
+    "block entities (hopper/furnace)": 0.023406959999990703,
+    "redstone updates": 0.07119538666665903,
+    "explosions": 0.05719868666666874,
+    "other entity ticking": 0.10180951333345699,
+    "random ticks": 0.013344253333334563,
+    "spawning": 0,
+    "fluid ticks": 0.6263320066666862,
+    "scheduled tick queue": 0.0014348733333357207
+   },
+   "subP95": {
+    "pathfinding": 4.731997999998498,
+    "goal/sensor ticking": 3.185071000002722,
+    "POI search": 0,
+    "entity-vs-block collision": 1.8384199999911743,
+    "VoxelShape lookup (shapeAt)": 0.91569800000957,
+    "entity-vs-entity lookup": 1.6422839999994494,
+    "block entities (hopper/furnace)": 0.07499200000006567,
+    "redstone updates": 0.536375999999791,
+    "explosions": 0,
+    "other entity ticking": 0.1512450000013814,
+    "random ticks": 0.03685399999994843,
+    "spawning": 0,
+    "fluid ticks": 4.023633000000018,
+    "scheduled tick queue": 0
+   }
+  },
+  "terrain": {
+   "fps": [
+    "f33e42/120e/0i"
+   ],
+   "fp": "f33e42/120e/0i",
+   "entities": 120,
+   "mean": 5.713623093333317,
+   "p95": 23.56533999999988,
+   "sub": {
+    "pathfinding": 1.842405006667233,
+    "goal/sensor ticking": 1.4991867133336867,
+    "POI search": 0,
+    "entity-vs-block collision": 0.7982188599995319,
+    "VoxelShape lookup (shapeAt)": 0.4129661866675406,
+    "entity-vs-entity lookup": 0.5946480266665064,
+    "block entities (hopper/furnace)": 0.001465146666637338,
+    "redstone updates": 0.15642991333333156,
+    "explosions": 0,
+    "other entity ticking": 0.10131991333318031,
+    "random ticks": 0.03315776666665291,
+    "spawning": 0,
+    "fluid ticks": 0.14922694666664332,
+    "scheduled tick queue": 0.016203159999974258
+   },
+   "subP95": {
+    "pathfinding": 18.443808999998055,
+    "goal/sensor ticking": 2.3922179999995024,
+    "POI search": 0,
+    "entity-vs-block collision": 1.0435470000006717,
+    "VoxelShape lookup (shapeAt)": 1.8409340000343946,
+    "entity-vs-entity lookup": 0.8133089999946606,
+    "block entities (hopper/furnace)": 0.0021430000001601,
+    "redstone updates": 0.7456979999992654,
+    "explosions": 0,
+    "other entity ticking": 0.13801400000056674,
+    "random ticks": 0.07133599999997386,
+    "spawning": 0,
+    "fluid ticks": 0.8410589999998592,
+    "scheduled tick queue": 0.009184999999888532
+   }
+  },
+  "many": {
+   "fps": [
+    "46d5737e/600e/0i"
+   ],
+   "fp": "46d5737e/600e/0i",
+   "entities": 600,
+   "mean": 40.661368986666666,
+   "p95": 50.51163799999995,
+   "sub": {
+    "pathfinding": 4.287638459998276,
+    "goal/sensor ticking": 5.867867653333622,
+    "POI search": 0,
+    "entity-vs-block collision": 15.345683773336793,
+    "VoxelShape lookup (shapeAt)": 2.310802806663102,
+    "entity-vs-entity lookup": 12.230997240000882,
+    "block entities (hopper/furnace)": 0.003857513333332463,
+    "redstone updates": 0,
+    "explosions": 0,
+    "other entity ticking": 0.384574466666766,
+    "random ticks": 0.02427535999996773,
+    "spawning": 0,
+    "fluid ticks": 0,
+    "scheduled tick queue": 0
+   },
+   "subP95": {
+    "pathfinding": 11.914028000026065,
+    "goal/sensor ticking": 7.108180000001994,
+    "POI search": 0,
+    "entity-vs-block collision": 16.965093000039815,
+    "VoxelShape lookup (shapeAt)": 3.4213830000981034,
+    "entity-vs-entity lookup": 13.18431599999576,
+    "block entities (hopper/furnace)": 0.00544800000000123,
+    "redstone updates": 0,
+    "explosions": 0,
+    "other entity ticking": 0.45962800000233983,
+    "random ticks": 0.0408909999999878,
+    "spawning": 0,
+    "fluid ticks": 0,
+    "scheduled tick queue": 0
+   }
+  }
+ }
+}

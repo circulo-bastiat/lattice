@@ -1,0 +1,1 @@
+[{"id": "cmditemparitycheck", "kind": "check", "file": "tools/cmditemparitycheck.mjs", "args": [], "why": "#13575 -- /item replace entity|block with|from against ItemCommand.java: toHoverableText brackets, no_changed.known_item / source.no_such_slot / not_a_container keys, resulting slot state."}]

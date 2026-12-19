@@ -1,0 +1,1 @@
+[{"id":"hoglin13637check","kind":"check","file":"tools/hoglin13637check.mjs","args":[],"why":"#13637: HoglinBrain.setAttackTarget forgets BREED_TARGET and CANT_REACH_WALK_TARGET_SINCE; 2 breaks caught."}]

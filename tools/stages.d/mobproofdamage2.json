@@ -1,0 +1,1 @@
+[ { "id": "mobproofdamage2", "kind": "check", "file": "tools/mobproof/damage-slice-24-46.mjs", "args": [], "why": "#13405: damage-taken proof producer for roster mobs 24-46 (melee/arrow/fire/lava/drown/fall/explosion/magic/wither/freeze/void, armor, knockback resistance, hurt window); writes tools/mobproof/out/damage-slice-24-46.json." } ]

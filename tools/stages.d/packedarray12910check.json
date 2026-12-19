@@ -1,0 +1,8 @@
+[
+ {
+  "id": "packedarray12910check",
+  "kind": "check",
+  "args": [],
+  "why": "#12910 -- 02q_utilcollection.js PackedIntegerArray vs .decomp (INDEX_PARAMETERS table, bit layout for widths 1..32, swap/range errors); breaks its own data."
+ }
+]

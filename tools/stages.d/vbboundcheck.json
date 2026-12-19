@@ -1,0 +1,8 @@
+[
+ {
+  "id": "vbboundcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13621 -- BlockPos.isWithinDistance is strict <; MeetVillagerTask at exactly 4.0 does not run (then the 1.73/4/10/6 gates share the fix)."
+ }
+]

@@ -1,0 +1,1 @@
+[{"id": "jade-proof", "kind": "check", "file": "tools/jadeproofcheck.mjs", "args": [], "why": "#13383 JADE-3: every block name and every entity type's name/health line equals the engine registries; overlay OFF makes zero provider calls/reads/draws; writes docs/audits sheet; 7 breaks caught."}]

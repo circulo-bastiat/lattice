@@ -1,0 +1,9 @@
+[
+ {
+  "id": "structgolden-villages",
+  "kind": "check",
+  "file": "tools/structgolden-villages.mjs",
+  "args": [],
+  "why": "#13605: village candidate chunks equal java.util.Random's and the engine starts the same village variant where the real 1.18.2 server did (golden region files, seed 1337); breaks a region index and a variant and must see both."
+ }
+]
