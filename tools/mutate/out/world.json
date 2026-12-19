@@ -1,0 +1,47 @@
+{
+ "module": "world",
+ "seed": 2,
+ "n": 6,
+ "files": [
+  {
+   "file": "src/07_world.js",
+   "stages": [
+    "worldbordercheck",
+    "bedbouncecheck",
+    "slimeblockcheck",
+    "attraudit",
+    "flatworldcheck",
+    "villagesoakcheck"
+   ],
+   "baselineDropped": 0,
+   "mutants": [
+    {
+     "line": 382,
+     "mutation": "constant +1",
+     "before": "while (cascadeQ.length && guard++ < 4096) {",
+     "after": "while (cascadeQ.length && guard++ < 4097) {",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 419,
+     "mutation": "|| -> &&",
+     "before": "if (!noGate && id !== 0 && (SRW.support[id] || (SRW.rule && SRW.rule[id])) && !W.canSurvive(x, y, z, id)) return false;",
+     "after": "if (!noGate && id !== 0 && (SRW.support[id] && (SRW.rule && SRW.rule[id])) && !W.canSurvive(x, y, z, id)) return false;",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 513,
+     "mutation": "negate return",
+     "before": "return s;",
+     "after": "return !s;",
+     "status": "SURVIVED"
+    }
+   ],
+   "skippedUnviable": 0,
+   "sites": 770,
+   "killed": 0,
+   "survived": 3,
+   "score": 0
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+[ { "id": "lockstep-drownroster", "kind": "check", "file": "tools/lockstep-drownroster.mjs", "args": [], "why": "#12329: drowning/immunity per roster mob (undead + water breathers + iron golem immune, everyone else first DROWN tick 45 then every 20) vs the vanilla canBreatheInWater/baseTick rule; writes mobproof/out/damage-drown-roster.json; breaks caught." } ]

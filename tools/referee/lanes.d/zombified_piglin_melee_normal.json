@@ -1,0 +1,1 @@
+{ "id": "zombified_piglin_melee_normal", "mob": "zombified_piglin", "hurt": true, "diff": "normal", "note": "#12327: zombified piglin melee on the unarmoured survival player at normal; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }

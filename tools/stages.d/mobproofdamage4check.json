@@ -1,0 +1,1 @@
+[ { "id": "mobproofdamage4check", "kind": "check", "file": "tools/mobproofdamage4check.mjs", "args": [], "why": "#13407: breaks-check for the damage-taken proof producer (roster mobs 70-91): each broken engine/jar/decomp input must fail a row." } ]

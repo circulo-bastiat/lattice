@@ -1,0 +1,1 @@
+[{"id":"decomprabbitcheck","kind":"check","file":"tools/decomprabbitcheck.mjs","args":[],"why":"#12950: rabbit constants match RabbitEntity.java line by line; breaks caught."}]

@@ -1,0 +1,1 @@
+[{"id":"enchseedwrap13439check","kind":"check","file":"tools/enchseedwrap13439check.mjs","args":[],"why":"#13439: EnchTable seed+button wraps as a Java int; breaks caught."}]

@@ -1,0 +1,1 @@
+[{"id": "entityrender11599lcheck", "kind": "check", "file": "tools/entityrender11599lcheck.mjs", "args": [], "why": "#11599 part 12: block-entity renderer classes + RenderPhase/TexturedRenderLayers/Overlay helpers joined to the engine; each cut must fail; breaks caught."}]

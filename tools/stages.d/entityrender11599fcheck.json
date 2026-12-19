@@ -1,0 +1,1 @@
+[{"id": "entityrender11599fcheck", "kind": "check", "file": "tools/entityrender11599fcheck.mjs", "args": [], "why": "#11599 part 6: Bed pose/sheet, chest lid curve, Christmas sheet; each cut must fail; breaks caught."}]

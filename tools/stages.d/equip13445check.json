@@ -1,0 +1,1 @@
+[{"id":"equip13445check","kind":"check","file":"tools/equip13445check.mjs","args":[],"why":"#13445: 07v_spell/07y_equip .decomp audit fixes (illager isTeammate teams, wololo strict box, drowned shell draw order, prefersNewDamageableItem hasNbt, mob loot ignores item owner); source breaks caught."}]

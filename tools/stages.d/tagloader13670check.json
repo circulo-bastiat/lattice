@@ -1,0 +1,8 @@
+[
+ {
+  "id": "tagloader13670check",
+  "kind": "check",
+  "args": [],
+  "why": "#13670 -- tag loading vs .decomp (Tag.Builder.read/resolveEntry, JsonHelper.asString/asBoolean, Identifier(String), TagGroupLoader) in 02t_tagclasses.js, plus the jar facts that keep taglib.mjs's simplified flattener exact; breaks its own code and data."
+ }
+]

@@ -1,0 +1,3 @@
+[
+  { "id": "menunevercheck", "kind": "check", "file": "tools/menunevercheck.mjs", "args": [] }
+]

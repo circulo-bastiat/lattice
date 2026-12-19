@@ -1,0 +1,1 @@
+[ { "id": "mobproofhitboxvariantscheck", "kind": "check", "file": "tools/mobproofhitboxvariantscheck.mjs", "args": [], "why": "#13549: hitbox variants producer (slime/magma/phantom size, puff, armor stand small/marker, shulker peek) catches wrong scale, ignored state, wrong open direction (breaks its own data)." } ]

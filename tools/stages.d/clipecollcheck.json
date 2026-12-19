@@ -1,0 +1,8 @@
+[
+ {
+  "id": "clipecollcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13345 LITHIUM-2 -- the allocation-free entity-vs-vehicle/shulker clip (Ph.clipE) equals the old one on random layouts; a perturbed clip is caught."
+ }
+]

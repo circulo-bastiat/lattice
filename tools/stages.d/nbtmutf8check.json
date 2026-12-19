@@ -1,0 +1,8 @@
+[
+ {
+  "id": "nbtmutf8check",
+  "kind": "check",
+  "args": [],
+  "why": "#13666 -- NbtIo strings use Java modified UTF-8 (writeUTF/readUTF): NUL, astral chars, 65535-byte limit; breaks its own data."
+ }
+]

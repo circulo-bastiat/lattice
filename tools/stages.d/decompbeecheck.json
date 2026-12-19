@@ -1,0 +1,1 @@
+[{"id":"decompbeecheck","kind":"check","file":"tools/decompbeecheck.mjs","args":[],"why":"#12950: bee timing, poison, pollination and hive-return literals match BeeEntity.java; breaks caught."}]

@@ -1,0 +1,1 @@
+[{"id":"recipefill13569check","kind":"check","file":"tools/recipefill13569check.mjs","args":[],"why":"#13569: RB.fill vs InputSlotFiller (main-only unenchanted matcher, +1 on a matching grid, cap refusal, canReturnInputs, failed match returns grid); source breaks caught."}]

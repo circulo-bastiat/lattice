@@ -1,0 +1,8 @@
+[
+ {
+  "id": "utildupcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#12958 AUDIT-B-9 -- slice files 07zu..07zzf must use NS.Util (01_util.js) for nextInt/dist/clamp/wrapDegrees, not redefine them; helpers behaviour-checked. Prints '<n> breaks caught'."
+ }
+]

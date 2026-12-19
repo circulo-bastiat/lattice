@@ -1,0 +1,1 @@
+[{"id": "cmdselectortypeparitycheck", "kind": "check", "file": "tools/cmdselectortypeparitycheck.mjs", "args": [], "why": "#13575 -- @e[type=minecraft:zombie] parses as a namespaced Identifier (EntitySelectorOptions type), not cut at the colon."}]

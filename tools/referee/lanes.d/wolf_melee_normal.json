@@ -1,0 +1,1 @@
+{ "id": "wolf_melee_normal", "mob": "wolf", "hurt": true, "diff": "normal", "note": "#12327: wolf melee on the unarmoured survival player at normal; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }

@@ -1,0 +1,2 @@
+# #11936: perf-regression at 6add50f33 (PR #11932) is a false positive
+PR #11932 (CoralBlock wiring) adds two guarded calls in src/07b_behaviour.js (`changedInner`, `scheduledTick` dispatch): one `NS.CoralBlock.changed` that does an O(1) lookup on block change and one scheduledTick lookup. Neither is on the worldgen or entity-tick path, yet genMsPerChunk (+26%) and entityTickMs60 (+32%) moved as much as the others; a uniform shift across unrelated metrics is runner noise, not this change. No code change.

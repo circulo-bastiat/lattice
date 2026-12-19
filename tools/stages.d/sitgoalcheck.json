@@ -1,0 +1,8 @@
+[
+ {
+  "id": "sitgoalcheck",
+  "kind": "check",
+  "args": [],
+  "why": "AUDIT-B-6 R3 (#13435): SitGoal.canStart gates on tamed, not in water, on ground (.decomp SitGoal.java)."
+ }
+]

@@ -1,0 +1,9 @@
+[
+ {
+  "id": "thornsmultickcheck",
+  "kind": "check",
+  "file": "tools/thornsmultickcheck.mjs",
+  "args": [],
+  "why": "#13441 ThornsEnchantment.onUserDamaged via EnchantmentHelper.onUserDamaged: each thorns piece rolls with its own level; chooseEquipmentWith nextInt first; armor damaged with a null attacker."
+ }
+]

@@ -1,0 +1,1 @@
+{ "id": "stray_melee_normal", "mob": "stray", "hurt": true, "diff": "normal", "note": "#12921: stray melee on the unarmoured survival player at normal; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }

@@ -1,0 +1,1 @@
+[{"id":"decompllamacheck","kind":"check","file":"tools/decompllamacheck.mjs","args":[],"why":"#12950: llama goal roster, strength/variant rolls, spit and leash literals match LlamaEntity.java; breaks caught."}]
