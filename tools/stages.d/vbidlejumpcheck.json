@@ -1,0 +1,8 @@
+[
+ {
+  "id": "vbidlejumpcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13624 -- FindEntityTask inclusive range for breed/cat interest; JumpInBedTask requires WALK_TARGET absent and acts on NEAREST_BED only."
+ }
+]

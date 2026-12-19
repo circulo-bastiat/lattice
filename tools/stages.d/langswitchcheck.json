@@ -1,0 +1,8 @@
+[
+ {
+  "id": "langswitchcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13811 - Options > Language switching changes Text output (names, death messages), falls back to en_us per key, lists registered languages; breaks its own overlay to prove it can fail."
+ }
+]

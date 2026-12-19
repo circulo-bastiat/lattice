@@ -1,0 +1,1 @@
+[{"id":"mapicon13616check","kind":"check","file":"tools/mapicon13616check.mjs","args":[],"why":"#13616: map icon placement (MapState.addIcon: off-map/off-limits player icons) matches decomp; breaks caught."}]

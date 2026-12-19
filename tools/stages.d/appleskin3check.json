@@ -1,0 +1,8 @@
+[
+ {
+  "id": "appleskin3check",
+  "kind": "check",
+  "args": [],
+  "why": "#13382 -- AppleSkin proof: switch OFF = identical HUD pixels (real H.drawSurvival) and identical 400-tick fingerprint, nothing else reads the switch; ON = preview equals Sv.eat for every food + cake and regen preview equals real regeneration (200 random states); writes docs/audits/appleskin-hud-on.png."
+ }
+]

@@ -1,0 +1,1 @@
+[{"id":"cauldron13452check","kind":"check","file":"tools/cauldron13452check.mjs","args":[],"why":"#13452: CauldronBehavior bucket rows on every cauldron map + FLUID_PLACE; breaks caught."}]

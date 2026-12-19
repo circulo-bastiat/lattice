@@ -1,0 +1,53 @@
+{
+ "why": "#12873: check stages allowed to pass with no assertion count and no breaks-caught line. Each needs an issue; only NEW offenders fail.",
+ "known": {
+  "despawnrefcheck": {
+   "issue": 13037,
+   "why": "#13037: prints SKIP (golden not generated) where no vanilla golden exists; real run needs the golden"
+  },
+  "endermanrefcheck": {
+   "issue": 13037,
+   "why": "#13037: prints SKIP (golden not generated) where no vanilla golden exists; real run needs the golden"
+  },
+  "floorrefcheck": {
+   "issue": 13037,
+   "why": "#13037: prints SKIP (golden not generated) where no vanilla golden exists; real run needs the golden"
+  },
+  "hurtwinrefcheck": {
+   "issue": 13037,
+   "why": "#13037: prints SKIP (golden not generated) where no vanilla golden exists; real run needs the golden"
+  },
+  "itemrefcheck": {
+   "issue": 13037,
+   "why": "#13037: prints SKIP (golden not generated) where no vanilla golden exists; real run needs the golden"
+  },
+  "llamarefcheck": {
+   "issue": 13037,
+   "why": "#13037: prints SKIP (golden not generated) where no vanilla golden exists; real run needs the golden"
+  },
+  "potionrefcheck": {
+   "issue": 13037,
+   "why": "#13037: prints SKIP (golden not generated) where no vanilla golden exists; real run needs the golden"
+  },
+  "ranged2refcheck": {
+   "issue": 13037,
+   "why": "#13037: prints SKIP (golden not generated) where no vanilla golden exists; real run needs the golden"
+  },
+  "rangedrefcheck": {
+   "issue": 13037,
+   "why": "#13037: prints SKIP (golden not generated) where no vanilla golden exists; real run needs the golden"
+  },
+  "reinfrefcheck": {
+   "issue": 13037,
+   "why": "#13037: prints SKIP (golden not generated) where no vanilla golden exists; real run needs the golden"
+  },
+  "spawnerrefcheck": {
+   "issue": 13037,
+   "why": "#13037: prints SKIP (golden not generated) where no vanilla golden exists; real run needs the golden"
+  },
+  "vanillacheck": {
+   "issue": 13037,
+   "why": "#13037: prints SKIP (golden not generated) where no vanilla golden exists; real run needs the golden"
+  }
+ }
+}

@@ -1,0 +1,9 @@
+# 13556 — DMG-MELEE-TAKEN: player melee taken per roster mob
+
+`tools/mobproof/damage-melee-taken.mjs` drives the real `Combat.attack` (the left-click join) against every roster mob: fist / iron sword / iron axe, crit (x1.5), sweep neighbour (1.0 through armor), second blow inside the hurt window, 1-HP death. Health lost, hurtTime, invulnerableTime, lastDamageTaken and the knockback vector are judged against `DamageUtil.getDamageLeft` / `LivingEntity.damage` / `takeKnockback`, with armor from the decomp ctor chain and maxHealth / knockback resistance from the jar tsv.
+
+Rulings (all from .decomp): zombie-family knockback resistance has `ZombieEntity.applyAttributeModifiers` "Random spawn bonus" (+0..0.05), so the vector is judged in that range; shulker `setVelocity` is a no-op (no knockback); trident/wither_skull survive, end_crystal/shulker_bullet die, minecarts break at wobble > 40 (sword/axe, not fist), the armor stand wobbles on the first blow and breaks on the second within 5 ticks, the dragon body returns false. `player`/`player_slim`: the engine has one local player, no second victim.
+
+Output is `damage-melee-taken.json` (ingested by `mobdamageproof.mjs` as `meleeTakenPass`); the WIRING issue #9189 merges into damage.json. Not covered: a real-server trace per mob (only the zombie has one: pmeleediffcheck); no server could be run in this session.
+
+Finding fixed: `Combat.canAttack` refused a boat, so the player could not punch one (vanilla `BoatEntity.damage`: wobble += amount*10, discard past 40; a sword breaks it, a fist needs 5 blows). Boats are now attackable; the sweep still gathers LivingEntity only (boats skipped there). Horse family maxHealth is `15 + nextInt(8) + nextInt(9)` (HorseEntity / AbstractDonkeyEntity ctor), judged in 15..30, not the jar's 53 default. The producer file is force-added to git (`tools/mobproof/` is gitignored).

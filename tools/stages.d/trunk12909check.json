@@ -1,0 +1,8 @@
+[
+ {
+  "id": "trunk12909check",
+  "kind": "check",
+  "args": [],
+  "why": "#12909 AUDIT-B2c -- giant/mega_jungle trunk placers match .decomp (one-log top, int cast). Node-only."
+ }
+]

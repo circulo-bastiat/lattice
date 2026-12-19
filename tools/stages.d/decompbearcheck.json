@@ -1,0 +1,1 @@
+[{"id":"decompbearcheck","kind":"check","file":"tools/decompbearcheck.mjs","args":[],"why":"#12950: polar bear constants match PolarBearEntity.java line by line; breaks caught."}]

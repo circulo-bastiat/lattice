@@ -1,0 +1,1 @@
+[{"id":"respawnxp13457check","kind":"check","file":"tools/respawnxp13457check.mjs","args":[],"why":"#13457: respawn keeps XP for keepInventory or spectator like ServerPlayerEntity.copyFrom; 3 breaks caught."}]

@@ -1,0 +1,1 @@
+[ { "id": "audit-dupescan", "kind": "check", "file": "tools/audit-dupescan.mjs", "args": [], "why": "#12874 AUDIT-C2: no two lockstep stage scripts share engine opts + F list + SALTS (duplicate coverage); fingerprint read from script text; an injected copy is reported, a changed F is not (2 breaks caught)." } ]

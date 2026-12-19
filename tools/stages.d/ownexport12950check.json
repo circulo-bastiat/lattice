@@ -1,0 +1,1 @@
+[{"id":"ownexport12950check","kind":"check","file":"tools/ownexport12950check.mjs","args":[],"why":"#12950: no function exported in 07zc..07zt is referenced only inside its own file (made file-private); 1 break caught."}]

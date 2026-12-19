@@ -1,0 +1,8 @@
+[
+ {
+  "id": "bannerdupcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13617: BannerDuplicateRecipe - a banner with more than 6 layers never duplicates; same colour, one patterned + one blank only."
+ }
+]

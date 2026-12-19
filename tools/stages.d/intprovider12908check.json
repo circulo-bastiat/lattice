@@ -1,0 +1,8 @@
+[
+ {
+  "id": "intprovider12908check",
+  "kind": "check",
+  "args": [],
+  "why": "#12908 AUDIT-B-2b -- 04j IntProvider ports (clamped_normal truncates after clamping, biased_to_bottom draw bounds, constant) match .decomp 1.18.2. Node-only."
+ }
+]

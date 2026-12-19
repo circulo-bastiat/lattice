@@ -1,0 +1,8 @@
+[
+ {
+  "id": "statereal12910check",
+  "kind": "check",
+  "args": [],
+  "why": "#12910 -- 02s_state.js StateManager over the real 20,344-state registry vs .decomp StateManager/Properties (sorted props, last-fastest, get/with, stringify); breaks its own data."
+ }
+]

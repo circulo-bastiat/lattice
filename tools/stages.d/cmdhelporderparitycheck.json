@@ -1,0 +1,1 @@
+[{"id": "cmdhelporderparitycheck", "kind": "check", "file": "tools/cmdhelporderparitycheck.mjs", "args": [], "why": "#13575 -- /help lists root commands in vanilla CommandManager registration order (Brigadier insertion order), not this engine's own registration order."}]

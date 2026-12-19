@@ -1,0 +1,1 @@
+[{"id":"firework13455check","kind":"check","file":"tools/firework13455check.mjs","args":[],"why":"#13455: firework rocket shotAtAngle (no thrust/attach), entity-hit explosion, FIREWORK_BLAST event vs .decomp; breaks caught."}]
