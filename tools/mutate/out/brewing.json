@@ -1,0 +1,73 @@
+{
+ "module": "brewing",
+ "seed": 2,
+ "n": 6,
+ "files": [
+  {
+   "file": "src/07zzq_brewing.js",
+   "stages": [
+    "brewregcheck",
+    "lockstep-hopperitem",
+    "slotclasscheck",
+    "menu14g11620check",
+    "blockentity11583check",
+    "beaudit11485check"
+   ],
+   "baselineDropped": 0,
+   "mutants": [
+    {
+     "line": 95,
+     "mutation": "< -> <=",
+     "before": "for (var k = 0; k < Br.POTION_RECIPES.length; k++) {",
+     "after": "for (var k = 0; k <= Br.POTION_RECIPES.length; k++) {",
+     "status": "KILLED",
+     "by": "brewregcheck"
+    },
+    {
+     "line": 102,
+     "mutation": "<= -> <",
+     "before": "if (!st || st.n <= 0) return null;",
+     "after": "if (!st || st.n < 0) return null;",
+     "status": "KILLED",
+     "by": "brewregcheck"
+    },
+    {
+     "line": 102,
+     "mutation": "|| -> &&",
+     "before": "if (!st || st.n <= 0) return null;",
+     "after": "if (!st && st.n <= 0) return null;",
+     "status": "KILLED",
+     "by": "brewregcheck"
+    },
+    {
+     "line": 103,
+     "mutation": "negate return",
+     "before": "return NS.Items && NS.Items.nameOf ? NS.Items.nameOf(st.i) : null;",
+     "after": "return !NS.Items && NS.Items.nameOf ? NS.Items.nameOf(st.i) : null;",
+     "status": "KILLED",
+     "by": "brewregcheck"
+    },
+    {
+     "line": 108,
+     "mutation": "flip ===",
+     "before": "if (!t || t.Potion === undefined || t.Potion === null) return 'empty';",
+     "after": "if (!t || t.Potion !== undefined || t.Potion === null) return 'empty';",
+     "status": "KILLED",
+     "by": "brewregcheck"
+    },
+    {
+     "line": 110,
+     "mutation": "< -> <=",
+     "before": "if (id.indexOf(':') < 0) id = 'minecraft:' + id;",
+     "after": "if (id.indexOf(':') <= 0) id = 'minecraft:' + id;",
+     "status": "SURVIVED"
+    }
+   ],
+   "skippedUnviable": 0,
+   "sites": 104,
+   "killed": 5,
+   "survived": 1,
+   "score": 0.8333333333333334
+  }
+ ]
+}

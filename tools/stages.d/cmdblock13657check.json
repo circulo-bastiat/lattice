@@ -1,0 +1,1 @@
+[{"id":"cmdblock13657check","kind":"check","file":"tools/cmdblock13657check.mjs","args":[],"why":"#13657: command block empty command returns true; scheduledTick re-evaluates condition only for repeating type, vs .decomp; breaks caught."}]

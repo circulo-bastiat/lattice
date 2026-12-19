@@ -1,0 +1,8 @@
+[
+ {
+  "id": "particlecollide13629check",
+  "kind": "check",
+  "args": [],
+  "why": "#13629 -- falling_dust/campfire smoke/fishing particles collide with the world in Particle.move (collidesWithWorld default true); breaks its own data."
+ }
+]

@@ -1,0 +1,1 @@
+[{"id":"treedecor13393check","kind":"check","file":"tools/treedecor13393check.mjs","args":[],"why":"#13393: tree decorators (beehive row/face/air, cocoa and vine draw order) vs .decomp via Features.compile.run; 6 source breaks caught."}]

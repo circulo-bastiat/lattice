@@ -1,0 +1,8 @@
+[
+ {
+  "id": "magmafireimmunecheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13437 -- Blocks.java:1981 magma_block allowsSpawning = isFireImmune: blaze/wither_skeleton spawn on magma through Spawn.checkPlacement, zombie does not (the old NO_SPAWN_BLOCKS entry refused them all)."
+ }
+]

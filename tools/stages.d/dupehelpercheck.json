@@ -1,0 +1,1 @@
+[{"id":"dupehelpercheck","kind":"check","file":"tools/dupehelpercheck.mjs","args":[],"why":"#12864 AUDIT-B-8: no private helper is copied verbatim between 07zc..07zt mob files; 5 breaks caught."}]

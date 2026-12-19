@@ -1,0 +1,1 @@
+{"id":"eggshulkerdamage","mob":"shulker","nbt":"NoAI:1b","hp":true,"shoot":{"type":"egg","x":3.5,"motion":[2.5,0,0]},"note":"#13558: a NoAI shulker takes a egg summoned 8 blocks behind it; per-tick Pos and Health"}

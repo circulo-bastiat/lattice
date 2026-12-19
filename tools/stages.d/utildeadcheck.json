@@ -1,0 +1,1 @@
+[{"id":"utildeadcheck","kind":"check","file":"tools/utildeadcheck.mjs","args":[],"why":"#12857: every U.* / U.mat4.* export in 01_util.js has a caller in src/ or tools/ (the dead clamp/lerp/smooth/spline/fbm2/fbm3/mat4.identity/copy are gone); 3 breaks caught."}]

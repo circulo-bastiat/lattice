@@ -1,0 +1,1 @@
+[{"id":"decomprafgoalcheck","kind":"check","file":"tools/decomprafgoalcheck.mjs","args":[],"why":"#13436: RaiderEntity AttackHomeGoal draw order and CelebrateGoal alive/silent gates match the decomp; breaks caught."}]

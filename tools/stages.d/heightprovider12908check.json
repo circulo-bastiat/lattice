@@ -1,0 +1,8 @@
+[
+ {
+  "id": "heightprovider12908check",
+  "kind": "check",
+  "args": [],
+  "why": "#12908 AUDIT-B-2b -- 04i/04j HeightProvider ports (uniform, trapezoid, very_biased_to_bottom, empty range) draw the same nextInt bounds as .decomp 1.18.2. Node-only."
+ }
+]

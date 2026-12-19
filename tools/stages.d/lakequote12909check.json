@@ -1,0 +1,8 @@
+[
+ {
+  "id": "lakequote12909check",
+  "kind": "check",
+  "args": [],
+  "why": "#12909 AUDIT-B2c -- LakeFeature shell test keeps the `!= lakeFluidState` clause and the Java quoted in 04n matches .decomp. Node-only."
+ }
+]

@@ -1,0 +1,1 @@
+[ { "id": "portalneighbourcheck", "kind": "check", "file": "tools/portalneighbourcheck.mjs", "args": [], "why": "#13647 -- NetherPortalBlock.getStateForNeighborUpdate: portal blocks vanish when the frame breaks; breaks its own rule." } ]

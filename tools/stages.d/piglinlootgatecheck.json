@@ -1,0 +1,8 @@
+[
+ {
+  "id": "piglinlootgatecheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13635: piglin canGather/loot gates (canPickUpLoot, mobGriefing, box) + barter table == jar"
+ }
+]

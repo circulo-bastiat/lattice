@@ -1,0 +1,1 @@
+{ "id": "ocelot_melee_normal", "mob": "ocelot", "hurt": true, "diff": "normal", "note": "#12921: ocelot melee on the unarmoured survival player at normal; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }

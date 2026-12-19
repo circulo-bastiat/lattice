@@ -1,0 +1,1 @@
+[{"id":"fluidpush13458check","kind":"check","file":"tools/fluidpush13458check.mjs","args":[],"why":"#13458: Entity.updateMovementInFluid applies the full getVelocity vector (falling column vs wall pushes down, -6 y); 2 breaks caught."}]

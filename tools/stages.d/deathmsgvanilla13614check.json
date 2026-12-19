@@ -1,0 +1,1 @@
+[{"id":"deathmsgvanilla13614check","kind":"check","file":"tools/deathmsgvanilla13614check.mjs","args":[],"why":"#13614: T.deathMessage vs DamageSource/EntityDamageSource/ProjectileDamageSource.getDeathMessage for every source name (sting/fireworks never take .player); breaks caught."}]

@@ -1,0 +1,1 @@
+[{"id":"hangingbrain13455check","kind":"check","file":"tools/hangingbrain13455check.mjs","args":[],"why":"#13455: fixed item frame survives/ignores push, pushed frame breaks with sound; Brain.remember vs .decomp setMemory; breaks caught."}]

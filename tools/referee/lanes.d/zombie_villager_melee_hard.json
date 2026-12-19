@@ -1,0 +1,1 @@
+{ "id": "zombie_villager_melee_hard", "mob": "zombie_villager", "hurt": true, "diff": "hard", "note": "#12341: zombie_villager melee on the unarmoured survival player at hard; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }
