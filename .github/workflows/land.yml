@@ -28,6 +28,8 @@ jobs:
         run: |
           silent() { local n="$1"; shift; "$@" >> "$RUNNER_TEMP/out.log" 2>&1; local rc=$?; echo "[silent] $n exit=$rc"; return $rc; }
           silent clone git -c credential.helper= clone -q "https://x-access-token:${PAT}@github.com/${SRC}.git" work
+      - name: "ffmpeg for soundcheck (#9337, #14716)"
+        run: command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
       - name: land
         env:
           GH_TOKEN: ${{ secrets.MCLITE_PAT }}
