@@ -1,0 +1,1 @@
+[ { "id": "lockstep-lavazombie", "kind": "check", "file": "tools/lockstep-lavazombie.mjs", "args": [], "why": "#13405: zombie (roster slice 24-46, natural armor 2.0) lava damage tick by tick vs the real-server lane lavazombie (lanes.d, pilot.mjs --lanes lavazombie); breaks caught." } ]

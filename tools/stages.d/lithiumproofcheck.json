@@ -1,0 +1,8 @@
+[
+ {
+  "id": "lithiumproofcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13378 LITHIUM-6 -- before/after worktree bench: world fingerprints must be identical and every subsystem needs a number; breaks its own data."
+ }
+]

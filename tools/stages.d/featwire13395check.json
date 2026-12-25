@@ -1,0 +1,1 @@
+[{"id":"featwire13395check","kind":"check","file":"tools/featwire13395check.mjs","args":[],"why":"#13395: kelp/lake/spring/geode/vegetation patches run through G.genColumn in overworld; 04n vanilla quotes match .decomp; breaks caught by cutting each register key."}]

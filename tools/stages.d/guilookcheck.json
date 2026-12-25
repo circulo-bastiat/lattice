@@ -1,0 +1,1 @@
+[{"id": "guilookcheck", "kind": "check", "file": "tools/guilookcheck.mjs", "args": [], "why": "#13278: trading, horse and F3 draw through the bitmap font (no UIFONT/fillText) and trading/horse blit their sheets; 5 breaks caught."}]

@@ -1,0 +1,8 @@
+[
+ {
+  "id": "dispensebucketcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#14656 -- a dispenser emptying a fish/axolotl bucket restores Health, CustomName, Age and HuntingCooldown, like the player's bucket."
+ }
+]

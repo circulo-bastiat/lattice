@@ -1,0 +1,8 @@
+[
+ {
+  "id": "irongolemwander13435check",
+  "kind": "check",
+  "args": [],
+  "why": "#13435: IronGolemWanderAroundGoal.getWanderTarget full vanilla branch order (villager/POI/random) incl. the POI block branch. Breaks three ways and must notice."
+ }
+]

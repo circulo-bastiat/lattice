@@ -1,0 +1,1 @@
+[{"id": "cmdaudit13575ccheck", "kind": "check", "file": "tools/cmdaudit13575ccheck.mjs", "args": [], "why": "#13575 slice 45 -- gamemode/defaultgamemode/xp/give/effect/enchant/item/datapack/function/help feedback and error keys through the real dispatcher, read against .decomp; each line rejects a neighbouring expectation."}]

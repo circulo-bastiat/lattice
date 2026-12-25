@@ -1,0 +1,1 @@
+[ { "id": "lockstep-sunburn", "kind": "check", "file": "tools/lockstep-sunburn.mjs", "args": [], "why": "#13559: undead daylight burning + helmet rule + 8s burn per roster mob vs the .decomp extends chains; writes mobproof/out/damage-sun.json; breaks caught." } ]

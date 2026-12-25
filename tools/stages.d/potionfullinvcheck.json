@@ -1,0 +1,3 @@
+[
+  { "id": "potionfullinvcheck", "kind": "check", "file": "tools/potionfullinvcheck.mjs", "args": [] }
+]

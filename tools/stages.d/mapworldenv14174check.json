@@ -1,0 +1,1 @@
+[{"id":"mapworldenv14174check","kind":"check","file":"tools/mapworldenv14174check.mjs","args":[],"why":"#14174: MC.worldEnv adapter (World/States/Reg -> updateColors env); breaks caught."}]

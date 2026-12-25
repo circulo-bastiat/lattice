@@ -1,0 +1,1 @@
+{ "id": "cave_spider_melee_normal", "mob": "cave_spider", "hurt": true, "diff": "normal", "note": "#12341: cave_spider melee on the unarmoured survival player at normal; Health + AbsorptionAmount + poison effect per tick (hurt window and damage scaling by difficulty)" }

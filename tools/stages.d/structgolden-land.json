@@ -1,0 +1,9 @@
+[
+ {
+  "id": "structgolden-land",
+  "kind": "check",
+  "file": "tools/structgolden-land.mjs",
+  "args": [],
+  "why": "#14022: desert pyramid and jungle temple candidate chunks equal java.util.Random's RandomSpreadStructurePlacement draw, and the start / id / piece count / exact x/z box (chunk-corner anchored, orientation from the carver-seeded draw) equal the real 1.18.2 server's chunk NBT (tools/golden/structgolden-land-1.18.2.json); breaks a golden box and a dropped start and must see both."
+ }
+]

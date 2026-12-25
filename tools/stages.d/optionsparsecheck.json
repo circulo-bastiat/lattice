@@ -1,0 +1,1 @@
+[{"id":"optionsparsecheck","kind":"check","file":"tools/optionsparsecheck.mjs","args":[],"why":"#13660: options.txt has the version: line and load follows GameOptions visitor semantics (isTrue, true/false doubles, strict ints); 4 breaks caught."}]

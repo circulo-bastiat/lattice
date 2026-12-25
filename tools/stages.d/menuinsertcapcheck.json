@@ -1,0 +1,1 @@
+[{"id":"menuinsertcapcheck","kind":"check","file":"tools/menuinsertcapcheck.mjs","args":[],"why":"#13448: ScreenHandler.insertItem merge cap = item max, empty-slot cap = Slot.getMaxItemCount(); source breaks caught."}]

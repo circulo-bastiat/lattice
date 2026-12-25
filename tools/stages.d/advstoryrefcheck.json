@@ -1,0 +1,9 @@
+[
+ {
+  "id": "advstoryrefcheck",
+  "kind": "check",
+  "file": "tools/referee/advstoryrefcheck.mjs",
+  "args": [],
+  "why": "#13578: 23 command-driven scenarios (/give of every obtain-item advancement, OR/AND requirement sets, stick control, nether/end dimension change) run on the REAL 1.18.2 server with a growbot player (golden tools/referee/golden/advstory.json, regenerate with referee/runadvstory.mjs) and replayed through the engine tracker; the granted sets must be equal. Cut matchers, OR-ed groups, ignored dimension target and altered golden rows must be caught."
+ }
+]

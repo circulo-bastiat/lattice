@@ -1,0 +1,8 @@
+[
+ {
+  "id": "bannerenumjarcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13617: the 41 BannerPattern rows (name + Patterns hash id, in order) compiled into the REAL 1.18.2 jar equal NS.Loom.PATTERNS, and every loom button yields the jar's hash; breaks its own data."
+ }
+]

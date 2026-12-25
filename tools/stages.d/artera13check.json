@@ -1,0 +1,3 @@
+[
+  { "id": "artera13check", "kind": "check", "file": "tools/artera13check.mjs", "args": [] }
+]

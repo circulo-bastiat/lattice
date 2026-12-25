@@ -1,0 +1,1 @@
+{ "id": "wither_skeleton_melee_easy", "mob": "wither_skeleton", "hurt": true, "diff": "easy", "note": "#12327: wither skeleton melee on the unarmoured survival player at easy; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }

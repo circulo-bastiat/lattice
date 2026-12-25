@@ -1,0 +1,1 @@
+[ { "id": "mobproofdamageslice3check", "kind": "check", "file": "tools/mobproofdamageslice3check.mjs", "args": [], "why": "#13406: the damage-taken slice 47-69 producer (armor, undead group, effect immunities, hurtByWater, lava/fire/drown/void/magic/fall, end crystal) catches corrupted engine and vanilla data." } ]

@@ -1,0 +1,1 @@
+[{"id": "noaidrift", "kind": "check", "file": "tools/noaidriftcheck.mjs", "args": [], "why": "#12345: NoAI zombie hit by trident/fireball has zero position drift over 40 ticks (EL.spawn honours opts.noAI for every type); tampered rows caught."}]

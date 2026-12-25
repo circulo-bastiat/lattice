@@ -1,0 +1,9 @@
+[
+ {
+  "id": "structgolden-zvillage",
+  "kind": "check",
+  "file": "tools/structgolden-zvillage.mjs",
+  "args": [],
+  "why": "#14752: zombie villages of all five types on flat ground: every piece's template, rotation and bounding box (in creation order) equals the real 1.18.2 server's; breaks a box, a rotation, a template and a piece and must see each."
+ }
+]

@@ -1,0 +1,1 @@
+{"id":"snowballblazedamage","mob":"blaze","nbt":"NoAI:1b","hp":true,"shoot":{"type":"snowball","x":3.5,"motion":[2.5,0,0]},"note":"#13558: a NoAI blaze takes a snowball (speed 2.5, 3 damage) summoned 8 blocks behind it; per-tick Pos and Health"}

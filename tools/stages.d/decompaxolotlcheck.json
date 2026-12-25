@@ -1,0 +1,1 @@
+[{"id":"decompaxolotlcheck","kind":"check","file":"tools/decompaxolotlcheck.mjs","args":[],"why":"#12950: axolotl air/dry-out, play-dead, buff, blue-baby and breeding literals match AxolotlEntity.java; breaks caught."}]

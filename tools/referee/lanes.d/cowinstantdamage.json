@@ -1,0 +1,1 @@
+{ "id": "cowinstantdamage", "mob": "cow", "damage": true, "nbt": "NoAI:1b", "hurt": true, "effect": "instant_damage 1 0", "note": "#14020: NoAI cow given instant_damage 1 0 at the summon; Health/HurtTime per tick vs the real server" }
