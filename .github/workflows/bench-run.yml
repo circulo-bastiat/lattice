@@ -50,7 +50,6 @@ jobs:
           cd work
           SHA=$(git rev-parse HEAD)
           node tools/bench.mjs --preset low --json bench.json >/dev/null 2>&1
-          node tools/benchmicro.mjs --reps 10 --spread 10 >/dev/null 2>&1 || true
           node tools/benchmicro.mjs --reps 10 --json micro.json >/dev/null 2>&1
           node -e "const a=require('./bench.json'),m=require('./micro.json');a.runs.push(...m.runs);require('fs').writeFileSync('bench.json',JSON.stringify(a))"
           git -c credential.helper= fetch -q origin bench-data:bench-data 2>/dev/null && git show bench-data:store.json > store.json || echo '{"spread":{},"entries":[]}' > store.json
@@ -63,8 +62,15 @@ jobs:
           ALERTFAIL=0
           if [ "$RC" = 3 ]; then
             set +e; set -o pipefail
+            # #14760: same CPU name is not same speed. A micro.* regression is re-measured against the oldest baseline sha on THIS runner;
+            # if that fails or is missing, the alert stays. store.json is already pushed.
+            OLD=$(node tools/benchbudget.mjs oldsha store.json); rm -f "$RUNNER_TEMP/old.json"
+            if [ -n "$OLD" ]; then
+              git checkout -q -f --detach "$OLD" && node build.mjs >/dev/null 2>&1 && node tools/benchmicro.mjs --reps 10 --json "$RUNNER_TEMP/old.json" >/dev/null 2>&1 || echo "re-measure failed, alert kept"
+              git checkout -q -f --detach "$SHA"; cp /tmp/store.json store.json
+            fi
             gh issue list --repo "${{ secrets.MCLITE_SRC }}" --label perf-regression --state open --json title --jq '[.[].title]' > open.json || echo '[]' > open.json
-            node tools/benchbudget.mjs plan store.json open.json | node -e "for (const a of JSON.parse(require('fs').readFileSync(0,'utf8'))) console.log(a.action+'\t'+a.title+'\t'+a.body)" | while IFS=$'\t' read -r A T B; do
+            node tools/benchbudget.mjs plan store.json open.json "$RUNNER_TEMP/old.json" | node -e "for (const a of JSON.parse(require('fs').readFileSync(0,'utf8'))) console.log(a.action+'\t'+a.title+'\t'+a.body)" | while IFS=$'\t' read -r A T B; do
               if [ "$A" = comment ]; then N=$(gh issue list --repo "${{ secrets.MCLITE_SRC }}" --label perf-regression --state open --search "\"$T\" in:title" --json number --jq '.[0].number'); gh issue comment "$N" --repo "${{ secrets.MCLITE_SRC }}" --body "$B" >/dev/null || exit 1
               else gh issue create --repo "${{ secrets.MCLITE_SRC }}" --title "$T" --label perf-regression --body "$B" >/dev/null || exit 1; fi
             done
