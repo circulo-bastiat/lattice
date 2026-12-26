@@ -1,0 +1,1 @@
+[{"id":"deathbuttons13614check","kind":"check","file":"tools/deathbuttons13614check.mjs","args":[],"why":"#13614: DeathScreen buttons inactive for 20 ticks, hit-test, hardcore respawn -> spectator; source breaks caught."}]

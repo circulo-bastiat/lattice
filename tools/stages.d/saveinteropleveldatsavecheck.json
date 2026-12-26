@@ -1,0 +1,1 @@
+[{"id":"saveinteropleveldatsavecheck","kind":"check","file":"tools/saveinteropleveldatsavecheck.mjs","args":[],"why":"#13812: LevelDat.fromSave/toSave wire the Save payload (seed64, spawn, time, weather, gamerules, border, WorldGenSettings.dimensions) to level.dat and back; breaks its own source."}]

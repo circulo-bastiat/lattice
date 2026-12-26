@@ -1,0 +1,1 @@
+[{"id":"benchrunordercheck","kind":"check","file":"tools/benchrunordercheck.mjs","args":[],"why":"#13060: bench-run.yml pushes store.json to bench-data before filing any issue and a failed alert still ends red; 4 breaks caught."}]

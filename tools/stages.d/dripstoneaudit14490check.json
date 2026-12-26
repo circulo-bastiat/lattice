@@ -1,0 +1,1 @@
+[{"id":"dripstoneaudit14490check","kind":"check","file":"tools/dripstoneaudit14490check.mjs","args":[],"why":"#14490: dripstone cluster edge chance and large dripstone profile pinned to .decomp 1.18.2; 2 breaks caught."}]

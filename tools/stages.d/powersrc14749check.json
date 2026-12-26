@@ -1,0 +1,9 @@
+[
+ {
+  "id": "powersrc14749check",
+  "kind": "check",
+  "file": "tools/powersrc14749check.mjs",
+  "args": [],
+  "why": "#14749 -- no strong power from daylight detector/target/sculk sensor, tripwire NSEW connections, shears disarm, detector use updates power."
+ }
+]

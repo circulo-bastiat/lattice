@@ -1,0 +1,1 @@
+[{"id":"decompzvillagercheck","kind":"check","file":"tools/decompzvillagercheck.mjs","args":[],"why":"#12950: zombie villager cure timer, conversion-rate scan, effects, sounds and slot transfer match ZombieVillagerEntity java; breaks caught."}]

@@ -1,0 +1,9 @@
+[
+ {
+  "id": "phantomclearcheck",
+  "kind": "check",
+  "file": "tools/phantomclearcheck.mjs",
+  "args": [],
+  "why": "#13631 PhantomSpawner isClearForSpawn is the single target cell (no cell above, no box pass)."
+ }
+]

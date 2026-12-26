@@ -1,0 +1,1 @@
+[{"id":"poipersistcheck","kind":"check","file":"tools/poipersistcheck.mjs","args":[],"why":"#14506: claimed POI tickets (vanilla free_tickets) survive chunk unload/reload and save/load; a removed block forgets them; restore disabled must fail."}]

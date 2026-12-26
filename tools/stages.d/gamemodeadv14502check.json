@@ -1,0 +1,10 @@
+[
+ {
+  "id": "gamemodeadv14502check",
+  "kind": "browser",
+  "args": [
+   "dist/mclite.html"
+  ],
+  "why": "#14502: adventure mining/hoe/item-frame/bucket obey CanDestroy/CanPlaceOn and a spectator collides with no item/arrow/orb, driven through the built html; each rule has an edited copy that must fail."
+ }
+]

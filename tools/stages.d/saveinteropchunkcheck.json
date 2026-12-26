@@ -1,0 +1,1 @@
+[{"id":"saveinteropchunkcheck","kind":"check","file":"tools/saveinteropchunkcheck.mjs","args":[],"why":"#13574 slice 2: NS.ChunkSerializer (16bc_chunkser.js) writes sections[].block_states/biomes as PalettedContainer.write does (palette order, bits, PackedIntegerArray layout, Name/Properties); breaks its own source."}]

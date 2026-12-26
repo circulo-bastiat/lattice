@@ -1,0 +1,1 @@
+[{"id":"audit14493check","kind":"check","file":"tools/audit14493check.mjs","args":[],"why":"#14493: 04u desert pyramid was hand-made; the written piece equals DesertTempleGenerator.ops() cell for cell in 4 rotations, 4 loot chests; 5 breaks caught."}]

@@ -1,0 +1,1 @@
+[{"id":"mapbanner13616check","kind":"check","file":"tools/mapbanner13616check.mjs","args":[],"why":"#13616: map banner markers (MapState.addBanner/removeBanner, 256 icon limit) matches decomp; breaks caught."}]

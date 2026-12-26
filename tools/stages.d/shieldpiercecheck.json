@@ -1,0 +1,3 @@
+[
+  { "id": "shieldpiercecheck", "kind": "check", "file": "tools/shieldpiercecheck.mjs", "args": [] }
+]

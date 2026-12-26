@@ -1,0 +1,1 @@
+[{"id":"saveinteropworldcheck","kind":"check","file":"tools/saveinteropworldcheck.mjs","args":[],"why":"#13574 slice 6: NS.WorldExport writes level.dat + region/r.X.Z.mca like a vanilla world folder and reads it back identically; breaks its own source."}]

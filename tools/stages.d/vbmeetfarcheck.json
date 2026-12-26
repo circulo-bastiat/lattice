@@ -1,0 +1,8 @@
+[
+ {
+  "id": "vbmeetfarcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#14185 -- MeetVillagerTask.shouldRun is anyMatch over visible villagers (no distance); run() acts only within sqdist 32, so a far-visible villager consumes the RandomTask pick."
+ }
+]

@@ -1,0 +1,8 @@
+[
+ {
+  "id": "c2meproofcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13384 C2ME-10 -- the proof harness tools/c2meproof.mjs (6 seeds x 400 chunks, before/after hash compare, ms/chunk, peak RSS, pool split): its hashes equal the C2ME-1 golden, a 3-process split reassembles identically, and a flipped hash / dropped chunk / swapped pair are caught (3 breaks caught)."
+ }
+]

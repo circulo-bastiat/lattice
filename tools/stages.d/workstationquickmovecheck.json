@@ -1,0 +1,9 @@
+[
+ {
+  "id": "workstationquickmovecheck",
+  "kind": "check",
+  "file": "tools/workstationquickmovecheck.mjs",
+  "args": [],
+  "why": "#13598: loom, cartography table and stonecutter shift-click routing per transferSlot (.decomp); breaks its routers."
+ }
+]

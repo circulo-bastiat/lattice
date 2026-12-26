@@ -1,0 +1,8 @@
+[
+ {
+  "id": "tippedarrow13667check",
+  "kind": "check",
+  "args": [],
+  "why": "#13667 -- TippedArrowRecipe copies only Potion + CustomPotionEffects (.decomp TippedArrowRecipe.java); breaks its own data."
+ }
+]

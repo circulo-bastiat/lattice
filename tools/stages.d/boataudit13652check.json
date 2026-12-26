@@ -1,0 +1,8 @@
+[
+ {
+  "id": "boataudit13652check",
+  "kind": "check",
+  "args": [],
+  "why": "#13652 -- BoatEntity vs .decomp: no yaw damping on the water-entry branch, passengers removed before the paddles at 60 ticks underwater, float decay/gravity constants, MathHelper sine table in updatePaddles; edited-source breaks must be noticed."
+ }
+]

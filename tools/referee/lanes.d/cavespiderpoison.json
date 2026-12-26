@@ -1,0 +1,1 @@
+{ "id": "cavespiderpoison", "mob": "cave_spider", "damage": true, "nbt": "NoAI:1b", "hurt": true, "effect": "poison 10 2", "note": "#14020: NoAI cave_spider given poison 10 2 at the summon; Health/HurtTime per tick vs the real server" }

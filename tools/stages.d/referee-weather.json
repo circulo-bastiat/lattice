@@ -1,0 +1,3 @@
+[
+  { "id": "weatherrefcheck", "kind": "check", "file": "tools/referee/weatherrefcheck.mjs", "args": [] }
+]

@@ -1,0 +1,1 @@
+[{"id":"deadinput14608check","kind":"check","file":"tools/deadinput14608check.mjs","args":[],"why":"#14608: a dead player cannot move, look, use, attack or press game keys while the DeathScreen is up."}]

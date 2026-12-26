@@ -1,0 +1,3 @@
+[
+ { "id": "flyspeedcheck", "kind": "check", "args": [], "why": "#14019 -- creative fly / sprint-fly horizontal and vertical speeds match vanilla (flySpeed 0.05, sprint x2, vertical push flySpeed*3)." }
+]
