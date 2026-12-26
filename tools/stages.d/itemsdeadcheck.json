@@ -1,0 +1,1 @@
+[{"id":"itemsdeadcheck","kind":"check","file":"tools/itemsdeadcheck.mjs","args":[],"why":"#12857: every IT.<fn> in 02g_items.js has a caller (dead isTinted/isHandheld/forBlockName deleted); 3 breaks caught."}]

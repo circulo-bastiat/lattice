@@ -1,0 +1,45 @@
+# 7 Nov (Dan: "we already have conditionals"): RUN-GPU-CHECKS on the PC's real GPU, started by the brain tick when the repo variable GPU_RUN_AT (go.mjs gpurun <time>) comes due.
+# Runs ONLY on a runner labelled `gpurun` (SETUP-GPU-RUNNER.cmd registers one with that label and no other: it takes no landing, no suite, nothing else of MC-Lite).
+# RUN-GPU-CHECKS.mjs makes its own fresh copy of master, runs the tools/hosted-unfit.json stages, writes Projects\_status\gpu-run-<sha>.json and mails the commander one line.
+name: gpu-run
+on:
+  workflow_dispatch:
+concurrency:
+  group: gpu-run
+permissions:
+  contents: write   # #14796: publishes the result to branch gpu-result
+jobs:
+  gpu:
+    runs-on: [self-hosted, gpurun]
+    timeout-minutes: 120
+    steps:
+      - shell: cmd
+        run: |
+          if not defined MCLITE_PROJECTS set "MCLITE_PROJECTS=%USERPROFILE%\Downloads\Projects"
+          node "%MCLITE_PROJECTS%\RUN-GPU-CHECKS.mjs"
+      # #14796: the hosted final gate reads the newest result from branch gpu-result
+      - if: always()
+        uses: actions/checkout@v4
+      - if: always()
+        shell: cmd
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node tools\infra\gpupublish.mjs
+  # #14824: the same conditional start also runs the real-Minecraft picture compare. Hosted Linux (it needs Xvfb; the PC is Windows).
+  realshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - run: command -v Xvfb >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq xvfb; }
+      - uses: actions/checkout@v4
+        with: { ref: store, path: _store }
+      - run: node tools/cloud/bootstrap.mjs --store "$GITHUB_WORKSPACE/_store" --no-suite --no-build 2>&1 | tail -5
+      - run: node build.mjs && node tools/realshotcheck.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: realshot, path: .infra/realshot/, include-hidden-files: true }

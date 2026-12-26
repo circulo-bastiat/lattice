@@ -1,0 +1,1 @@
+{ "id": "cowclouddragon", "mob": "cow", "damage": true, "nbt": "NoAI:1b", "hurt": true, "mobhp": true, "shoot": { "type": "area_effect_cloud", "x": 11.5, "dy": 0, "raw": "Radius:5.0f,WaitTime:10,Duration:50,ReapplicationDelay:20,Effects:[{Id:7b,Amplifier:0b,Duration:1}]" }, "note": "#14020: NoAI cow standing in a summoned area_effect_cloud; Health and HurtTime per tick" }

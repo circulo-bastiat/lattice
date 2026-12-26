@@ -1,0 +1,8 @@
+[
+ {
+  "id": "bannerjarcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13617: banner / banner-pattern-item / shield-decoration recipes read from the real 1.18.2 jar craft to the jar's results through the engine; #banners tag and shield Base colour match."
+ }
+]

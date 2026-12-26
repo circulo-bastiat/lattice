@@ -1,0 +1,1 @@
+[{"id":"staleowedcheck","kind":"check","file":"tools/staleowedcheck.mjs","args":[],"why":"#12864 AUDIT-B-8: stale OWED/header prose in 07zc..07zt (entities not persisted, no live caller) must not return; 3 breaks caught."}]

@@ -1,0 +1,1 @@
+[{"id":"snowleaves13663check","kind":"check","file":"tools/snowleaves13663check.mjs","args":[],"why":"#13663: snow layer stands on leaves (SnowBlock.canPlaceAt uses the collision shape); breaks caught."}]

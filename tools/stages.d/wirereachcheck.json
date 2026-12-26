@@ -1,0 +1,8 @@
+[
+ {
+  "id": "wirereachcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#14748 — dust two cells from a source (through a strongly powered block) follows the source on, off and broken."
+ }
+]

@@ -1,0 +1,1 @@
+[{"id":"decompundeadcheck","kind":"check","file":"tools/decompundeadcheck.mjs","args":[],"why":"#12864: zombie follow range, water conversion 600/300, reinforcements 50 tries/7-40/-0.05, door-break, step volume, jockey chance match ZombieEntity.java; breaks caught."}]

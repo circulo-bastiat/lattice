@@ -1,0 +1,8 @@
+[
+ {
+  "id": "nbtsurvivorscheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13025 -- pins nbt longValue(float), equals type/compound, javaFloat 9-digit floats and escape default quote (5 AUDIT-C4 mutants)."
+ }
+]

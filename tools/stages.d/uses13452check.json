@@ -1,0 +1,1 @@
+[{"id":"uses13452check","kind":"check","file":"tools/uses13452check.mjs","args":[],"why":"#13452: AxeItem strip table equals vanilla STRIPPED_BLOCKS (16); breaks caught."}]

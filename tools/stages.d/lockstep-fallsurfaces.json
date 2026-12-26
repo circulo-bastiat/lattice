@@ -1,0 +1,1 @@
+[ { "id": "lockstep-fallsurfaces", "kind": "check", "file": "tools/lockstep-fallsurfaces.mjs", "args": [], "why": "#13560: fall damage per tick (health, hurtTime) for every applicable roster mob on stone/slime/hay/honey/bed/water, incl. giant, slime, fish, vex, dragon, armor stand proven from .decomp; writes mobproof/out/damage-fall-surfaces.json; breaks caught." } ]

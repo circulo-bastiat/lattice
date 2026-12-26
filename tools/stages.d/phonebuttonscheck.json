@@ -1,0 +1,3 @@
+[
+  { "id": "phonebuttonscheck", "kind": "check", "file": "tools/phonebuttonscheck.mjs", "args": [], "why": "#14766: taps in the phone app must land: settings-sheet links open their screens, Home shows the plan split, the Mobs tab reads branch proof" }
+]

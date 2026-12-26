@@ -1,0 +1,1 @@
+[{"id":"mapframe13616check","kind":"check","file":"tools/mapframe13616check.mjs","args":[],"why":"#13616: MapState item-frame markers (update frame branch/removeFrame) match decomp; breaks caught."}]

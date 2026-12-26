@@ -1,0 +1,8 @@
+[
+ {
+  "id": "featurescenecheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13399 -- every mob feature renderer of 07j (collars, eyes, overlays, wool, saddles, cracks, armour, elytra, llama/horse/villager layers, head items, stuck objects, mushrooms, enderman block, golem flower, held items) draws through the real ER.visible scene with geometry, is absent when off, and a bare cod never draws it; breaks caught."
+ }
+]

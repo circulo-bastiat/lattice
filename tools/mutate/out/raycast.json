@@ -1,0 +1,68 @@
+{
+ "module": "raycast",
+ "seed": 2,
+ "n": 6,
+ "files": [
+  {
+   "file": "src/14c_raycast.js",
+   "stages": [
+    "batwakecheck",
+    "goalmutantscheck",
+    "swimnodecheck",
+    "illagerfleecheck",
+    "catfleecheck",
+    "birdnodeaudit11484check"
+   ],
+   "baselineDropped": 0,
+   "mutants": [
+    {
+     "line": 35,
+     "mutation": "negate return",
+     "before": "return b !== R.id.water && b !== R.id.lava;",
+     "after": "return !b !== R.id.water && b !== R.id.lava;",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 61,
+     "mutation": "* -> /",
+     "before": "if (h0) return fill(x, y, z, h0.face, id0, h0.t, ox + dx * h0.t, oy + dy * h0.t, oz + dz * h0.t);",
+     "after": "if (h0) return fill(x, y, z, h0.face, id0, h0.t, ox + dx / h0.t, oy + dy * h0.t, oz + dz * h0.t);",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 74,
+     "mutation": "+ -> -",
+     "before": "var tMaxY = stepY > 0 ? (y + 1 - oy) / dy : (stepY < 0 ? (y - oy) / dy : INF);",
+     "after": "var tMaxY = stepY > 0 ? (y - 1 - oy) / dy : (stepY < 0 ? (y - oy) / dy : INF);",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 89,
+     "mutation": "negate if",
+     "before": "if (tMaxY < tMaxZ) { y += stepY; t = tMaxY; tMaxY += tDeltaY; face = ENTER_FACE[2 + (stepY < 0 ? 1 : 0)]; }",
+     "after": "if (!tMaxY < tMaxZ) { y += stepY; t = tMaxY; tMaxY += tDeltaY; face = ENTER_FACE[2 + (stepY < 0 ? 1 : 0)]; }",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 137,
+     "mutation": "constant +1",
+     "before": "for (var a = 0; a < 3; a++) {",
+     "after": "for (var a = 1; a < 3; a++) {",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 147,
+     "mutation": "> -> >=",
+     "before": "if (t1 > tMin) { tMin = t1; axis = a; neg = enterNeg; }",
+     "after": "if (t1 >= tMin) { tMin = t1; axis = a; neg = enterNeg; }",
+     "status": "SURVIVED"
+    }
+   ],
+   "skippedUnviable": 0,
+   "sites": 259,
+   "killed": 0,
+   "survived": 6,
+   "score": 0
+  }
+ ]
+}

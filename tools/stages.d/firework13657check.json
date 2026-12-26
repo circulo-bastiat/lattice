@@ -1,0 +1,1 @@
+[{"id":"firework13657check","kind":"check","file":"tools/firework13657check.mjs","args":[],"why":"#13657: firework rocket restores velocity after move (Entity.move zeroing) and keeps move horizontalCollision, vs .decomp; breaks caught."}]

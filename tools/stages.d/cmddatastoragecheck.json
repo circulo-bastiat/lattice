@@ -1,0 +1,1 @@
+[{"id": "cmddatastoragecheck", "kind": "check", "file": "tools/cmddatastoragecheck.mjs", "args": [], "why": "#13575 -- /data get|merge|modify|remove storage (DataCommand.java over StorageDataObject): feedback keys and the resulting storage."}]

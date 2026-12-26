@@ -1,0 +1,1 @@
+[{"id":"audit14008check","kind":"check","file":"tools/audit14008check.mjs","args":[],"why":"#14008: .decomp comparison of 04p/04q found 4 divergences (large_dripstone radius draw + wind angle [0,PI], coral CORALS tag is 10 entries, coral horizontals N,E,S,W, ice_spike lift drawn before height); pinned, 4 breaks caught."}]

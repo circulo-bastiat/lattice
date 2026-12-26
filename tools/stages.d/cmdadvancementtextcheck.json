@@ -1,0 +1,1 @@
+[{"id": "cmdadvancementtextcheck", "kind": "check", "file": "tools/cmdadvancementtextcheck.mjs", "args": [], "why": "#13575 -- /advancement feedback names the advancement as [title] (Advancement.getChatComponent = Texts.bracketed); it rendered empty."}]

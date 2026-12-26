@@ -1,0 +1,1 @@
+{ "id": "fallmagma", "mob": "magma_cube", "damage": true, "hurt": true, "mobhp": true, "up": 10, "note": "#13964: magma_cube dropped from 10 blocks onto the stone corridor floor; rows pos, Health, HurtTime per tick vs real 1.18.2 server" }
