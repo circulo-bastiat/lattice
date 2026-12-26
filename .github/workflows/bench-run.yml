@@ -41,7 +41,7 @@ jobs:
           . work/tools/infra/mirror/silent.sh
           cd work
           for S in ${{ inputs.shas }}; do
-            git checkout -q "$S" && node build.mjs >/dev/null 2>&1 && node tools/benchmicro.mjs --reps 5 --json "$RUNNER_TEMP/m-$S.json" >/dev/null 2>&1 || echo "bench of $S failed"
+            git checkout -q -f "$S" && node tools/benchmicro.mjs --reps 5 --json "$RUNNER_TEMP/m-$S.json" >/dev/null 2>&1 || echo "bench of $S failed"
             echo "$S: $(node -e "const r=require('$RUNNER_TEMP/m-$S.json').runs[0];console.log(JSON.stringify(r))")"
           done
       - name: record, gate, alert (scheduled runs)
@@ -64,9 +64,10 @@ jobs:
             set +e; set -o pipefail
             # #14760: same CPU name is not same speed. A micro.* regression is re-measured against the oldest baseline sha on THIS runner;
             # if that fails or is missing, the alert stays. store.json is already pushed.
+            # #14904: no build.mjs here: benchmicro loads src/ itself, and an old sha does not build over the new sha's assets/.
             OLD=$(node tools/benchbudget.mjs oldsha store.json); rm -f "$RUNNER_TEMP/old.json"
             if [ -n "$OLD" ]; then
-              git checkout -q -f --detach "$OLD" && node build.mjs >/dev/null 2>&1 && node tools/benchmicro.mjs --reps 10 --json "$RUNNER_TEMP/old.json" >/dev/null 2>&1 || echo "re-measure failed, alert kept"
+              git checkout -q -f --detach "$OLD" && node tools/benchmicro.mjs --reps 10 --json "$RUNNER_TEMP/old.json" >/dev/null 2>&1 || echo "re-measure failed, alert kept"
               git checkout -q -f --detach "$SHA"; cp /tmp/store.json store.json
             fi
             gh issue list --repo "${{ secrets.MCLITE_SRC }}" --label perf-regression --state open --json title --jq '[.[].title]' > open.json || echo '[]' > open.json
