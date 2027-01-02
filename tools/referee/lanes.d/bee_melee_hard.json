@@ -1,0 +1,1 @@
+{ "id": "bee_melee_hard", "mob": "bee", "hurt": true, "diff": "hard", "note": "#12921: bee melee on the unarmoured survival player at hard; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }

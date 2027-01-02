@@ -1,0 +1,1 @@
+[{"id":"mapstate14174check","kind":"check","file":"tools/mapstate14174check.mjs","args":[],"why":"#14174: held-map store (tick/lock/zoom/save) over the real state table; breaks caught."}]

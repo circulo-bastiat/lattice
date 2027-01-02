@@ -1,0 +1,1 @@
+{ "id": "zombievillagermeleeeasydamage", "mob": "zombie_villager", "hurt": true, "ptrace": true, "diff": "easy", "note": "#13906: real-server zombie_villager melee on the unarmoured survival player at easy; per tick player Health, HurtTime and Pos (knockback) -- compared with the engine in tools/lockstep-mobmeleeplayer.mjs" }

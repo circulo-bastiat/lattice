@@ -1,0 +1,33 @@
+{
+ "module": "spawning",
+ "seed": 2,
+ "n": 6,
+ "files": [
+  {
+   "file": "src/07l_spawn.js",
+   "stages": [
+    "lockstep-traderspawn",
+    "spawnfloorcheck",
+    "lockstep-spawnnether",
+    "spawnpopcheck",
+    "lockstep-spawn",
+    "lockstep-structurespawns"
+   ],
+   "baselineDropped": 0,
+   "mutants": [
+    {
+     "line": 302,
+     "mutation": "negate if",
+     "before": "if (rnd(10) === 0 && slimeChunk && y < 40) return checkMobSpawnRules(x, y, z, reason);",
+     "after": "if (!rnd(10) === 0 && slimeChunk && y < 40) return checkMobSpawnRules(x, y, z, reason);",
+     "status": "SURVIVED"
+    }
+   ],
+   "skippedUnviable": 0,
+   "sites": 1546,
+   "killed": 0,
+   "survived": 1,
+   "score": 0
+  }
+ ]
+}

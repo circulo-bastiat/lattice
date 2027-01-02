@@ -1,0 +1,1 @@
+[ { "id": "lockstep-lavaroster", "kind": "check", "file": "tools/lockstep-lavaroster.mjs", "args": [], "why": "#12329: lava damage per roster mob (LAVA 4.0 x4 in 34 ticks, fire-immune untouched) vs the server-anchored rule; writes mobproof/out/damage-lava-roster.json; breaks caught." } ]

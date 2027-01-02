@@ -1,0 +1,1 @@
+[{"id":"mapzoom13616check","kind":"check","file":"tools/mapzoom13616check.mjs","args":[],"why":"#13616: MapState.of/zoomOut/copy (scale clamp, centre snap, locked copy) match decomp; breaks caught."}]

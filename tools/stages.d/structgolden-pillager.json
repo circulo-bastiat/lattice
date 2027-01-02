@@ -1,0 +1,9 @@
+[
+ {
+  "id": "structgolden-pillager",
+  "kind": "check",
+  "file": "tools/structgolden-pillager.mjs",
+  "args": [],
+  "why": "#14024: outpost (linear) and mansion (triangular) candidate chunks equal java.util.Random's draw, and the engine starts (or not) where the real 1.18.2 server did (tools/golden/structgolden-pillager-1.18.2.json), outpost with vanilla's 1-in-5 and village-exclusion gate; breaks a dropped and an invented start and must see both."
+ }
+]

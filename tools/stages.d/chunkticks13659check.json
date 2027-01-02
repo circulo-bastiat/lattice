@@ -1,0 +1,1 @@
+[{"id":"chunkticks13659check","kind":"check","file":"tools/chunkticks13659check.mjs","args":[],"why":"#13659: Save.chunkTicksNbt writes the block name at each tick position (ChunkSerializer.serializeTicks), not a constant; breaks its own data."}]

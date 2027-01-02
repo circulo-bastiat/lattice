@@ -1,0 +1,1 @@
+[{"id": "poem13612check", "kind": "check", "file": "tools/poem13612check.mjs", "args": [], "why": "#13612: WinGameScreen end.txt poem from the jar, PLAYERNAME, obfuscation widths (java Random), order, speed, Esc; each cut must fail; breaks caught."}]

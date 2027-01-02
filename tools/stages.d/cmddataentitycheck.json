@@ -1,0 +1,1 @@
+[{"id": "cmddataentitycheck", "kind": "check", "file": "tools/cmddataentitycheck.mjs", "args": [], "why": "#13575 -- /data get scale, merge, modify, remove on entities (players -> commands.data.entity.invalid; mobs re-read the compound)."}]

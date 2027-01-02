@@ -1,0 +1,3 @@
+[
+  { "id": "shielddisablecheck", "kind": "check", "file": "tools/shielddisablecheck.mjs", "args": [] }
+]

@@ -1,0 +1,1 @@
+[{"id":"structpooldata11756check","kind":"check","file":"tools/structpooldata11756check.mjs","args":[],"why":"#11756: net/minecraft/structure Bastion*/HoglinStable/PillagerOutpost/*VillageData/VillageGenerator pools (04w3_structure_pools.js, generated from .decomp) match vanilla template_pool JSON, reached from Structures.init; breaks its own data."}]

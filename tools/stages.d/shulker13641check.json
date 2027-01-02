@@ -1,0 +1,1 @@
+[{"id":"shulker13641check","kind":"check","file":"tools/shulker13641check.mjs","args":[],"why":"#13641: shulker open-progress float32 ticks + lethal-hit teleport roll draw; breaks caught."}]

@@ -1,0 +1,1 @@
+[{"id":"mapmarkerwire14174check","kind":"check","file":"tools/mapmarkerwire14174check.mjs","args":[],"why":"#14174: banner, item-frame and explorer-destination markers on the live map store; breaks caught."}]

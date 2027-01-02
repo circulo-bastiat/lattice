@@ -1,0 +1,1 @@
+{"id": "fallpighaydamage", "mob": "pig", "damage": true, "hurt": true, "mobhp": true, "up": 10, "landing": "hay_block", "note": "#13964 slice B: pig dropped 10 blocks onto a hay_block; rows pos, Health, HurtTime per tick"}

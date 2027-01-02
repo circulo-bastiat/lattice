@@ -1,0 +1,1 @@
+[{"id":"ghpathcheck","kind":"check","args":[],"why":"cloud proxy refuses GitHub API paths ending in a slash; gh() strips it"}]

@@ -1,0 +1,1 @@
+[{"id":"framemaxcheck","kind":"check","file":"tools/framemaxcheck.mjs","args":[],"why":"#13586: ComparatorBlock.getPower takes max(item-frame power, far block analog reading); more than one frame counts as none; 3 breaks caught."}]

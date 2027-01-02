@@ -1,0 +1,3 @@
+[
+  { "id": "dananswercheck", "kind": "check", "file": "tools/dananswercheck.mjs", "args": [] }
+]

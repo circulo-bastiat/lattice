@@ -1,0 +1,1 @@
+[ { "id": "waste14869check", "kind": "check", "file": "tools/waste14869check.mjs", "args": [], "why": "#14869: the published waste share (worker $ and runs that land nothing, red over 12%) and the done-time bounce gate (conflicts, sub-second registration checks); 6 breaks caught." } ]

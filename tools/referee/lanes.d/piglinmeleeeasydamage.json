@@ -1,0 +1,1 @@
+{"id":"piglinmeleeeasydamage","mob":"piglin","hurt":true,"ptrace":true,"diff":"easy","note":"#13906: real-server piglin (NBT summon: unarmed) melee on the unarmoured survival player at easy; per tick player Health, HurtTime and Pos (knockback) -- compared in tools/lockstep-mobmeleeplayer.mjs"}
