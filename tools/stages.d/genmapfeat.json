@@ -1,0 +1,1 @@
+[{"id":"genmapfeat","kind":"check","file":"tools/genmapfeat.mjs","args":[],"why":"#11774: world/gen feature, config, trunk, foliage, state provider, random, noise and structure classes are cited in 04j_features and each has a live handler anchor; breaks caught."}]

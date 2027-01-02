@@ -1,0 +1,1 @@
+[{"id":"audit14013check","kind":"check","file":"tools/audit14013check.mjs","args":[],"why":"#14013: 04u swamp hut was an invented hut; now equals SwampHutGenerator cell for cell in 4 rotations (stilts down through water, 26 roof stairs); 4 breaks caught."}]

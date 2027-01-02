@@ -1,0 +1,1 @@
+[{"id":"forking13394check","kind":"check","file":"tools/forking13394check.mjs","args":[],"why":"#13394: forking trunk attachments sit above the last log actually placed (.decomp ForkingTrunkPlacer). 3 breaks caught."}]

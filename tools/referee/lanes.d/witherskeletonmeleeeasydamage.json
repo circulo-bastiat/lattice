@@ -1,0 +1,1 @@
+{ "id": "witherskeletonmeleeeasydamage", "mob": "wither_skeleton", "hurt": true, "ptrace": true, "diff": "easy", "note": "#13906: real-server wither_skeleton melee on the unarmoured survival player at easy; per tick player Health, HurtTime and Pos (knockback) -- compared with the engine in tools/lockstep-mobmeleeplayer.mjs" }

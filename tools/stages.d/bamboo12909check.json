@@ -1,0 +1,8 @@
+[
+ {
+  "id": "bamboo12909check",
+  "kind": "check",
+  "args": [],
+  "why": "#12909 AUDIT-B2c -- bamboo feature stamps the vanilla three-block tip (above stalk large/stage1, large/stage0, small/stage0). Node-only."
+ }
+]

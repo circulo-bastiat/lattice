@@ -1,0 +1,3 @@
+[
+  { "id": "dripstonefallcheck", "kind": "check", "file": "tools/dripstonefallcheck.mjs", "args": [], "why": "#13638: PointedDripstoneBlock.scheduledTick breakBlock(pos,true) (drop) for an unsupported stalagmite and spawnFromBlock fluid remainder for a falling stalactite; reverting 07zzi_dripstone.js's fluidLeft/breakForFluid makes it FAIL; 2 breaks caught." }
+]

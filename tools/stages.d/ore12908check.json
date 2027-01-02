@@ -1,0 +1,1 @@
+[{"id":"ore12908check","kind":"check","file":"tools/ore12908check.mjs","args":[],"why":"#12908 AUDIT-B-2b -- OreFeature tests each sphere-union cell once (BitSet) and ScatteredOreFeature uses vanilla's attempt/spread rule. Node-only; 3 breaks caught."}]

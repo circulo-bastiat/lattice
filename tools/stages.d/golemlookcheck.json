@@ -1,0 +1,8 @@
+[
+ {
+  "id": "golemlookcheck",
+  "kind": "check",
+  "args": [],
+  "why": "AUDIT-B-6 R3 (#13435): IronGolemLookGoal villager search limited to box.expand(6,2,6)."
+ }
+]

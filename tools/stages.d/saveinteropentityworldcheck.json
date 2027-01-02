@@ -1,0 +1,1 @@
+[{"id":"saveinteropentityworldcheck","kind":"check","file":"tools/saveinteropentityworldcheck.mjs","args":[],"why":"#13574 slice 8: the real 1.18.2 server loads an engine-written entities/r.0.0.mca (tamed wolf, villager with trades) with identical data, and the engine reads a server-saved cow back; breaks its own expectations."}]

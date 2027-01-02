@@ -1,0 +1,1 @@
+[{"id":"guardian13645check","kind":"check","file":"tools/guardian13645check.mjs","args":[],"why":"#13645: guardian move-control look target (dirY/len, seed = new point); breaks caught."}]

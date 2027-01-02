@@ -1,0 +1,1 @@
+[{"id": "cmddatapackparitycheck", "kind": "check", "file": "tools/cmddatapackparitycheck.mjs", "args": [], "why": "#13575 -- /datapack against DatapackCommand.java: vanilla is not alwaysEnabled so disable succeeds (result 0, list.enabled.none), enable restores it; text is [vanilla (built-in)]."}]

@@ -1,0 +1,1 @@
+[{"id": "cmdfilldestroyparitycheck", "kind": "check", "file": "tools/cmdfilldestroyparitycheck.mjs", "args": [], "why": "#13575 -- /fill air destroy removes the volume (breakBlock) yet fails with commands.fill.failed, as vanilla FillCommand."}]

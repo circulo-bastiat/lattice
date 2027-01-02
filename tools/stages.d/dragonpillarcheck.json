@@ -1,0 +1,8 @@
+[
+ {
+  "id": "dragonpillarcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#14888 -- respawning through the live fight (W.newEndFight) rebuilds the ten pillars and crystals, plays world event 3001, closes the portal and discards the ceremony crystals."
+ }
+]

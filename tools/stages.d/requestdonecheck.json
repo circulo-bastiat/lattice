@@ -1,0 +1,3 @@
+[
+  { "id": "requestdonecheck", "kind": "check", "file": "tools/requestdonecheck.mjs", "args": [], "why": "#14780 a request says Done only when its work is merged, answered and live on the phone; false dones are taken back" }
+]

@@ -1,0 +1,8 @@
+[
+ {
+  "id": "rayaudit13027check",
+  "kind": "check",
+  "args": [],
+  "why": "#13027 -- raycast survivors (targetable lava, shapeStart hit point, tMaxY, z-first step, slab x axis, t=0 tie); each cut is caught"
+ }
+]

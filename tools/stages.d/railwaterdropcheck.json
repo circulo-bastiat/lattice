@@ -1,0 +1,9 @@
+[
+ {
+  "id": "railwaterdropcheck",
+  "kind": "check",
+  "file": "tools/railwaterdropcheck.mjs",
+  "args": [],
+  "why": "#13650 -- a rail dropped by neighborUpdate leaves its fluid (removeBlock): waterlogged -> water; prints '<n> breaks caught'."
+ }
+]

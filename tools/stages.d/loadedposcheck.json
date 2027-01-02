@@ -1,0 +1,8 @@
+[
+ {
+  "id": "loadedposcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13575 -- /setblock /fill /clone use BlockPosArgumentType.getLoadedBlockPos: argument.pos.unloaded then argument.pos.outofworld (y outside -64..319); edited-source breaks must be noticed."
+ }
+]

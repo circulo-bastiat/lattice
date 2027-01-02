@@ -1,0 +1,1 @@
+[{"id":"noproofcheck","kind":"check","file":"tools/noproofcheck.mjs","args":[],"why":"#12873: suite.mjs fails a passing check that prints no assertion count and no \"<n> breaks caught\"; 5 breaks caught."}]
