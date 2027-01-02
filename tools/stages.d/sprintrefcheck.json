@@ -1,0 +1,3 @@
+[
+  { "id": "sprintrefcheck", "kind": "check", "file": "tools/referee/sprintrefcheck.mjs", "args": [], "why": "#13673: engine sprint/sprint-jump exhaustion vs the real 1.18.2 server (golden player-sprint.json from runsprint.mjs; the server is position-authoritative so exhaustion from reported packets is what it can referee); breaks its own rules, prints breaks caught." }
+]

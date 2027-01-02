@@ -1,0 +1,9 @@
+[
+ {
+  "id": "sleepsleeptask13620check",
+  "kind": "check",
+  "file": "tools/sleepsleeptask13620check.mjs",
+  "args": [],
+  "why": "#13620 AUDIT-B9-R2 -- SleepTask.shouldRun: centre-based strict isWithinDistance(2.0) and `0 < now-LAST_WOKEN < 100` (07zv_villagerbrain.js trySleep)."
+ }
+]

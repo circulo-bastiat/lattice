@@ -1,0 +1,1 @@
+[{"id":"decompsquidcheck","kind":"check","file":"tools/decompsquidcheck.mjs","args":[],"why":"#12950: squid constants match SquidEntity.java line by line; breaks caught."}]

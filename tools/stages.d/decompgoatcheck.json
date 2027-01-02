@@ -1,0 +1,1 @@
+[{"id":"decompgoatcheck","kind":"check","file":"tools/decompgoatcheck.mjs","args":[],"why":"#12950: goat constants match GoatEntity/GoatBrain.java line by line; breaks caught."}]

@@ -1,0 +1,1 @@
+[{"id":"dupe11check","kind":"check","file":"tools/dupe11check.mjs","args":[],"why":"#12867: 14_player reuses Use.opposite, no copied direction table in 07zzu..14b; 3 breaks caught."}]

@@ -1,0 +1,8 @@
+[
+ {
+  "id": "endchorusdecompcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#14010 ChorusFlowerBlock.generate places per step (a blocked step keeps the earlier stem); breaks its own data to prove it can fail."
+ }
+]

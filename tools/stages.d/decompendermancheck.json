@@ -1,0 +1,1 @@
+[{"id":"decompendermancheck","kind":"check","file":"tools/decompendermancheck.mjs","args":[],"why":"#12950: Enderman constants match EndermanEntity.java line by line; breaks caught."}]

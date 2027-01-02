@@ -1,0 +1,8 @@
+[
+ {
+  "id": "owedcommentcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#12863 AUDIT-B-7 -- no 'struck'/'CLOSED' tombstone comment blocks inside an X.OWED array in 07n..07zb (an OWED array lists what is still owed). Prints '<n> breaks caught' from its own broken samples."
+ }
+]

@@ -1,0 +1,8 @@
+[
+ {
+  "id": "sinetablecheck",
+  "kind": "check",
+  "args": [],
+  "why": "#12863 AUDIT-B-7 -- MathHelper.SINE_TABLE exists once (NS.sineIdx, 01_util.js); 07t_fly/07pm_mapcontent share it. Prints '<n> breaks caught'."
+ }
+]

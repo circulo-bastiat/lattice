@@ -1,0 +1,1 @@
+{ "id": "ravager_melee_easy", "mob": "ravager", "hurt": true, "diff": "easy", "note": "#12327: ravager melee on the unarmoured survival player at easy; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }

@@ -1,0 +1,8 @@
+[
+ {
+  "id": "advrest13716check",
+  "kind": "check",
+  "args": [],
+  "why": "#13716: walk_on_powder_snow_with_leather_boots via the Player.tick location trigger (stepping_on + equipment.feet) and obtain_netherite_hoe via Inventory.add -> inventory_changed; breaks its own matcher/call sites."
+ }
+]

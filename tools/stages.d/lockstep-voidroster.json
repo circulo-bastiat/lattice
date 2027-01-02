@@ -1,0 +1,1 @@
+[ { "id": "lockstep-voidroster", "kind": "check", "file": "tools/lockstep-voidroster.mjs", "args": [], "why": "#12329: void damage per roster mob (OUT_OF_WORLD 4.0 x4 in 34 ticks) vs the vanilla rule; writes mobproof/out/damage-void-roster.json; breaks caught." } ]

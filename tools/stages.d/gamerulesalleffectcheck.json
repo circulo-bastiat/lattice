@@ -1,0 +1,8 @@
+[
+ {
+  "id": "gamerulesalleffectcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13577 -- all 35 1.18.2 GameRules (parsed from .decomp) exist with jar name/type/default; each has a src reader or a named single-player-inert ruling; breaks its own data."
+ }
+]

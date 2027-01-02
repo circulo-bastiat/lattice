@@ -1,0 +1,1 @@
+[ { "id": "maplockedcopy13616check", "kind": "check", "file": "tools/maplockedcopy13616check.mjs", "args": [], "why": "#13616: MapMarkers.lockedCopy equals decomp MapState.copy(); 3 injected faults caught." } ]

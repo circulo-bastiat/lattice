@@ -1,0 +1,1 @@
+[{"id":"musicsitcheck","kind":"check","file":"tools/musicsitcheck.mjs","args":[],"why":"#13582: ambientTick picks DRAGON (dragon bar in the End) and CREDITS (credits open) per MinecraftClient.getMusicType; 2 breaks caught."}]

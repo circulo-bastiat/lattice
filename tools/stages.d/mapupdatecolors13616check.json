@@ -1,0 +1,1 @@
+[{"id":"mapupdatecolors13616check","kind":"check","file":"tools/mapupdatecolors13616check.mjs","args":[],"why":"#13616: FilledMapItem.updateColors port (column phase/carry, height/water brightness, edge hatching, scales) on scripted worlds; breaks caught."}]

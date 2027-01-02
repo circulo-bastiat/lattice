@@ -1,0 +1,8 @@
+[
+ {
+  "id": "rndfbcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#12863 AUDIT-B-7 -- the RNDFB random fallback exists once (NS.rndFb, 01_util.js); no 07* file copies it. Prints '<n> breaks caught'."
+ }
+]

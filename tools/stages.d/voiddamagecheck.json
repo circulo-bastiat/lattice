@@ -1,0 +1,1 @@
+[{"id":"voiddamagecheck","kind":"check","file":"tools/voiddamagecheck.mjs","args":[],"why":"#14693 the player takes void damage below bottomY-64 in all three dimensions, in every gamemode; 6 breaks caught."}]

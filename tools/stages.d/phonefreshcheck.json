@@ -1,0 +1,3 @@
+[
+  { "id": "phonefreshcheck", "kind": "check", "file": "tools/phonefreshcheck.mjs", "args": [], "why": "#14772: the phone app revalidates API reads, reloads every screen on pull-down, and picks up new builds" }
+]

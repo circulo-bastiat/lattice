@@ -1,0 +1,54 @@
+{
+ "module": "explosion",
+ "seed": 2,
+ "n": 6,
+ "files": [
+  {
+   "file": "src/07za_explosion.js",
+   "stages": [
+    "meltdropcheck",
+    "lockstep-firework",
+    "lockstep-elytra",
+    "lockstep-bedexplode",
+    "lockstep-creeperhead",
+    "tntrefcheck"
+   ],
+   "baselineDropped": 0,
+   "mutants": [
+    {
+     "line": 165,
+     "mutation": "constant +1",
+     "before": "var sz = 1 / ((z1 - z0) * 2 + 1);",
+     "after": "var sz = 2 / ((z1 - z0) * 2 + 1);",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 166,
+     "mutation": "negate if",
+     "before": "if (!(sx >= 0) || !(sy >= 0) || !(sz >= 0)) return 0;",
+     "after": "if (!!(sx >= 0) || !(sy >= 0) || !(sz >= 0)) return 0;",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 170,
+     "mutation": "<= -> <",
+     "before": "for (var fx = 0; fx <= 1 + 1e-9; fx += sx) {",
+     "after": "for (var fx = 0; fx < 1 + 1e-9; fx += sx) {",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 194,
+     "mutation": "flip ===",
+     "before": "Ex.causing = function (source) { return source && source.type === 'tnt' ? (source.igniter || null) : (source || null); };",
+     "after": "Ex.causing = function (source) { return source && source.type !== 'tnt' ? (source.igniter || null) : (source || null); };",
+     "status": "SURVIVED"
+    }
+   ],
+   "skippedUnviable": 0,
+   "sites": 321,
+   "killed": 0,
+   "survived": 4,
+   "score": 0
+  }
+ ]
+}

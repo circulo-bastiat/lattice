@@ -1,0 +1,8 @@
+[
+ {
+  "id": "determinismcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#12881 AUDIT-F3 -- same seed gives byte-identical columns twice, in reverse/shuffled order, across a Gen.init of another seed, and on 3 real worker threads vs single thread; Save.encode->decode->encode is byte-identical. Breaks its own data (other seed, corrupt hash, heightmap flip, wrong-seed worker, dropped edit, changed state)."
+ }
+]

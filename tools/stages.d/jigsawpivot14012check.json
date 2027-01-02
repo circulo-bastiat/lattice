@@ -1,0 +1,1 @@
+[{"id":"jigsawpivot14012check","kind":"check","file":"tools/jigsawpivot14012check.mjs","args":[],"why":"#14012: PosRuleTest distance is |pos - structure pivot| (high_rampart y-ramp), not absolute world coordinate. Node-only; 4 breaks caught."}]

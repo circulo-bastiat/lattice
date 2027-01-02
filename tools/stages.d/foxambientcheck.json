@@ -1,0 +1,3 @@
+[
+ { "id": "foxambientcheck", "kind": "check", "file": "tools/foxambientcheck.mjs", "args": [], "why": "#13648: FoxEntity.playAmbientSound rolls getAmbientSound twice (screech at 2.0 on the first roll, else super re-rolls). Breaks its own fix (1 breaks caught)." }
+]

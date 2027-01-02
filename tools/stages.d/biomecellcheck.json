@@ -1,0 +1,1 @@
+[{"id": "biomecellcheck", "kind": "check", "file": "tools/biomecellcheck.mjs", "args": [], "why": "#14607: Climate.columnBiomeCell (one-cell pruned pass the stronghold ring search uses) equals the columnBiomes sweep on real climates and box edges; depth dropped, over-pruning and reversed tie order caught (3 breaks)."}]

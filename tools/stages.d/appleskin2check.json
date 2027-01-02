@@ -1,0 +1,8 @@
+[
+ {
+  "id": "appleskin2check",
+  "kind": "check",
+  "args": [],
+  "why": "#13355 -- AppleSkin-style HUD: saturation outline count, exhaustion bar width, held-food preview and regen hearts equal the engine's own eat/tick; wrong geometry is caught."
+ }
+]

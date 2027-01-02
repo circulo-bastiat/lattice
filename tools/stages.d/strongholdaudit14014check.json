@@ -1,0 +1,9 @@
+[
+ {
+  "id": "strongholdaudit14014check",
+  "kind": "check",
+  "args": [],
+  "why": "#14014 -- .decomp comparison of 04x_struct_stronghold: wall mix thresholds, piece budget 50, span 112 and the 11 piece box sizes are held to StrongholdGenerator.java; changing any fails.",
+  "file": "tools/strongholdaudit14014check.mjs"
+ }
+]

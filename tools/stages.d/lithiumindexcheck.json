@@ -1,0 +1,8 @@
+[
+ {
+  "id": "lithiumindexcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13379 LITHIUM-7 -- pushHits via the spatial index equals the brute scan on 2000 random sets (order included); breaks caught."
+ }
+]

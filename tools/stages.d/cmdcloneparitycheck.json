@@ -1,0 +1,1 @@
+[{"id": "cmdcloneparitycheck", "kind": "check", "file": "tools/cmdcloneparitycheck.mjs", "args": [], "why": "#13575 -- /clone filtered takes a block predicate (any state of the block, #tags, listed properties) as BlockPredicateArgumentType, not one exact state."}]

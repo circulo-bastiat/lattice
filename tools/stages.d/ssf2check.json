@@ -1,0 +1,1 @@
+[{"id": "ssf2check", "kind": "browser", "args": ["dist/mclite.html"], "why": "#13570: F2 in the built html: real download with vanilla name (_N on collision), screenshot.success chat line with underline+open_file, png equals the drawn frame pixel for pixel, F1+F2 captures without the HUD."}]

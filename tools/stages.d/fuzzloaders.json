@@ -1,0 +1,8 @@
+[
+ {
+  "id": "fuzzloaders",
+  "kind": "check",
+  "args": [],
+  "why": "#12882 AUDIT-F4 -- seeded fuzz of the Brigadier command parser (4000 mutated commands), NBT binary+SNBT round trips/truncation/bit flips, every recipe (craftable from its own ingredients) and every loot table rolled under 9 contexts x 2 seeds, shape lookups; prints the seed on failure. Breaks its own oracles (14 breaks caught)."
+ }
+]

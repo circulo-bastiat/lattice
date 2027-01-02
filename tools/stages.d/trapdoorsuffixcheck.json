@@ -1,0 +1,3 @@
+[
+  { "id": "trapdoorsuffixcheck", "kind": "check", "file": "tools/trapdoorsuffixcheck.mjs", "args": [] }
+]

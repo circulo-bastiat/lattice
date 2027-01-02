@@ -1,0 +1,1 @@
+[{"id": "gatewaysetup14655check", "kind": "check", "file": "tools/gatewaysetup14655check.mjs", "args": [], "why": "#14655: the exit-less end gateway builds its far exit in a generated End world and leads back."}]

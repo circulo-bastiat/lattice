@@ -1,0 +1,8 @@
+[
+ {
+  "id": "hopperxfercheck14747",
+  "kind": "check",
+  "args": [],
+  "why": "#14747 -- hopper/dropper/dispenser transfer against .decomp: NBT kept, shulker/composter/furnace-bucket rules, double chests, pending loot tables."
+ }
+]
