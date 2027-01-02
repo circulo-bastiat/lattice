@@ -1,0 +1,1 @@
+[{"id":"summonrotcheck","kind":"check","file":"tools/summonrotcheck.mjs","args":[],"why":"#14820: /summon Rotation is vanilla degrees; mobs must face the same way as in the real client."}]

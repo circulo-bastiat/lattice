@@ -1,0 +1,1 @@
+[{"id":"mapcell13616check","kind":"check","file":"tools/mapcell13616check.mjs","args":[],"why":"#13616: map cell rule (FilledMapItem.updateColors dominant colour + brightness) matches decomp; breaks caught."}]

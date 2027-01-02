@@ -1,0 +1,1 @@
+[{"id":"mailgatecheck","kind":"check","file":"tools/mailgatecheck.mjs","args":[],"why":"#14863: a commander run is not started for answered or just-handled mail and waiting mail is batched into one run; cases on route.mjs mailGate, wiring in launch.mjs; 7 breaks caught."}]

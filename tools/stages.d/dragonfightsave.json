@@ -1,0 +1,9 @@
+[
+  {
+    "id": "dragonfightsave",
+    "kind": "check",
+    "file": "tools/dragonfightsavecheck.mjs",
+    "args": [],
+    "why": "#14736: the EnderDragonFight is saved, loaded (no new dragon or second crystal ring), written to level.dat and dropped by W.init; breaks its own source and prints '<n> breaks caught'."
+  }
+]

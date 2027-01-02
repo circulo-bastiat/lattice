@@ -1,0 +1,8 @@
+[
+ {
+  "id": "raidobsoletecheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13506: Raid.removeObsoleteRaiders (112-block distance, removed, outOfRaidCounter>=30, age>600 absent) and the isChunkLoaded(center) active gate. Breaks its own data."
+ }
+]

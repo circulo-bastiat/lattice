@@ -1,0 +1,1 @@
+[{"id":"decomplookgoalcheck","kind":"check","file":"tools/decomplookgoalcheck.mjs","args":[],"why":"#13434: LookAtEntityGoal (feet-distance shouldContinue, alive-gated tick), LookAroundGoal and WanderAroundGoal chance/despawn rows match the decomp; breaks caught."}]

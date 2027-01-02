@@ -1,0 +1,1 @@
+{ "id": "husk_melee_normal", "mob": "husk", "hurt": true, "diff": "normal", "note": "#12341: husk melee on the unarmoured survival player at normal (hunger effect on hit); Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }

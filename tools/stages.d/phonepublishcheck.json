@@ -1,0 +1,3 @@
+[
+  { "id": "phonepublishcheck", "kind": "check", "file": "tools/phonepublishcheck.mjs", "args": [], "why": "#14769: the lander publishes tools/phone-web after a landing that touched it, and a failed publish is an issue and a red run" }
+]

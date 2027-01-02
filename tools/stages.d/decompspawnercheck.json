@@ -1,0 +1,1 @@
+[{"id":"decompspawnercheck","kind":"check","file":"tools/decompspawnercheck.mjs","args":[],"why":"#12864: spawner defaults, delay roll, spawn-position rolls, nearby cap and spin literals match MobSpawnerLogic.java; breaks caught."}]

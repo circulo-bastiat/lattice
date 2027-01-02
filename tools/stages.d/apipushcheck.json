@@ -1,0 +1,3 @@
+[
+  { "id": "apipushcheck", "kind": "check", "file": "tools/apipushcheck.mjs", "args": [] }
+]

@@ -1,0 +1,1 @@
+[{"id":"decompfoxcheck","kind":"check","file":"tools/decompfoxcheck.mjs","args":[],"why":"#12950: fox constants match FoxEntity.java line by line; breaks caught."}]

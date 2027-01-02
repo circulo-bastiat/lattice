@@ -1,0 +1,1 @@
+[{"id":"flatpresetscheck","kind":"check","file":"tools/flatpresetscheck.mjs","args":[],"why":"#12849: per-preset structure_overrides/features/lakes vs PresetsScreen.addPreset (.decomp); each preset through Gen.genColumn/startsNear; 5 breaks caught."}]

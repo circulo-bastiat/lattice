@@ -1,0 +1,8 @@
+[
+ {
+  "id": "treetop12909check",
+  "kind": "check",
+  "args": [],
+  "why": "#12909 AUDIT-B2c -- TreeFeature free-height test returns dy - 2 for a blocked layer (getTopPosition). Node-only."
+ }
+]

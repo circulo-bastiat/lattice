@@ -1,0 +1,1 @@
+{"id":"eggspiderdamage","mob":"spider","nbt":"NoAI:1b","hp":true,"shoot":{"type":"egg","x":3.5,"motion":[2.5,0,0]},"note":"#13558: a NoAI spider takes an egg (0 damage, hurt flash only); per-tick Pos and Health"}

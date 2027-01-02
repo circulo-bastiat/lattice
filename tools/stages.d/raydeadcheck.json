@@ -1,0 +1,3 @@
+[
+  { "id": "raydeadcheck", "kind": "check", "file": "tools/raydeadcheck.mjs", "args": [] }
+]

@@ -1,0 +1,8 @@
+[
+ {
+  "id": "mobtickorder14751check",
+  "kind": "check",
+  "args": [],
+  "why": "#14751 -- EL.tickMob vs LivingEntity/Entity tick: in-wall before travel, HurtTime of baseTick hits, mob eye height and soul sand/farmland suffocation, 0.003 velocity snap, sun-ignition order. Breaks its own inputs to prove it can fail."
+ }
+]

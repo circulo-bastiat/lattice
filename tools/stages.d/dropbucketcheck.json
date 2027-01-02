@@ -1,0 +1,8 @@
+[
+ {
+  "id": "dropbucketcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#14921 -- axolotl/puffer bucket data survives Q drop, menu throw, death, chest break and save/load."
+ }
+]

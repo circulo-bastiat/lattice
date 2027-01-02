@@ -1,0 +1,1 @@
+[{"id":"riderwatercheck","kind":"check","file":"tools/riderwatercheck.mjs","args":[],"why":"#14918: a skeleton trap rider stays on its skeleton_horse underwater; other living mounts drop the rider."}]

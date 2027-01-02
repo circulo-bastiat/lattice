@@ -1,0 +1,9 @@
+[
+ {
+  "id": "lockstep-fallarmor-real",
+  "kind": "check",
+  "file": "tools/lockstep-fallarmor-real.mjs",
+  "args": [],
+  "why": "#14472 slice C: zombie dropped 10 blocks in full iron (7 damage, armour ignored) and in Feather Falling IV boots per tick (health, hurtTime) vs real 1.18.2 server traces (lanes fallzombiearmordamage, fallzombieffdamage); golden read from pilot-results; breaks caught."
+ }
+]

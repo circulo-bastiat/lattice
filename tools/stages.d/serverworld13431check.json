@@ -1,0 +1,8 @@
+[
+ {
+  "id": "serverworld13431check",
+  "kind": "check",
+  "args": [],
+  "why": "#13431 -- 02r_serverworld PORTAL ticket comparator is Vec3i.compareTo order (y,z,x); breaks its own data."
+ }
+]

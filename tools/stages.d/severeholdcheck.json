@@ -1,0 +1,8 @@
+[
+  {
+    "id": "severeholdcheck",
+    "kind": "check",
+    "file": "tools/severeholdcheck.mjs",
+    "args": []
+  }
+]

@@ -1,0 +1,1 @@
+[{"id":"hangingvertgate13655check","kind":"check","file":"tools/hangingvertgate13655check.mjs","args":[],"why":"#13655: vertical item frame cannot stay on a redstone gate (ItemFrameEntity.canStayAttached); breaks caught."}]

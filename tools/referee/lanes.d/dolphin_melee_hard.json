@@ -1,0 +1,1 @@
+{ "id": "dolphin_melee_hard", "mob": "dolphin", "hurt": true, "diff": "hard", "note": "#12921: dolphin melee on the unarmoured survival player at hard; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }
