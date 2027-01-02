@@ -1,0 +1,1 @@
+[{"id":"audit14015check","kind":"check","file":"tools/audit14015check.mjs","args":[],"why":"#14015: .decomp comparison of 07_world.js 1-600 found big_dripleaf_stem missing from the deferred-break list (BigDripleafStemBlock schedules a 1-tick break); pinned, 1 break caught."}]

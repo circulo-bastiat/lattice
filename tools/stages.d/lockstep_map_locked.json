@@ -1,0 +1,1 @@
+[ { "id": "lockstep_map_locked", "kind": "check", "file": "tools/lockstep-maplane.mjs", "args": ["locked"], "why": "#14279 (#13616) map lane, part locked: engine trace deterministic/salt-dependent, 4 injected source faults caught. Server compare (data get / map_N.dat) is the pilot's job." } ]

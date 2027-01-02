@@ -1,0 +1,8 @@
+[
+ {
+  "id": "vbbellhidecheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13622 ForgetBellRingTask integer strict distance; HideInHomeTask centre-based strict distance."
+ }
+]

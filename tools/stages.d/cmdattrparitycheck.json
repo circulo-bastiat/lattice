@@ -1,0 +1,1 @@
+[{"id": "cmdattrparitycheck", "kind": "check", "file": "tools/cmdattrparitycheck.mjs", "args": [], "why": "#13575 -- /attribute on the player: createPlayerAttributes has armor_toughness, attack_speed, luck (was no_attribute); every living entity has armor_toughness."}]

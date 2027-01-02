@@ -1,0 +1,1 @@
+[{"id": "dimbrightnesscheck", "kind": "check", "file": "tools/dimbrightnesscheck.mjs", "args": [], "why": "#13217: Ai/Cb/Spawn brightness read Dim.current().brightness per dimension (nether level 0 = 0.1); each call site reverted must fail; 3 breaks caught."}]

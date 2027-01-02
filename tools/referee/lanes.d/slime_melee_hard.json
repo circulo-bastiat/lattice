@@ -1,0 +1,1 @@
+{ "id": "slime_melee_hard", "mob": "slime", "hurt": true, "diff": "hard", "note": "#12327: slime melee on the unarmoured survival player at hard; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }

@@ -1,0 +1,1 @@
+[{"id":"xporb13632check","kind":"check","file":"tools/xporb13632check.mjs","args":[],"why":"#13632: ExperienceOrbEntity spawn-merge box vs orb box, age%20 refresh timing, strict target range; breaks caught."}]

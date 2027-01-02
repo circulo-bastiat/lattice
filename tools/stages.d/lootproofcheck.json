@@ -1,0 +1,8 @@
+[
+ {
+  "id": "lootproofcheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13397 PROOF-LOOT: every loot type the real 1.18.2 jar tables use is cut out in memory and the real Loot.rollTable output must change; synthetic true/false proofs for the rest. Classes: AlternativeLootCondition BlockStatePropertyLootCondition DamageSourcePropertiesLootCondition EntityPropertiesLootCondition EntityScoresLootCondition KilledByPlayerLootCondition LocationCheckLootCondition MatchToolLootCondition RandomChanceLootCondition ReferenceLootCondition SurvivesExplosionLootCondition TableBonusLootCondition TimeCheckLootCondition ValueCheckLootCondition WeatherCheckLootCondition LootConditionType LootConditionManager AlternativeEntry CombinedEntry DynamicEntry EmptyEntry GroupEntry ItemEntry LeafEntry LootTableEntry SequenceEntry TagEntry LootPoolEntryType LootPoolEntryTypes ApplyBonusLootFunction CopyNameLootFunction CopyNbtLootFunction CopyStateFunction EnchantRandomlyLootFunction EnchantWithLevelsLootFunction ExplosionDecayLootFunction FurnaceSmeltLootFunction LimitCountLootFunction SetContentsLootFunction SetCountLootFunction SetDamageLootFunction SetEnchantmentsLootFunction SetLootTableLootFunction SetLoreLootFunction SetNameLootFunction SetNbtLootFunction SetPotionLootFunction SetStewEffectLootFunction SetBannerPatternFunction SetAttributesLootFunction FillPlayerHeadLootFunction ExplorationMapLootFunction ConditionalLootFunction LootFunction LootFunctionType LootFunctionTypes LootFunctionManager BinomialLootNumberProvider ConstantLootNumberProvider LootNumberProviderType LootNumberProviderTypes BoundedIntUnaryOperator LootManager LootChoice LootContext LootContextType LootContextTypes LootTableReporter"
+ }
+]

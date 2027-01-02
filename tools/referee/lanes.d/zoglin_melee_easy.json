@@ -1,0 +1,1 @@
+{ "id": "zoglin_melee_easy", "mob": "zoglin", "hurt": true, "diff": "easy", "note": "#12327: zoglin melee on the unarmoured survival player at easy; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }

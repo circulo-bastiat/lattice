@@ -1,0 +1,9 @@
+[
+ {
+  "id": "worldtypegolden",
+  "kind": "check",
+  "file": "tools/worldtypegolden.mjs",
+  "args": [],
+  "why": "#13606: amplified and large_biomes worlds vs the real 1.18.2 server's generated chunks (seed 1337, 196 chunks per type): surface-biome agreement and top-y residual measured and held to soft-parity bounds; breaks the golden heights and biomes and must see all 4."
+ }
+]

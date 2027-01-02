@@ -1,0 +1,1 @@
+{ "id": "axolotl_melee_hard", "mob": "axolotl", "hurt": true, "diff": "hard", "note": "#12921: axolotl melee on the unarmoured survival player at hard; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }

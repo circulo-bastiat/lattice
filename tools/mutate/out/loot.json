@@ -1,0 +1,69 @@
+{
+ "module": "loot",
+ "seed": 2,
+ "n": 6,
+ "files": [
+  {
+   "file": "src/07e_loot.js",
+   "stages": [
+    "meltdropcheck",
+    "fishloot",
+    "dropstracecheck",
+    "mobreflootcheck",
+    "blockrefdropcheck",
+    "lootaudit"
+   ],
+   "baselineDropped": 0,
+   "mutants": [
+    {
+     "line": 133,
+     "mutation": "negate return",
+     "before": "L.hasTable = function (name) { return L.ready && byName[L.key(name)] !== undefined; };",
+     "after": "L.hasTable = function (name) { return !L.ready && byName[L.key(name)] !== undefined; };",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 145,
+     "mutation": "flip !==",
+     "before": "if (!v || typeof v !== 'object') return 0;",
+     "after": "if (!v || typeof v === 'object') return 0;",
+     "status": "KILLED",
+     "by": "meltdropcheck"
+    },
+    {
+     "line": 170,
+     "mutation": "flip ===",
+     "before": "if (p.type === 'fixed' || (p.type === undefined && p.name !== undefined)) return p.name;",
+     "after": "if (p.type !== 'fixed' || (p.type === undefined && p.name !== undefined)) return p.name;",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 172,
+     "mutation": "|| -> &&",
+     "before": "var t = p.target === 'killer' || p.target === 'killer_player' ? ctx && ctx.killer : ctx;",
+     "after": "var t = p.target === 'killer' && p.target === 'killer_player' ? ctx && ctx.killer : ctx;",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 207,
+     "mutation": "+ -> -",
+     "before": "return lo + rng.nextFloat() * (hi - lo);",
+     "after": "return lo - rng.nextFloat() * (hi - lo);",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 247,
+     "mutation": "&& -> ||",
+     "before": "if (!lo && !hi) return true;",
+     "after": "if (!lo || !hi) return true;",
+     "status": "SURVIVED"
+    }
+   ],
+   "skippedUnviable": 0,
+   "sites": 792,
+   "killed": 1,
+   "survived": 5,
+   "score": 0.16666666666666666
+  }
+ ]
+}

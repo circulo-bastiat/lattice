@@ -1,0 +1,1 @@
+{"id":"arrowghastdamage","mob":"ghast","nbt":"NoAI:1b","hp":true,"shoot":{"type":"arrow","x":3.5,"motion":[2.5,0,0],"nbt":"crit:1b"},"note":"#14037: a NoAI ghast takes an arrow (speed 2.5) summoned 8 blocks behind it; after the hit it slides x 11.5>11.892>12 (FlyingEntity.travel ungated by NoAI, overlapped wall does not block)"}

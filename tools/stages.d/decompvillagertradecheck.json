@@ -1,0 +1,1 @@
+[{"id":"decompvillagertradecheck","kind":"check","file":"tools/decompvillagertradecheck.mjs","args":[],"why":"#13440: villager level-up timer frozen while trading, restock/demand/map-fill constants match the decomp; breaks caught."}]

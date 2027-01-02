@@ -1,0 +1,1 @@
+[{"id":"chat13611check","kind":"check","file":"tools/chat13611check.mjs","args":[],"why":"#13611: chat suggestion window (Tab/arrows/Esc), history, 256 cap, red highlight + parse error via the real command tree; source breaks caught."}]

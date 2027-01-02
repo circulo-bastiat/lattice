@@ -1,0 +1,1 @@
+[{"id":"vbpanic13623check","kind":"check","file":"tools/vbpanic13623check.mjs","args":[],"why":"#13623: PanicTask golem summon remembers the golem for every villager in the box; breaks caught."}]

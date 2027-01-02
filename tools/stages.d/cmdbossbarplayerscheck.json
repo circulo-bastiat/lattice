@@ -1,0 +1,1 @@
+[{"id": "cmdbossbarplayerscheck", "kind": "check", "file": "tools/cmdbossbarplayerscheck.mjs", "args": [], "why": "#13575 -- /bossbar set <id> players: a repeated identical set throws commands.bossbar.set.players.unchanged (CommandBossBar.addPlayers compares by UUID; C.resolve wraps @s freshly each call)."}]

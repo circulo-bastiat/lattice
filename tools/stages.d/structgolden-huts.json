@@ -1,0 +1,9 @@
+[
+ {
+  "id": "structgolden-huts",
+  "kind": "check",
+  "file": "tools/structgolden-huts.mjs",
+  "args": [],
+  "why": "#14023: igloo and swamp-hut candidate chunks equal java.util.Random's and every vanilla piece's x/z box (IglooGenerator order, SwampHutGenerator corner box) equals the engine's against the real 1.18.2 server's region files (seed 1337); breaks boxes, piece counts and ids and must see all."
+ }
+]

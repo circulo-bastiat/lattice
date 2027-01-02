@@ -1,0 +1,1 @@
+[{"id":"smalldripstone14484check","kind":"check","file":"tools/smalldripstone14484check.mjs","args":[],"why":"#14484: SmallDripstoneFeature (pointed_dripstone) was unimplemented; freeze_top_layer lacked snowy=true. 3 breaks caught."}]

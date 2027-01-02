@@ -1,0 +1,1 @@
+[ { "id": "mobproofdamage4", "kind": "check", "file": "tools/mobproof/damage-slice-70-91.mjs", "args": [], "why": "#13407: damage-taken proof producer for roster mobs 70-91 (sources, armor, kb resistance, fire-immunity gate, hurt window, fall); writes tools/mobproof/out/damage-slice-70-91.json." } ]

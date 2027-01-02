@@ -1,0 +1,1 @@
+[ { "id": "sprintserverlockstepcheck", "kind": "check", "file": "tools/sprintserverlockstepcheck.mjs", "args": [], "why": "#13673: engine sprint scenarios replayed as Player Position/Command packets on the real 1.18.2 server (runsprintlock.mjs golden): Pos + cumulative hunger spend per tick; 2 bounded server-own-tick artifacts; tampered rows break." } ]
