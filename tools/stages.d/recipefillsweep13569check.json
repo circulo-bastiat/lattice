@@ -1,0 +1,1 @@
+[{"id":"recipefillsweep13569check","kind":"check","file":"tools/recipefillsweep13569check.mjs","args":[],"why":"#13569: every shaped/shapeless crafting recipe through RB.fill (click and shift): grid satisfies the recipe, amounts match countCrafts, items conserved, failed fill returns the grid; source breaks caught."}]

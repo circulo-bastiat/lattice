@@ -1,0 +1,9 @@
+[
+ {
+  "id": "jungletemple",
+  "kind": "check",
+  "file": "tools/jungletemplecheck.mjs",
+  "args": [],
+  "why": "#14494: jungle_pyramid is JungleTempleGenerator cell for cell (all four facings, mossy draw order, chest orientation, dispensers) against an op list transliterated from .decomp; a generated temple holds it and logs both loot tables; changed block / dropped loot / dropped cell / wrong facing must all be caught."
+ }
+]

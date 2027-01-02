@@ -1,0 +1,9 @@
+[
+ {
+  "id": "structgolden-nether",
+  "kind": "check",
+  "file": "tools/structgolden-nether.mjs",
+  "args": [],
+  "why": "#13604: nether fortress/bastion, nether fossil and end city candidate chunks equal java.util.Random's setRegionSeed draw, and nether fossil starts+boxes and complex starts equal the real 1.18.2 server's chunk NBT (tools/golden/structgolden-nether-1.18.2.json); breaks a region, a fossil box and a complex start and must see each."
+ }
+]

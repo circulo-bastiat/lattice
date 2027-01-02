@@ -1,0 +1,33 @@
+{
+ "module": "taming",
+ "seed": 2,
+ "n": 6,
+ "files": [
+  {
+   "file": "src/07n_tame.js",
+   "stages": [
+    "lockstep-ocelottrust",
+    "lockstep-tame",
+    "tame11656check",
+    "tame11639check",
+    "tamerefcheck",
+    "lockstep-horsefeed"
+   ],
+   "baselineDropped": 0,
+   "mutants": [
+    {
+     "line": 121,
+     "mutation": "negate if",
+     "before": "if (e.tamed) return null;",
+     "after": "if (!e.tamed) return null;",
+     "status": "SURVIVED"
+    }
+   ],
+   "skippedUnviable": 0,
+   "sites": 405,
+   "killed": 0,
+   "survived": 1,
+   "score": 0
+  }
+ ]
+}

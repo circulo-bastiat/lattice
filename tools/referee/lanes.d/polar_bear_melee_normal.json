@@ -1,0 +1,1 @@
+{ "id": "polar_bear_melee_normal", "mob": "polar_bear", "hurt": true, "diff": "normal", "note": "#12327: polar_bear melee on the unarmoured survival player at normal; Health + AbsorptionAmount per tick (hurt window and damage scaling by difficulty)" }

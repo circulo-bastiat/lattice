@@ -1,0 +1,9 @@
+[
+ {
+  "id": "budoreroll",
+  "kind": "check",
+  "file": "tools/budoreroll.mjs",
+  "args": [],
+  "why": "#13591 -- BuddingAmethystBlock.randomTick (1-in-5, random Direction, air/water source -> small bud -> medium -> large -> cluster, waterlogged) and RedstoneOreBlock.randomTick (lit -> unlit) vs .decomp with pinned rolls."
+ }
+]

@@ -1,0 +1,1 @@
+[{"id": "entityrender11599hcheck", "kind": "check", "file": "tools/entityrender11599hcheck.mjs", "args": [], "why": "#11599 part 8: shouldRender, renderAmount, item bob/spin; each cut must fail; breaks caught."}]

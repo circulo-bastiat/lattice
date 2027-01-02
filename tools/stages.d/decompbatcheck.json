@@ -1,0 +1,1 @@
+[{"id":"decompbatcheck","kind":"check","file":"tools/decompbatcheck.mjs","args":[],"why":"#12950: Bat constants match BatEntity.java line by line; 12 breaks caught."}]

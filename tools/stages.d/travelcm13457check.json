@@ -1,0 +1,1 @@
+[{"id":"travelcm13457check","kind":"check","file":"tools/travelcm13457check.mjs","args":[],"why":"#13457: travel exhaustion from whole cm like increaseTravelMotionStats; 3 breaks caught."}]

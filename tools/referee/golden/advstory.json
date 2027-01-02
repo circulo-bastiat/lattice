@@ -1,0 +1,100 @@
+{
+ "pack": "advstory",
+ "version": "1.18.2",
+ "clock": "growbot survival; per scenario: revoke everything, clear, events by /give or /execute in <dim> run tp, probe each advancement",
+ "probes": [
+  "story/root",
+  "story/mine_stone",
+  "story/upgrade_tools",
+  "story/smelt_iron",
+  "story/obtain_armor",
+  "story/lava_bucket",
+  "story/iron_tools",
+  "story/mine_diamond",
+  "story/shiny_gear",
+  "story/enter_the_nether",
+  "story/enter_the_end",
+  "nether/root",
+  "nether/obtain_crying_obsidian",
+  "nether/obtain_ancient_debris",
+  "nether/obtain_blaze_rod",
+  "nether/netherite_armor",
+  "nether/get_wither_skull",
+  "end/root",
+  "end/elytra",
+  "end/dragon_egg",
+  "end/dragon_breath"
+ ],
+ "generatedAt": "2026-12-09T06:03:41.579Z",
+ "cases": {
+  "give_stick_nothing": [],
+  "give_crafting_table": [
+   "story/root"
+  ],
+  "give_cobblestone_no_root": [
+   "story/mine_stone"
+  ],
+  "give_table_then_cobblestone": [
+   "story/root",
+   "story/mine_stone"
+  ],
+  "give_stone_pickaxe": [
+   "story/upgrade_tools"
+  ],
+  "give_iron_ingot": [
+   "story/smelt_iron"
+  ],
+  "give_iron_pickaxe": [
+   "story/iron_tools"
+  ],
+  "give_lava_bucket": [
+   "story/lava_bucket"
+  ],
+  "give_diamond": [
+   "story/mine_diamond"
+  ],
+  "give_iron_chestplate_or": [
+   "story/obtain_armor"
+  ],
+  "give_iron_boots_or": [
+   "story/obtain_armor"
+  ],
+  "give_diamond_leggings_or": [
+   "story/shiny_gear"
+  ],
+  "give_crying_obsidian": [
+   "nether/obtain_crying_obsidian"
+  ],
+  "give_ancient_debris": [
+   "nether/obtain_ancient_debris"
+  ],
+  "give_blaze_rod": [
+   "nether/obtain_blaze_rod"
+  ],
+  "give_wither_skull": [
+   "nether/get_wither_skull"
+  ],
+  "netherite_one_piece_and": [],
+  "netherite_full_set_and": [
+   "nether/netherite_armor"
+  ],
+  "give_elytra": [
+   "end/elytra"
+  ],
+  "give_dragon_egg": [
+   "end/dragon_egg"
+  ],
+  "give_dragon_breath": [
+   "end/dragon_breath"
+  ],
+  "dimension_nether": [
+   "story/enter_the_nether",
+   "nether/root"
+  ],
+  "dimension_end": [
+   "story/enter_the_end",
+   "end/root"
+  ]
+ },
+ "notes": []
+}

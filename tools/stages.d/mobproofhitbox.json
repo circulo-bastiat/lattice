@@ -1,0 +1,1 @@
+[ { "id": "mobproofhitbox", "kind": "check", "file": "tools/mobproofhitbox.mjs", "args": [], "why": "#12373: the hitbox proof PRODUCER itself runs in the suite so tools/mobproof/out/hitbox.json exists on the runner that feeds the queue (only its breaks-check ran before, nothing wrote the file); its own data-breaking check is mobproofhitboxcheck." } ]

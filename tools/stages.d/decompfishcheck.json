@@ -1,0 +1,1 @@
+[{"id":"decompfishcheck","kind":"check","file":"tools/decompfishcheck.mjs","args":[],"why":"#12950: fish constants match FishEntity/SchoolingFishEntity/PufferfishEntity.java line by line; breaks caught."}]

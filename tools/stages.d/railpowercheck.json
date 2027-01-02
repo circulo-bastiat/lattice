@@ -1,0 +1,8 @@
+[
+ {
+  "id": "railpowercheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13589 -- PoweredRailBlock.isPoweredByOtherRails: 8-rail propagation for powered and activator rails, kinds, slopes, gaps."
+ }
+]

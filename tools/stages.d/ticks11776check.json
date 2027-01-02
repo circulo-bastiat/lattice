@@ -1,0 +1,1 @@
+[{"id":"ticks11776check","kind":"check","file":"tools/ticks11776check.mjs","args":[],"why":"#11776: net/minecraft/world/tick (16bt_ticks.js) OrderedTick/Tick/ChunkTickScheduler/SimpleTickScheduler/MultiTickScheduler/EmptyTickSchedulers + interfaces, reached from Save.chunkTicksNbt via Behave.pendingTicks; breaks its own logic."}]

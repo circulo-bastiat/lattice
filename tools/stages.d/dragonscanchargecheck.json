@@ -1,0 +1,3 @@
+[
+  { "id": "dragonscanchargecheck", "kind": "check", "file": "tools/dragonscanchargecheck.mjs", "args": [] }
+]

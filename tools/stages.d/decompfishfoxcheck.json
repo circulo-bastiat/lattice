@@ -1,0 +1,1 @@
+[{"id":"decompfishfoxcheck","kind":"check","file":"tools/decompfishfoxcheck.mjs","args":[],"why":"#14007: fish/pufferfish/fox constants and spit origin match the decomp line by line; breaks caught."}]

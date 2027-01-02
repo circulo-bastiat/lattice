@@ -1,0 +1,9 @@
+[
+ {
+  "id": "strongholdpiecescheck",
+  "kind": "check",
+  "file": "tools/strongholdpiecescheck.mjs",
+  "args": [],
+  "why": "#13900: NS.StrongholdPieces (StrongholdFeature.addPieces + StrongholdGenerator pickPiece/pieceGenerator/fillOpenings, ported draw for draw) reproduces the real 1.18.2 server's 189-piece stronghold list (count, order, id, box incl. shiftInto Y); mutates a box, drops a piece and changes the seed and must see each."
+ }
+]
