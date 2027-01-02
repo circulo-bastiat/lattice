@@ -1,0 +1,3 @@
+[
+  { "id": "phonemonstercheck", "kind": "check", "file": "tools/phonemonstercheck.mjs", "args": [], "why": "#14780 #14781 every tab and settings link of both games opens a real screen; Monster requests reach its manager; live runs are read where they run" }
+]

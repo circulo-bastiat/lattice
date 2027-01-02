@@ -1,0 +1,8 @@
+[
+  {
+    "id": "waitforcheck",
+    "kind": "check",
+    "file": "tools/waitforcheck.mjs",
+    "args": []
+  }
+]

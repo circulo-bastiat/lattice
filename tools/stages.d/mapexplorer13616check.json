@@ -1,0 +1,1 @@
+[{"id":"mapexplorer13616check","kind":"check","file":"tools/mapexplorer13616check.mjs","args":[],"why":"#13616: explorer map trade output (compass input, rot 180, MapColor tint) matches SellMapFactory; breaks caught."}]

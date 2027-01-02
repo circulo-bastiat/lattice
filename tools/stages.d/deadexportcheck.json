@@ -1,0 +1,1 @@
+[{"id":"deadexportcheck","kind":"check","file":"tools/deadexportcheck.mjs","args":[],"why":"#12866: no exported function in src/07zzg..07zzu is uncalled (allowlist cites #12979); 2 breaks caught."}]

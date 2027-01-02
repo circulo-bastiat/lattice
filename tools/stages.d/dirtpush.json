@@ -1,0 +1,8 @@
+[
+ {
+  "id": "dirtpush",
+  "kind": "check",
+  "args": [],
+  "why": "#14917 -- farmland/dirt path turning to dirt lifts entities standing on it (Block.pushEntitiesUpBeforeBlockChange)."
+ }
+]

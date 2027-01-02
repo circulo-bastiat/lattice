@@ -1,0 +1,8 @@
+[
+ {
+  "id": "f3linescheck",
+  "kind": "check",
+  "args": [],
+  "why": "#13609 — F3 XYZ/Block/Chunk/Facing/Light/Biome/Local Difficulty and Targeted Block lines equal DebugHud.getLeftText/getRightText; breaks its own formatter."
+ }
+]

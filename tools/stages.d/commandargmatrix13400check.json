@@ -1,0 +1,9 @@
+[
+ {
+  "id": "commandargmatrix13400check",
+  "kind": "check",
+  "file": "tools/commandargmatrix13400check.mjs",
+  "args": [],
+  "why": "#13400 -- one row per .decomp net/minecraft/command/argument class (49 + 9 ruled out): valid line, invalid line with the exact vanilla message (en_us template of a lang key that must occur in the class's .decomp source) and tab-completion (presence read from .decomp); known deviations are gap-noted and asserted to still deviate; breaks its own table (6 breaks)."
+ }
+]

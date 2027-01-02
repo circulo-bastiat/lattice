@@ -1,0 +1,1 @@
+[{"id": "cmditemslotcheck", "kind": "check", "file": "tools/cmditemslotcheck.mjs", "args": [], "why": "#13575 -- /item replace entity on a player reaches weapon.mainhand/offhand/armor.* (LivingEntity.getStackReference) with the armour filter; inventory state asserted, breaks flip each expectation."}]

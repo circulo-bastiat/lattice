@@ -1,0 +1,8 @@
+[
+ {
+  "id": "gamemodelive14019check",
+  "kind": "browser",
+  "args": ["dist/mclite.html"],
+  "why": "#14019 (reopened): creative sword AND trident refuse to break blocks (SwordItem/TridentItem.canMine), creative and spectator are never held as a mob target (TargetPredicate/PlayerEntity.canTakeDamage), driven through the built html; each rule has an edited copy of the html that must fail. Spectators open screen-handler blocks view-only (#14555): chest/barrel/furnace open, ender chest/lever/door do not, slot clicks change nothing."
+ }
+]

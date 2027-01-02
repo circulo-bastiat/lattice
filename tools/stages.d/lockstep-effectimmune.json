@@ -1,0 +1,1 @@
+[ { "id": "lockstep-effectimmune", "kind": "check", "file": "tools/lockstep-effectimmune.mjs", "args": [], "why": "#13563: regeneration / wither effect immunity and inverted instant_health per roster mob through the real effect path vs .decomp canHaveStatusEffect; writes mobproof/out/damage-effect-immune.json (merged into damage.json by mobdamageproof); 8 breaks caught." } ]

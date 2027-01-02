@@ -1,0 +1,1 @@
+[{"id":"optionstxtcheck","kind":"check","file":"tools/optionstxtcheck.mjs","args":[],"why":"#13608: every GameOptions.accept() key (+ soundCategory_*, modelPart_*) is in Settings.optionsTxt() with vanilla default/order and round-trips; 6 breaks caught."}]

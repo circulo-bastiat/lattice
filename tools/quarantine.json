@@ -1,0 +1,3 @@
+{
+ "finalgate": "default run is green (sign-offs PENDING); the real gate is finalgatecheck --strict, red until every #10620 row is signed off (#10707)"
+}

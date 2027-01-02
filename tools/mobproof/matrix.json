@@ -1,0 +1,1647 @@
+{
+ "roster": 91,
+ "proven": 0,
+ "rows": {
+  "chicken": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "boat": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "evoker_fangs": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "llama_spit": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "leash_knot": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "ghast": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "fish": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "pufferfish": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "tropical_fish": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "sheep": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "wolf": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "squid": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "glow_squid": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "pig": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "panda": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "fox": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "cat": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "strider": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "cow": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "mooshroom": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "rabbit": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "bee": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "ocelot": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "turtle": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "polar_bear": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "goat": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "axolotl": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "llama": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "trader_llama": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "llama_decor": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "trident": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "parrot": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "bat": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "dolphin": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "guardian": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "elder_guardian": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "creeper": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "horse": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "donkey": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "mule": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "skeleton_horse": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "zombie_horse": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "zombie": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "husk": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "giant": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "zombie_villager": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "drowned": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "skeleton": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "stray": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "wither_skeleton": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "spider": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "cave_spider": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "silverfish": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "endermite": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "end_crystal": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "enderman": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "slime": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "magma_cube": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "blaze": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "hoglin": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "zoglin": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "piglin": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "piglin_brute": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "zombified_piglin": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "evoker": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "illusioner": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "pillager": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "vindicator": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "villager": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "wandering_trader": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "iron_golem": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "snow_golem": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "phantom": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "ravager": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "shulker": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "shulker_bullet": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "vex": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "wither": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "ender_dragon": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "player": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "player_slim": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "armor_stand": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "witch": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "wither_skull": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "minecart": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "chest_minecart": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "command_block_minecart": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "furnace_minecart": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "hopper_minecart": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "spawner_minecart": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  },
+  "tnt_minecart": {
+   "model": "missing",
+   "texture": "missing",
+   "animation": "missing",
+   "drops": "missing",
+   "spawn": "missing",
+   "lockstep": "missing",
+   "goals": "missing",
+   "hitbox": "green",
+   "step": "green",
+   "damage": "green",
+   "hash": {
+    "hitbox": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "step": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "damage": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+   },
+   "proven": false
+  }
+ },
+ "generatedAt": "2026-12-21T08:26:53.691Z",
+ "sha": "adf70546edfc0b6616137c758427d2d287f4a556",
+ "full": true
+}

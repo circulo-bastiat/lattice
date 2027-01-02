@@ -1,0 +1,1 @@
+[{"id":"genmapcheck","kind":"check","file":"tools/genmapcheck.mjs","args":[],"why":"#11774: world/gen placementmodifier + heightprovider Yarn classes are cited in 04j_features and each registry id has a handler; breaks caught."}]

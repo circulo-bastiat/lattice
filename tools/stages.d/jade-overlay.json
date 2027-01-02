@@ -1,0 +1,1 @@
+[{"id": "jade-overlay", "kind": "check", "file": "tools/jadeoverlaycheck.mjs", "args": [], "why": "#13352 JADE-2: looking-at overlay OFF draws nothing (zero draw calls); ON draws the expected lines + icon; hidden under a GUI screen, boss bar and F1; mutants caught."}]

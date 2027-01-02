@@ -1,0 +1,9 @@
+[
+ {
+  "id": "commandargsuggestcheck",
+  "kind": "check",
+  "file": "tools/commandargsuggestcheck.mjs",
+  "args": [],
+  "why": "#13400 -- tab-completion lists and extra parse/fail messages for command argument types (anchor, color, effect, enchantment, gamemode, slot, selector, display slot, block state, item count, NBT) pinned against the .decomp argument classes; breaks its own table."
+ }
+]

@@ -1,0 +1,1 @@
+[ { "id": "mobproofstepcheck", "kind": "check", "file": "tools/mobproofstepcheck.mjs", "args": [], "why": "#13390: the step producer catches wrong stepHeight, climb, fall damage and jump values (breaks its own data)." } ]

@@ -1,0 +1,9 @@
+[
+ {
+  "id": "netherfeataudit14009check",
+  "kind": "check",
+  "args": [],
+  "why": "#14009 -- .decomp comparison of 04z_feat_nether: basalt columns refuse lava below (CANNOT_REPLACE_BLOCKS), huge fungus height bound is the Nether's 128; reverting either fix fails.",
+  "file": "tools/netherfeataudit14009check.mjs"
+ }
+]

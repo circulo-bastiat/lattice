@@ -1,0 +1,71 @@
+{
+ "module": "gamemode",
+ "seed": 2,
+ "n": 6,
+ "files": [
+  {
+   "file": "src/14e_gamemode.js",
+   "stages": [
+    "armorstandcheck",
+    "selectorfiltercheck",
+    "illagerfleecheck",
+    "lockstep-tripwire",
+    "gmswitchercheck",
+    "lockstep-enchantdamage"
+   ],
+   "baselineDropped": 0,
+   "mutants": [
+    {
+     "line": 32,
+     "mutation": "negate if",
+     "before": "if (mode === Gm.CREATIVE) {",
+     "after": "if (!mode === Gm.CREATIVE) {",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 38,
+     "mutation": "negate return",
+     "before": "return a;",
+     "after": "return !a;",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 42,
+     "mutation": "flip ===",
+     "before": "blockPlacingRestricted: function (mode) { return mode === Gm.ADVENTURE || mode === Gm.SPECTATOR; },",
+     "after": "blockPlacingRestricted: function (mode) { return mode !== Gm.ADVENTURE || mode === Gm.SPECTATOR; },",
+     "status": "KILLED",
+     "by": "armorstandcheck"
+    },
+    {
+     "line": 42,
+     "mutation": "negate return",
+     "before": "blockPlacingRestricted: function (mode) { return mode === Gm.ADVENTURE || mode === Gm.SPECTATOR; },",
+     "after": "blockPlacingRestricted: function (mode) { return !mode === Gm.ADVENTURE || mode === Gm.SPECTATOR; },",
+     "status": "KILLED",
+     "by": "armorstandcheck"
+    },
+    {
+     "line": 52,
+     "mutation": "negate return",
+     "before": "mayAttack: function (mode) { return mode !== Gm.SPECTATOR; },",
+     "after": "mayAttack: function (mode) { return !mode !== Gm.SPECTATOR; },",
+     "status": "SURVIVED"
+    },
+    {
+     "line": 55,
+     "mutation": "flip ===",
+     "before": "isSpectator: function (e) { return e.mode === Gm.SPECTATOR; },",
+     "after": "isSpectator: function (e) { return e.mode !== Gm.SPECTATOR; },",
+     "status": "KILLED",
+     "by": "illagerfleecheck"
+    }
+   ],
+   "skippedUnviable": 0,
+   "sites": 47,
+   "killed": 3,
+   "survived": 3,
+   "score": 0.5
+  }
+ ]
+}

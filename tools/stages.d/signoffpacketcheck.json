@@ -1,0 +1,1 @@
+[{"id": "signoffpacketcheck", "kind": "check", "file": "tools/signoffpacketcheck.mjs", "args": [], "why": "#14025: for-dan/signoff-packet.html has a scene (commands, compare list, MC-Lite screenshot, pass/fail box) for every pending C/G area of finalgate.json plus the export; 8 breaks caught."}]
